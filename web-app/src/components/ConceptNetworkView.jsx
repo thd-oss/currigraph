@@ -1,354 +1,407 @@
-import React, { useMemo, useState } from 'react';
-import { Layers, AlertCircle, CheckCircle2, PlusSquare } from 'lucide-react';
-import { SUBJECT_BADGE_STYLE, isEdgeInConflict } from '../utils/graphLogic.js';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Pause, Play, RotateCcw, PlusSquare, AlertTriangle } from 'lucide-react';
+import { SUBJECTS, isEdgeInConflict } from '../utils/graphLogic.js';
+import {
+  SUBJECT_NODE_COLOR,
+  buildSpatialSimulation,
+  renderSpatialGraph,
+  hitTestNode,
+  hitTestEdge,
+} from '../utils/spatialGraphEngine.js';
 
-const COL_W = 248;
-const CANVAS_W = 920;
-const NODE_H = 56;
-const NODE_GAP = 12;
+const DEFAULT_CAM = { yaw: 0.45, pitch: 0.24, zoom: 1.0, velYaw: 0, velPitch: 0 };
 
 export default function ConceptNetworkView({
   units,
-  concepts,
   edges,
+  selectedUnitId,
+  selectedEdgeId,
   onSelectUnit,
+  onSelectEdge,
   onBatchCheckUnits,
 }) {
-  const [activeConceptId, setActiveConceptId] = useState(null);
+  const containerRef = useRef(null);
+  const canvasRef = useRef(null);
+  const simRef = useRef(null);
+  const camRef = useRef({ ...DEFAULT_CAM });
+  const dragRef = useRef({ active: false, moved: false, lastX: 0, lastY: 0, downX: 0, downY: 0 });
+  const lastEdgesRef = useRef([]);
+  const hoverRef = useRef({ unitId: null, edgeId: null });
+
+  const [relationFilter, setRelationFilter] = useState('ALL');
+  const [subjectFilter, setSubjectFilter] = useState('ALL');
+  const [autoRotate, setAutoRotate] = useState(true);
+  const [hoverInfo, setHoverInfo] = useState({ unitId: null, edgeId: null });
+
+  const reducedMotion = useMemo(
+    () =>
+      typeof window !== 'undefined' &&
+      window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,
+    []
+  );
 
   const unitMap = useMemo(() => new Map(units.map((u) => [u.id, u])), [units]);
+  const edgeMap = useMemo(() => new Map(edges.map((e) => [e.id, e])), [edges]);
+  const activeSubjects = useMemo(
+    () => SUBJECTS.filter((s) => units.some((u) => u.subject === s)),
+    [units]
+  );
 
-  const subjectPairSummary = useMemo(() => {
-    const pairs = new Map();
-    for (const e of edges) {
-      const s = unitMap.get(e.sourceUnitId);
-      const t = unitMap.get(e.targetUnitId);
-      if (!s || !t || s.subject === t.subject) continue;
-      const key =
-        e.type === 'REQUIRES'
-          ? `${s.subject} → ${t.subject}`
-          : [s.subject, t.subject].sort().join(' ↔ ');
-      const prev = pairs.get(key) || { key, type: e.type, total: 0, conflicts: 0 };
-      prev.total += 1;
-      if (isEdgeInConflict(e, unitMap)) prev.conflicts += 1;
-      pairs.set(key, prev);
-    }
-    return Array.from(pairs.values());
-  }, [edges, unitMap]);
+  useEffect(() => {
+    simRef.current = buildSpatialSimulation(units, edges);
+  }, [units, edges]);
 
-  const graph = useMemo(() => {
-    const leftUnits = units.filter((u) =>
-      (u.teachesConcepts || []).some((tc) => {
-        const c = concepts.find((item) => item.id === tc.conceptId);
-        return c?.type === 'SKILL';
-      })
-    );
-    const rightUnits = units.filter(
-      (u) =>
-        (u.requiresConcepts || []).length > 0 ||
-        (u.teachesConcepts || []).some((tc) => {
-          const c = concepts.find((item) => item.id === tc.conceptId);
-          return c?.type === 'TOPIC';
-        })
-    );
+  const stateRef = useRef({
+    relationFilter,
+    subjectFilter,
+    autoRotate,
+    selectedUnitId,
+    selectedEdgeId,
+    reducedMotion,
+  });
+  stateRef.current = {
+    relationFilter,
+    subjectFilter,
+    autoRotate,
+    selectedUnitId,
+    selectedEdgeId,
+    reducedMotion,
+  };
 
-    const maxCount = Math.max(leftUnits.length, concepts.length, rightUnits.length, 1);
-    const height = Math.max(480, maxCount * (NODE_H + NODE_GAP) + 48);
+  useEffect(() => {
+    const container = containerRef.current;
+    const canvas = canvasRef.current;
+    if (!container || !canvas) return undefined;
 
-    const placeColumn = (items, x) => {
-      const totalStack = items.length * NODE_H + Math.max(0, items.length - 1) * NODE_GAP;
-      const startY = Math.max(24, (height - totalStack) / 2);
-      return items.map((item, idx) => ({
-        item,
-        x,
-        y: startY + idx * (NODE_H + NODE_GAP),
-        centerY: startY + idx * (NODE_H + NODE_GAP) + NODE_H / 2,
-      }));
+    const ctx = canvas.getContext('2d');
+    let width = 0;
+    let height = 0;
+    let rafId = 0;
+
+    const resize = () => {
+      const rect = container.getBoundingClientRect();
+      width = Math.max(1, Math.floor(rect.width));
+      height = Math.max(1, Math.floor(rect.height));
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.floor(width * dpr);
+      canvas.height = Math.floor(height * dpr);
+      canvas.style.width = `${width}px`;
+      canvas.style.height = `${height}px`;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     };
 
-    const leftNodes = placeColumn(leftUnits, 24);
-    const centerNodes = placeColumn(concepts, (CANVAS_W - COL_W) / 2);
-    const rightNodes = placeColumn(rightUnits, CANVAS_W - COL_W - 24);
+    resize();
+    const ro = new ResizeObserver(resize);
+    ro.observe(container);
 
-    const leftMap = new Map(leftNodes.map((n) => [n.item.id, n]));
-    const centerMap = new Map(centerNodes.map((n) => [n.item.id, n]));
-    const rightMap = new Map(rightNodes.map((n) => [n.item.id, n]));
+    let lastTime = performance.now();
+    const tick = (now) => {
+      const dt = Math.min(0.05, (now - lastTime) / 1000);
+      lastTime = now;
+      const cam = camRef.current;
+      const st = stateRef.current;
 
-    const conflictConceptIds = new Set();
-    for (const e of edges) {
-      if (isEdgeInConflict(e, unitMap)) {
-        for (const cid of e.conceptIds || []) conflictConceptIds.add(cid);
-      }
-    }
-
-    const links = [];
-    for (const u of units) {
-      for (const tc of u.teachesConcepts || []) {
-        const cNode = centerMap.get(tc.conceptId);
-        if (!cNode) continue;
-        if (cNode.item.type === 'SKILL' && leftMap.has(u.id)) {
-          const uNode = leftMap.get(u.id);
-          links.push({
-            id: `teach-${u.id}-${tc.conceptId}`,
-            conceptId: tc.conceptId,
-            unitId: u.id,
-            kind: 'TEACH_SKILL',
-            conflict: conflictConceptIds.has(tc.conceptId),
-            x1: uNode.x + COL_W,
-            y1: uNode.centerY,
-            x2: cNode.x,
-            y2: cNode.centerY,
-          });
-        } else if (cNode.item.type === 'TOPIC' && rightMap.has(u.id)) {
-          const uNode = rightMap.get(u.id);
-          links.push({
-            id: `topic-${u.id}-${tc.conceptId}`,
-            conceptId: tc.conceptId,
-            unitId: u.id,
-            kind: 'TOPIC_LINK',
-            conflict: false,
-            x1: cNode.x + COL_W,
-            y1: cNode.centerY,
-            x2: uNode.x,
-            y2: uNode.centerY,
-          });
+      if (!dragRef.current.active) {
+        if (Math.abs(cam.velYaw) > 0.0001 || Math.abs(cam.velPitch) > 0.0001) {
+          cam.yaw += cam.velYaw;
+          cam.pitch = Math.max(-1.05, Math.min(1.05, cam.pitch + cam.velPitch));
+          cam.velYaw *= 0.92;
+          cam.velPitch *= 0.92;
+        } else if (st.autoRotate && !st.reducedMotion && !hoverRef.current.unitId) {
+          cam.yaw += 0.0011 * (dt * 60);
         }
       }
 
-      for (const rc of u.requiresConcepts || []) {
-        const cNode = centerMap.get(rc.conceptId);
-        const uNode = rightMap.get(u.id);
-        if (!cNode || !uNode) continue;
-        const hasConflictOnThisTarget = edges.some(
-          (e) =>
-            e.targetUnitId === u.id &&
-            (e.conceptIds || []).includes(rc.conceptId) &&
-            isEdgeInConflict(e, unitMap)
+      if (simRef.current) {
+        lastEdgesRef.current = renderSpatialGraph(
+          ctx,
+          width,
+          height,
+          simRef.current,
+          cam,
+          {
+            relationFilter: st.relationFilter,
+            subjectFilter: st.subjectFilter,
+            hoveredUnitId: hoverRef.current.unitId,
+            selectedUnitId: st.selectedUnitId,
+            hoveredEdgeId: hoverRef.current.edgeId,
+            selectedEdgeId: st.selectedEdgeId,
+            reducedMotion: st.reducedMotion,
+          },
+          now / 1000
         );
-        links.push({
-          id: `req-${rc.conceptId}-${u.id}`,
-          conceptId: rc.conceptId,
-          unitId: u.id,
-          kind: 'REQUIRE_SKILL',
-          conflict: hasConflictOnThisTarget,
-          x1: cNode.x + COL_W,
-          y1: cNode.centerY,
-          x2: uNode.x,
-          y2: uNode.centerY,
-        });
       }
+
+      rafId = requestAnimationFrame(tick);
+    };
+    rafId = requestAnimationFrame(tick);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      ro.disconnect();
+    };
+  }, []);
+
+  const handlePointerDown = (e) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    canvas.setPointerCapture?.(e.pointerId);
+    camRef.current.velYaw = 0;
+    camRef.current.velPitch = 0;
+    dragRef.current = {
+      active: true,
+      moved: false,
+      lastX: e.clientX,
+      lastY: e.clientY,
+      downX: e.clientX,
+      downY: e.clientY,
+    };
+  };
+
+  const handlePointerMove = (e) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const drag = dragRef.current;
+
+    if (drag.active) {
+      const dx = e.clientX - drag.lastX;
+      const dy = e.clientY - drag.lastY;
+      drag.lastX = e.clientX;
+      drag.lastY = e.clientY;
+      if (Math.hypot(e.clientX - drag.downX, e.clientY - drag.downY) > 4) drag.moved = true;
+      camRef.current.yaw += dx * 0.0065;
+      camRef.current.pitch = Math.max(-1.05, Math.min(1.05, camRef.current.pitch + dy * 0.0055));
+      camRef.current.velYaw = dx * 0.0022;
+      camRef.current.velPitch = dy * 0.0018;
+      canvas.style.cursor = 'grabbing';
+      return;
     }
 
-    return { height, leftNodes, centerNodes, rightNodes, links, conflictConceptIds };
-  }, [units, concepts, edges, unitMap]);
+    if (!simRef.current) return;
+    const rect = canvas.getBoundingClientRect();
+    const mx = e.clientX - rect.left;
+    const my = e.clientY - rect.top;
+    const hitNode = hitTestNode(simRef.current.nodes, mx, my);
+    const hitEdge = hitNode ? null : hitTestEdge(lastEdgesRef.current, mx, my);
+    const nextUnitId = hitNode?.id || null;
+    const nextEdgeId = hitEdge?.id || null;
+    canvas.style.cursor = nextUnitId || nextEdgeId ? 'pointer' : 'grab';
 
-  const activeConnectedUnitIds = useMemo(() => {
-    if (!activeConceptId) return new Set();
-    return new Set(
-      graph.links.filter((l) => l.conceptId === activeConceptId).map((l) => l.unitId)
-    );
-  }, [activeConceptId, graph.links]);
+    if (nextUnitId !== hoverRef.current.unitId || nextEdgeId !== hoverRef.current.edgeId) {
+      hoverRef.current = { unitId: nextUnitId, edgeId: nextEdgeId };
+      setHoverInfo({ unitId: nextUnitId, edgeId: nextEdgeId });
+    }
+  };
 
-  const activeConcept = concepts.find((c) => c.id === activeConceptId) || null;
+  const handlePointerUp = (e) => {
+    const canvas = canvasRef.current;
+    if (!canvas) return;
+    const drag = dragRef.current;
+    drag.active = false;
+    canvas.releasePointerCapture?.(e.pointerId);
+
+    if (!drag.moved && simRef.current) {
+      const rect = canvas.getBoundingClientRect();
+      const mx = e.clientX - rect.left;
+      const my = e.clientY - rect.top;
+      const hitNode = hitTestNode(simRef.current.nodes, mx, my);
+      if (hitNode) {
+        onSelectUnit(hitNode.id);
+        return;
+      }
+      const hitEdge = hitTestEdge(lastEdgesRef.current, mx, my);
+      if (hitEdge) {
+        onSelectEdge?.(hitEdge.id);
+      }
+    }
+  };
+
+  const handleWheel = (e) => {
+    e.preventDefault();
+    const delta = e.deltaY > 0 ? 0.92 : 1.08;
+    camRef.current.zoom = Math.max(0.6, Math.min(2.3, camRef.current.zoom * delta));
+  };
+
+  const handleResetView = () => {
+    camRef.current = { ...DEFAULT_CAM };
+    setRelationFilter('ALL');
+    setSubjectFilter('ALL');
+  };
+
+  const focusUnit = unitMap.get(hoverInfo.unitId || selectedUnitId) || null;
+  const focusEdge = !hoverInfo.unitId ? edgeMap.get(hoverInfo.edgeId || selectedEdgeId) || null : null;
+
+  const connectedUnitIds = useMemo(() => {
+    if (!selectedUnitId) return [];
+    const ids = new Set([selectedUnitId]);
+    for (const e of edges) {
+      if (e.sourceUnitId === selectedUnitId) ids.add(e.targetUnitId);
+      if (e.targetUnitId === selectedUnitId) ids.add(e.sourceUnitId);
+    }
+    return Array.from(ids);
+  }, [selectedUnitId, edges]);
 
   return (
-    <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
-      <div className="px-4 py-3 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="text-xs font-semibold text-slate-600 mr-1">교과 간 교차 현황</span>
-          {subjectPairSummary.map((pair) => (
-            <span
-              key={pair.key}
-              className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-medium border tabular-nums ${
-                pair.conflicts > 0
-                  ? 'bg-red-50 text-red-700 border-red-200'
-                  : pair.type === 'THEMATIC'
-                  ? 'bg-teal-50 text-teal-800 border-teal-200'
-                  : 'bg-white text-slate-700 border-slate-200'
+    <div
+      ref={containerRef}
+      className="relative h-full w-full rounded-xl overflow-hidden border border-slate-800/80 bg-[#070B12] select-none"
+    >
+      <canvas
+        ref={canvasRef}
+        onPointerDown={handlePointerDown}
+        onPointerMove={handlePointerMove}
+        onPointerUp={handlePointerUp}
+        onPointerCancel={handlePointerUp}
+        onPointerLeave={() => {
+          dragRef.current.active = false;
+          if (hoverRef.current.unitId || hoverRef.current.edgeId) {
+            hoverRef.current = { unitId: null, edgeId: null };
+            setHoverInfo({ unitId: null, edgeId: null });
+          }
+        }}
+        onWheel={handleWheel}
+        style={{ touchAction: 'none' }}
+        className="block w-full h-full cursor-grab"
+      />
+
+      {/* 상단 최소 플로팅 컨트롤 바 */}
+      <div className="pointer-events-none absolute top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2">
+        <div className="pointer-events-auto flex flex-wrap items-center gap-1.5 rounded-lg bg-slate-950/70 border border-white/10 px-2 py-1.5 backdrop-blur-md">
+          {[
+            { id: 'ALL', label: '전체' },
+            { id: 'CONFLICT', label: '위계 역전' },
+            { id: 'THEMATIC', label: '주제 통합' },
+          ].map((btn) => (
+            <button
+              key={btn.id}
+              type="button"
+              onClick={() => setRelationFilter(btn.id)}
+              className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors cursor-pointer ${
+                relationFilter === btn.id
+                  ? 'bg-amber-400 text-slate-950 font-semibold'
+                  : 'text-slate-300 hover:bg-white/10'
               }`}
             >
-              {pair.key}
-              <span className="opacity-75">({pair.total}건)</span>
-              {pair.conflicts > 0 && (
-                <span className="font-semibold text-red-600">· 역전 {pair.conflicts}</span>
-              )}
-            </span>
+              {btn.label}
+            </button>
           ))}
+
+          <span className="w-px h-4 bg-white/15 mx-1" />
+
+          <button
+            type="button"
+            onClick={() => setSubjectFilter('ALL')}
+            className={`px-2 py-1 text-[11px] font-medium rounded-md cursor-pointer ${
+              subjectFilter === 'ALL' ? 'bg-white/15 text-white' : 'text-slate-400 hover:text-white'
+            }`}
+          >
+            전체 교과
+          </button>
+          {activeSubjects.map((subj) => {
+            const active = subjectFilter === subj;
+            return (
+              <button
+                key={subj}
+                type="button"
+                onClick={() => setSubjectFilter(active ? 'ALL' : subj)}
+                className={`inline-flex items-center gap-1 px-2 py-1 text-[11px] font-medium rounded-md cursor-pointer transition-colors ${
+                  active ? 'bg-white/20 text-white' : 'text-slate-300 hover:bg-white/10'
+                }`}
+              >
+                <span
+                  className="w-2 h-2 rounded-full shrink-0"
+                  style={{ backgroundColor: SUBJECT_NODE_COLOR[subj] || '#CBD5E1' }}
+                />
+                {subj}
+              </button>
+            );
+          })}
         </div>
 
-        {activeConcept && (
-          <div className="flex items-center gap-2">
+        <div className="pointer-events-auto flex items-center gap-1.5">
+          {selectedUnitId && connectedUnitIds.length >= 2 && (
             <button
               type="button"
-              onClick={() => onBatchCheckUnits(Array.from(activeConnectedUnitIds))}
-              className="inline-flex items-center gap-1.5 px-3 py-1 text-xs font-semibold text-white bg-teal-600 rounded-md hover:bg-teal-700 cursor-pointer"
+              onClick={() => onBatchCheckUnits(connectedUnitIds)}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-950 bg-teal-400 rounded-lg hover:bg-teal-300 cursor-pointer"
             >
               <PlusSquare className="w-3.5 h-3.5" />
-              연결된 {activeConnectedUnitIds.size}개 단원 통합 빌더에 담기
+              연결 {connectedUnitIds.length}개 단원 통합 담기
             </button>
-            <button
-              type="button"
-              onClick={() => setActiveConceptId(null)}
-              className="px-2.5 py-1 text-xs text-slate-600 bg-white border border-slate-200 rounded-md hover:bg-slate-100 cursor-pointer"
-            >
-              필터 해제
-            </button>
-          </div>
-        )}
-      </div>
-
-      <div className="flex-1 overflow-auto p-4 flex justify-center bg-slate-50/40">
-        <div style={{ width: CANVAS_W, height: graph.height + 36 }} className="relative shrink-0">
-          <div className="grid grid-cols-3 text-xs font-semibold text-slate-500 pb-2 px-6">
-            <div>원리·기능 직접 지도 단원</div>
-            <div className="text-center">공통 개념·주제 허브 (클릭하여 포커스)</div>
-            <div className="text-right">타 교과 활용 및 주제 통합 단원</div>
-          </div>
-
-          <div style={{ width: CANVAS_W, height: graph.height }} className="relative">
-            <svg width={CANVAS_W} height={graph.height} className="absolute inset-0 pointer-events-none">
-              {graph.links.map((link) => {
-                const dimmed = activeConceptId && link.conceptId !== activeConceptId;
-                const midX = (link.x1 + link.x2) / 2;
-                const path = `M ${link.x1} ${link.y1} C ${midX} ${link.y1}, ${midX} ${link.y2}, ${link.x2} ${link.y2}`;
-
-                let stroke = '#3B82F6';
-                let dash = undefined;
-                if (link.kind === 'TOPIC_LINK') {
-                  stroke = '#0D9488';
-                  dash = '4 4';
-                } else if (link.conflict) {
-                  stroke = '#DC2626';
-                  dash = '6 4';
-                }
-
-                return (
-                  <path
-                    key={link.id}
-                    d={path}
-                    fill="none"
-                    stroke={stroke}
-                    strokeWidth={dimmed ? 1 : link.conflict ? 2.4 : 1.8}
-                    strokeDasharray={dash}
-                    strokeOpacity={dimmed ? 0.12 : 0.8}
-                  />
-                );
-              })}
-            </svg>
-
-            {graph.leftNodes.map(({ item: u, x, y }) => {
-              const dimmed = activeConceptId && !activeConnectedUnitIds.has(u.id);
-              return (
-                <button
-                  key={`left-${u.id}`}
-                  type="button"
-                  onClick={() => onSelectUnit(u.id)}
-                  style={{ left: x, top: y, width: COL_W, height: NODE_H }}
-                  className={`absolute px-3 py-2 rounded-lg border bg-white text-left transition-opacity cursor-pointer hover:border-blue-500 ${
-                    dimmed ? 'opacity-25 border-slate-200' : 'border-slate-300 shadow-2xs'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-1.5">
-                    <span
-                      className={`px-1.5 py-0.2 text-[10px] font-semibold rounded border ${
-                        SUBJECT_BADGE_STYLE[u.subject]
-                      }`}
-                    >
-                      {u.subject} {u.semester}-{u.unitNumber}
-                    </span>
-                    <span className="text-[11px] text-slate-500 tabular-nums">
-                      {u.plannedWeekStart}~{u.plannedWeekEnd}주
-                    </span>
-                  </div>
-                  <div className="text-xs font-semibold text-slate-900 truncate mt-1">
-                    {u.title}
-                  </div>
-                </button>
-              );
-            })}
-
-            {graph.centerNodes.map(({ item: c, x, y }) => {
-              const isSelected = activeConceptId === c.id;
-              const dimmed = activeConceptId && !isSelected;
-              const hasConflict = graph.conflictConceptIds.has(c.id);
-
-              return (
-                <button
-                  key={c.id}
-                  type="button"
-                  onClick={() => setActiveConceptId(isSelected ? null : c.id)}
-                  style={{ left: x, top: y, width: COL_W, height: NODE_H }}
-                  className={`absolute px-3 py-2 rounded-lg border text-left transition-all cursor-pointer ${
-                    isSelected
-                      ? 'ring-2 ring-slate-900 bg-white border-slate-900'
-                      : hasConflict
-                      ? 'bg-red-50/90 border-red-300 hover:border-red-500'
-                      : c.type === 'TOPIC'
-                      ? 'bg-teal-50/85 border-teal-300 hover:border-teal-500'
-                      : 'bg-blue-50/70 border-blue-200 hover:border-blue-400'
-                  } ${dimmed ? 'opacity-30' : ''}`}
-                >
-                  <div className="flex items-center justify-between gap-1">
-                    <span
-                      className={`text-[10px] font-semibold px-1.5 py-0.2 rounded ${
-                        c.type === 'TOPIC'
-                          ? 'bg-teal-100 text-teal-800'
-                          : 'bg-blue-100 text-blue-800'
-                      }`}
-                    >
-                      {c.type === 'TOPIC' ? '통합 주제 허브' : '선수 기능 허브'}
-                    </span>
-                    {hasConflict ? (
-                      <span className="inline-flex items-center gap-0.5 text-[10px] font-semibold text-red-600">
-                        <AlertCircle className="w-3 h-3" /> 위계 역전
-                      </span>
-                    ) : (
-                      <span className="inline-flex items-center gap-0.5 text-[10px] text-slate-500">
-                        <CheckCircle2 className="w-3 h-3 text-emerald-600" /> 정상
-                      </span>
-                    )}
-                  </div>
-                  <div className="text-xs font-semibold text-slate-900 truncate mt-1 flex items-center gap-1">
-                    <Layers className="w-3.5 h-3.5 text-slate-500 shrink-0" />
-                    <span className="truncate">{c.canonicalName}</span>
-                  </div>
-                </button>
-              );
-            })}
-
-            {graph.rightNodes.map(({ item: u, x, y }) => {
-              const dimmed = activeConceptId && !activeConnectedUnitIds.has(u.id);
-              return (
-                <button
-                  key={`right-${u.id}`}
-                  type="button"
-                  onClick={() => onSelectUnit(u.id)}
-                  style={{ left: x, top: y, width: COL_W, height: NODE_H }}
-                  className={`absolute px-3 py-2 rounded-lg border bg-white text-left transition-opacity cursor-pointer hover:border-blue-500 ${
-                    dimmed ? 'opacity-25 border-slate-200' : 'border-slate-300 shadow-2xs'
-                  }`}
-                >
-                  <div className="flex items-center justify-between gap-1.5">
-                    <span
-                      className={`px-1.5 py-0.2 text-[10px] font-semibold rounded border ${
-                        SUBJECT_BADGE_STYLE[u.subject]
-                      }`}
-                    >
-                      {u.subject} {u.semester}-{u.unitNumber}
-                    </span>
-                    <span className="text-[11px] text-slate-500 tabular-nums">
-                      {u.plannedWeekStart}~{u.plannedWeekEnd}주
-                    </span>
-                  </div>
-                  <div className="text-xs font-semibold text-slate-900 truncate mt-1">
-                    {u.title}
-                  </div>
-                </button>
-              );
-            })}
-          </div>
+          )}
+          <button
+            type="button"
+            title={autoRotate ? '회전 멈춤' : '자동 회전'}
+            aria-label={autoRotate ? '회전 멈춤' : '자동 회전'}
+            onClick={() => setAutoRotate((v) => !v)}
+            className="p-2 rounded-lg bg-slate-950/70 border border-white/10 text-slate-200 hover:bg-white/10 backdrop-blur-md cursor-pointer"
+          >
+            {autoRotate ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
+          </button>
+          <button
+            type="button"
+            title="시점 초기화"
+            aria-label="시점 초기화"
+            onClick={handleResetView}
+            className="p-2 rounded-lg bg-slate-950/70 border border-white/10 text-slate-200 hover:bg-white/10 backdrop-blur-md cursor-pointer"
+          >
+            <RotateCcw className="w-3.5 h-3.5" />
+          </button>
         </div>
       </div>
+
+      {/* 하단 좌측 미니멀 범례 */}
+      <div className="pointer-events-none absolute bottom-3 left-3 flex items-center gap-3 rounded-lg bg-slate-950/70 border border-white/10 px-3 py-1.5 text-[11px] text-slate-300 backdrop-blur-md">
+        <span className="inline-flex items-center gap-1.5">
+          <span className="w-3.5 h-0.5 rounded bg-[#F5C451]" /> 선수
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="w-3.5 h-0.5 rounded bg-[#F87171]" /> 위계 역전
+        </span>
+        <span className="inline-flex items-center gap-1.5">
+          <span className="w-3.5 h-0.5 rounded bg-[#2DD4BF]" /> 주제 통합
+        </span>
+      </div>
+
+      {/* 하단 우측 포커스 요약 카드 */}
+      {(focusUnit || focusEdge) && (
+        <div className="pointer-events-none absolute bottom-3 right-3 max-w-xs rounded-lg bg-slate-950/82 border border-white/15 px-3.5 py-2.5 text-xs text-slate-100 backdrop-blur-md">
+          {focusUnit ? (
+            <div className="space-y-1">
+              <div className="flex items-center gap-2 text-[11px] tabular-nums">
+                <span
+                  className="w-2 h-2 rounded-full shrink-0"
+                  style={{ backgroundColor: SUBJECT_NODE_COLOR[focusUnit.subject] }}
+                />
+                <span className="font-semibold text-slate-200">
+                  {focusUnit.subject} {focusUnit.semester}-{focusUnit.unitNumber}
+                </span>
+                <span className="text-slate-400">
+                  {focusUnit.plannedWeekStart}~{focusUnit.plannedWeekEnd}주
+                </span>
+              </div>
+              <div className="font-semibold text-white leading-snug">{focusUnit.title}</div>
+            </div>
+          ) : (
+            <div className="space-y-1">
+              <div className="flex items-center gap-1.5 text-[11px] font-semibold">
+                {isEdgeInConflict(focusEdge, unitMap) ? (
+                  <span className="inline-flex items-center gap-1 text-red-400">
+                    <AlertTriangle className="w-3.5 h-3.5" /> 위계 역전
+                  </span>
+                ) : (
+                  <span className={focusEdge.type === 'THEMATIC' ? 'text-teal-300' : 'text-amber-300'}>
+                    {focusEdge.type === 'THEMATIC' ? '주제 통합' : '선수 연계'}
+                  </span>
+                )}
+              </div>
+              <p className="text-[11px] text-slate-300 line-clamp-2 leading-relaxed">
+                {focusEdge.rationale}
+              </p>
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 }

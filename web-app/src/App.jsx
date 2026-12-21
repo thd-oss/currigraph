@@ -21,7 +21,7 @@ export default function App() {
   const [hasLocalOverrides, setHasLocalOverrides] = useState(false);
   const [syncStatus, setSyncStatus] = useState(IS_STATIC_MODE ? '브라우저 저장' : '저장됨');
 
-  const [activeView, setActiveView] = useState('TIMELINE');
+  const [activeView, setActiveView] = useState('NETWORK');
   const [inspectorTab, setInspectorTab] = useState('CONFLICTS');
 
   const [selectedUnitId, setSelectedUnitId] = useState(null);
@@ -244,18 +244,6 @@ export default function App() {
           <div className="inline-flex p-0.5 bg-slate-100 border border-slate-200 rounded-lg text-xs font-semibold">
             <button
               type="button"
-              onClick={() => setActiveView('TIMELINE')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors cursor-pointer ${
-                activeView === 'TIMELINE'
-                  ? 'bg-white text-slate-900 shadow-2xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <GitBranch className="w-3.5 h-3.5" />
-              34주 타임라인 & 위계도
-            </button>
-            <button
-              type="button"
               onClick={() => setActiveView('NETWORK')}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors cursor-pointer ${
                 activeView === 'NETWORK'
@@ -264,7 +252,19 @@ export default function App() {
               }`}
             >
               <Network className="w-3.5 h-3.5" />
-              교과 간 개념·주제 관계망
+              3D 개념 관계망
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveView('TIMELINE')}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors cursor-pointer ${
+                activeView === 'TIMELINE'
+                  ? 'bg-white text-slate-900 shadow-2xs'
+                  : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              <GitBranch className="w-3.5 h-3.5" />
+              34주 타임라인
             </button>
             <button
               type="button"
@@ -326,9 +326,16 @@ export default function App() {
               units={data.units}
               concepts={data.concepts}
               edges={data.edges}
+              themes={data.themes}
+              selectedUnitId={selectedUnitId}
+              selectedEdgeId={selectedEdgeId}
               onSelectUnit={(uid) => {
                 setSelectedUnitId(uid);
                 setInspectorTab('UNIT');
+              }}
+              onSelectEdge={(eid) => {
+                setSelectedEdgeId(eid);
+                setInspectorTab('CONFLICTS');
               }}
               onBatchCheckUnits={(unitIds) => {
                 setCheckedUnitIds(unitIds);

@@ -29,7 +29,8 @@ export default function SwimlaneTimeline({
   onCommitUnitWeeks,
 }) {
   const [compact, setCompact] = useState(true);
-  const [edgeFilter, setEdgeFilter] = useState('ALL');
+  const [edgeFilter, setEdgeFilter] = useState('FOCUS');
+  const [hoveredUnitId, setHoveredUnitId] = useState(null);
   const [dragInfo, setDragInfo] = useState(null);
   const dragRef = useRef(null);
 
@@ -162,8 +163,12 @@ export default function SwimlaneTimeline({
     setDragInfo({ unitId: unit.id });
   };
 
+  const focusUnitId = hoveredUnitId || selectedUnitId || null;
+
   const visibleEdges = useMemo(() => {
     if (edgeFilter === 'NONE') return [];
+
+    const hasFocus = Boolean(focusUnitId || selectedEdgeId);
 
     return edges
       .map((edge) => {
@@ -176,7 +181,14 @@ export default function SwimlaneTimeline({
         const conflict = isEdgeInConflict(edge, unitMap);
         const bridged = edge.type === 'REQUIRES' && edge.resolution?.mode === 'bridged';
         const ignored = edge.type === 'REQUIRES' && edge.resolution?.mode === 'ignored';
+        const isFocusedEdge =
+          selectedEdgeId === edge.id ||
+          (focusUnitId && (edge.sourceUnitId === focusUnitId || edge.targetUnitId === focusUnitId));
 
+        if (edgeFilter === 'FOCUS') {
+          if (hasFocus && !isFocusedEdge) return null;
+          if (!hasFocus && !conflict) return null;
+        }
         if (edgeFilter === 'CONFLICT' && !conflict) return null;
         if (edgeFilter === 'REQUIRES' && edge.type !== 'REQUIRES') return null;
         if (edgeFilter === 'THEMATIC' && edge.type !== 'THEMATIC') return null;
@@ -229,6 +241,7 @@ export default function SwimlaneTimeline({
           conflict,
           bridged,
           ignored,
+          isFocusedEdge: Boolean(isFocusedEdge),
           path: `M ${x1} ${y1} C ${cx1} ${cy1}, ${cx2} ${cy2}, ${x2} ${y2}`,
           midX,
           midY,
@@ -237,7 +250,7 @@ export default function SwimlaneTimeline({
         };
       })
       .filter(Boolean);
-  }, [edges, edgeFilter, layout.unitRects, unitMap, conceptsMap]);
+  }, [edges, edgeFilter, focusUnitId, selectedEdgeId, layout.unitRects, unitMap, conceptsMap]);
 
   return (
     <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
@@ -245,10 +258,11 @@ export default function SwimlaneTimeline({
         <div className="flex items-center gap-1.5">
           <span className="text-xs font-semibold text-slate-500 mr-1">관계선 표시</span>
           {[
-            { id: 'ALL', label: '전체' },
-            { id: 'CONFLICT', label: '위계 역전만' },
+            { id: 'FOCUS', label: '포커스' },
+            { id: 'CONFLICT', label: '위계 역전' },
             { id: 'REQUIRES', label: '선수 관계' },
             { id: 'THEMATIC', label: '주제 통합' },
+            { id: 'ALL', label: '전체' },
             { id: 'NONE', label: '숨김' },
           ].map((btn) => (
             <button
@@ -305,7 +319,6 @@ export default function SwimlaneTimeline({
               className="sticky left-0 z-40 shrink-0 bg-slate-100 border-r border-slate-200 px-3 py-2 flex flex-col justify-center"
             >
               <span className="text-xs font-semibold text-slate-700">교과 레인</span>
-              <span className="text-[11px] text-slate-500">드래그하여 주차 이동</span>
             </div>
 
             <div style={{ width: trackWidth }} className="flex flex-col">
@@ -419,6 +432,10 @@ export default function SwimlaneTimeline({
                       <div
                         key={unit.id}
                         onPointerDown={(e) => startDrag(e, unit)}
+                        onMouseEnter={() => setHoveredUnitId(unit.id)}
+                        onMouseLeave={() =>
+                          setHoveredUnitId((prev) => (prev === unit.id ? null : prev))
+                        }
                         style={{
                           left: rect.left,
                           top: rect.topInRow,
@@ -534,39 +551,39 @@ export default function SwimlaneTimeline({
               </defs>
 
               {visibleEdges.map((item) => {
-                const { edge, conflict, bridged, ignored, path } = item;
+                const { edge, conflict, bridged, ignored, isFocusedEdge, path } = item;
                 const isSelectedEdge = selectedEdgeId === edge.id;
-                const isRelatedToSelectedUnit =
-                  selectedUnitId &&
-                  (edge.sourceUnitId === selectedUnitId || edge.targetUnitId === selectedUnitId);
+                const hasFocus = Boolean(focusUnitId || selectedEdgeId);
+                const isAmbientFocus = edgeFilter === 'FOCUS' && !hasFocus;
+                const isRelated = isSelectedEdge || isFocusedEdge;
 
                 let stroke = '#3B82F6';
                 let dash = undefined;
-                let width = isSelectedEdge || isRelatedToSelectedUnit ? 2.4 : 1.5;
-                let opacity = isSelectedEdge || isRelatedToSelectedUnit ? 0.95 : 0.42;
+                let width = isRelated ? 2.4 : 1.3;
+                let opacity = isAmbientFocus ? 0.18 : isRelated ? 0.95 : 0.25;
                 let markerEnd = 'url(#arrow-valid)';
 
                 if (edge.type === 'THEMATIC') {
                   stroke = '#0D9488';
                   dash = '3 4';
                   markerEnd = undefined;
-                  opacity = isSelectedEdge || isRelatedToSelectedUnit ? 0.9 : 0.45;
+                  opacity = isRelated ? 0.92 : 0.24;
                 } else if (conflict) {
                   stroke = '#DC2626';
                   dash = '6 4';
-                  width = isSelectedEdge ? 3 : 2.3;
-                  opacity = 0.95;
-                  markerEnd = 'url(#arrow-conflict)';
+                  width = isRelated ? 2.8 : 1.5;
+                  opacity = isAmbientFocus ? 0.18 : isRelated ? 0.96 : 0.35;
+                  markerEnd = isAmbientFocus ? undefined : 'url(#arrow-conflict)';
                 } else if (bridged) {
                   stroke = '#D97706';
                   dash = '5 3';
-                  width = 2;
-                  opacity = 0.85;
+                  width = isRelated ? 2.2 : 1.5;
+                  opacity = isRelated ? 0.9 : 0.35;
                   markerEnd = 'url(#arrow-bridge)';
                 } else if (ignored) {
                   stroke = '#94A3B8';
                   dash = '2 4';
-                  opacity = 0.35;
+                  opacity = 0.22;
                 }
 
                 return (
@@ -594,7 +611,11 @@ export default function SwimlaneTimeline({
             </svg>
 
             {visibleEdges
-              .filter((item) => item.conflict || item.bridged)
+              .filter(
+                (item) =>
+                  (item.conflict || item.bridged) &&
+                  item.isFocusedEdge
+              )
               .map((item) => (
                 <button
                   key={`badge-${item.edge.id}`}

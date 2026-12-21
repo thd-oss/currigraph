@@ -1,9 +1,17 @@
 @import "tailwindcss";
 
 @layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+    overflow-x: clip;
+  }
+
   body {
     font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
     word-break: keep-all;
     overflow-wrap: break-word;
+    overscroll-behavior: none;
+    overflow-x: clip;
   }
 }
