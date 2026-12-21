@@ -12,6 +12,7 @@ import RecommendationDrawer from './components/RecommendationDrawer.jsx';
 import ProjectLessonStudio from './components/ProjectLessonStudio.jsx';
 import DriveSyncDialog from './components/DriveSyncDialog.jsx';
 import AdvancedWorkspace from './components/AdvancedWorkspace.jsx';
+import ConfirmDialog from './components/ui/ConfirmDialog.jsx';
 import { TOTAL_WEEKS, isEdgeInConflict } from './utils/graphLogic.js';
 import { SEMESTER_SPLIT_WEEK, buildDefaultScheduleForTheme, recalculateThemeHours } from './utils/coverageEngine.js';
 import { computeAdvancedAudit } from './utils/advancedEngine.js';
@@ -21,27 +22,10 @@ import {
   pullAllFromSheets, syncAllToSheets, createProjectDriveFolder, listProjectDriveFiles,
 } from './utils/dataStore.js';
 
-const STD_NAV_ITEMS = [
-  { id: 'NETWORK', label: '3D 관계망·추천', Icon: Network },
-  { id: 'BOARD', label: '학기 설계 보드', Icon: GitBranch },
-  { id: 'AUDIT', label: '달성·누락 점검', Icon: ClipboardCheck },
-  { id: 'RESOURCES', label: '원문·교과서', Icon: FolderOpen },
-];
-const ADV_NAV_ITEMS = [
-  { id: 'ADV_ASSEMBLE', label: '해체·주제 조립', Icon: Puzzle },
-  { id: 'ADV_AUDIT', label: '내용·성취기준 점검', Icon: ClipboardCheck },
-  { id: 'RESOURCES', label: '원문·교과서', Icon: FolderOpen },
-];
-const SYNC_ICON = {
-  bridge: { Icon: Cloud, color: 'text-emerald-600' },
-  'local-api': { Icon: HardDrive, color: 'text-slate-600' },
-  snapshot: { Icon: Database, color: 'text-amber-600' },
-  'snapshot-override': { Icon: Database, color: 'text-amber-600' },
-};
-const EMPTY_DATA = {
-  standards: [], concepts: [], units: [], edges: [], themes: [],
-  recommendations: [], content_atoms: [], advanced_modules: [], advanced_templates: [], sources: null,
-};
+const STD_NAV_ITEMS = [{ id: 'NETWORK', label: '3D 관계망', Icon: Network }, { id: 'BOARD', label: '학기 보드', Icon: GitBranch }, { id: 'AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '원문', Icon: FolderOpen }];
+const ADV_NAV_ITEMS = [{ id: 'ADV_ASSEMBLE', label: '해체 조립', Icon: Puzzle }, { id: 'ADV_AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '원문', Icon: FolderOpen }];
+const SYNC_ICON = { bridge: { Icon: Cloud, color: 'text-emerald-600' }, 'local-api': { Icon: HardDrive, color: 'text-slate-600' }, snapshot: { Icon: Database, color: 'text-amber-600' }, 'snapshot-override': { Icon: Database, color: 'text-amber-600' } };
+const EMPTY_DATA = { standards: [], concepts: [], units: [], edges: [], themes: [], recommendations: [], content_atoms: [], advanced_modules: [], advanced_templates: [], sources: null };
 
 function buildAdoptedTheme(rec, curUnitMap) {
   const start = rec.recommendedWeekStart ?? rec.plannedWeekStart ?? 1;
@@ -86,6 +70,7 @@ export default function App() {
   const [showRecommendations, setShowRecommendations] = useState(false);
   const [studioThemeId, setStudioThemeId] = useState(null);
   const [syncDialogOpen, setSyncDialogOpen] = useState(false);
+  const [confirmState, setConfirmState] = useState(null);
 
   const commitData = useCallback((nextData) => { dataRef.current = nextData; setData(nextData); }, []);
 
@@ -244,9 +229,12 @@ export default function App() {
   const handleDisconnectBridge = useCallback(async () => { clearBridgeConfig(); applyLoaded(await loadWorkspaceData()); }, [applyLoaded]);
   const handlePullFromSheets = useCallback(async () => applyLoaded(await pullAllFromSheets()), [applyLoaded]);
   const handlePushToSheets = useCallback(async () => { setSyncStatus('시트 저장 중...'); await syncAllToSheets(dataRef.current); setSyncStatus('시트 동기화됨'); }, []);
-  const handleResetOverrides = useCallback(async () => {
-    if (!window.confirm('이 브라우저에서 수정한 일정을 기본값으로 되돌릴까요?')) return;
-    try { applyLoaded(await clearStaticOverrides()); } catch (err) { setSyncStatus(`초기화 실패: ${err.message}`); }
+  const handleResetOverrides = useCallback(() => {
+    setConfirmState({
+      title: '수정 내역 초기화', message: '이 브라우저에서 수정한 일정을 기본값으로 되돌릴까요?',
+      confirmLabel: '초기화', destructive: true,
+      onConfirm: async () => { setConfirmState(null); try { applyLoaded(await clearStaticOverrides()); } catch (err) { setSyncStatus(`초기화 실패: ${err.message}`); } },
+    });
   }, [applyLoaded]);
 
   const handleToggleCheckUnit = useCallback((unitId) => {
@@ -265,7 +253,7 @@ export default function App() {
   }, [unitMap, handleSelectUnit]);
 
   if (loading) {
-    return <div className="h-screen flex items-center justify-center text-sm text-slate-500">교육과정 데이터를 불러오는 중...</div>;
+    return <div className="h-dvh flex items-center justify-center text-sm text-[var(--ink-tertiary)]">교육과정 데이터를 불러오는 중...</div>;
   }
 
   const syncVisual = SYNC_ICON[syncSource] || SYNC_ICON.snapshot;
@@ -276,16 +264,16 @@ export default function App() {
   const advSum = advancedAudit.summary;
 
   return (
-    <div className="h-screen flex flex-col bg-slate-50 text-slate-900 overflow-hidden">
-      <header className="px-4 py-2.5 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
+    <div className="h-dvh flex flex-col bg-[var(--bg-canvas)] text-[var(--ink-primary)] overflow-hidden">
+      <header className="px-4 py-2.5 bg-[var(--bg-surface)] border-b border-[var(--border-hairline)] flex flex-wrap items-center justify-between gap-2.5 shrink-0">
         <div className="flex items-center gap-2.5">
           <div className="flex items-center gap-1.5">
             <h1 className="text-base font-bold tracking-tight text-slate-900">CurriGraph</h1>
-            <span className="px-1.5 py-0.5 text-[11px] font-medium bg-slate-100 text-slate-600 rounded-md">3학년</span>
+            <span className="px-1.5 py-0.5 text-[11px] font-medium bg-[var(--bg-subtle)] text-slate-600 rounded-md whitespace-nowrap shrink-0">3학년</span>
           </div>
-          <div className="inline-flex p-0.5 bg-slate-100 border border-slate-200 rounded-lg text-[11px] font-semibold">
-            <button type="button" onClick={() => handleSwitchMode('STANDARD')} className={`px-2 py-1 rounded-md cursor-pointer transition-colors whitespace-nowrap ${appMode === 'STANDARD' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>표준</button>
-            <button type="button" onClick={() => handleSwitchMode('ADVANCED')} className={`px-2 py-1 rounded-md cursor-pointer transition-colors whitespace-nowrap ${appMode === 'ADVANCED' ? 'bg-teal-600 text-white shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>고급 · 해체 조립</button>
+          <div className="inline-flex p-0.5 bg-[var(--bg-subtle)] border border-[var(--border-hairline)] rounded-lg text-[11px] font-semibold">
+            <button type="button" onClick={() => handleSwitchMode('STANDARD')} className={`px-2 py-1 rounded-md cursor-pointer whitespace-nowrap ${appMode === 'STANDARD' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>표준</button>
+            <button type="button" onClick={() => handleSwitchMode('ADVANCED')} className={`px-2 py-1 rounded-md cursor-pointer whitespace-nowrap ${appMode === 'ADVANCED' ? 'bg-[var(--accent-solid)] text-white shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>고급</button>
           </div>
           <div className="hidden 2xl:flex items-center gap-1.5 pl-2.5 border-l border-slate-200 text-xs tabular-nums">
             {appMode === 'STANDARD' ? (
@@ -310,13 +298,13 @@ export default function App() {
           </div>
         </div>
         <div className="flex items-center gap-2">
-          <nav className="inline-flex p-0.5 bg-slate-100 border border-slate-200 rounded-lg text-xs font-semibold">
+          <nav className="inline-flex p-0.5 bg-[var(--bg-subtle)] border border-[var(--border-hairline)] rounded-lg text-xs font-semibold">
             {navItems.map(({ id, label, Icon }) => (
-              <button key={id} type="button" onClick={() => setActiveView(id)} className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md transition-colors cursor-pointer whitespace-nowrap ${activeView === id ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}><Icon className="w-3.5 h-3.5" /> {label}</button>
+              <button key={id} type="button" onClick={() => setActiveView(id)} className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md cursor-pointer whitespace-nowrap ${activeView === id ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}><Icon className="w-3.5 h-3.5 shrink-0" /> {label}</button>
             ))}
           </nav>
-          <button type="button" onClick={() => setSyncDialogOpen(true)} className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 px-2.5 py-1.5 rounded-md cursor-pointer whitespace-nowrap"><SyncIcon className={`w-3.5 h-3.5 ${syncVisual.color}`} /><span>{syncStatus}</span></button>
-          {IS_STATIC_MODE && hasLocalOverrides && (<button type="button" onClick={handleResetOverrides} title="브라우저 수정 내역 초기화" aria-label="브라우저 수정 내역 초기화" className="p-1.5 text-slate-500 hover:text-red-700 bg-slate-50 border border-slate-200 rounded-md cursor-pointer"><RotateCcw className="w-3.5 h-3.5" /></button>)}
+          <button type="button" onClick={() => setSyncDialogOpen(true)} className="cg-press inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-700 bg-[var(--bg-subtle)] hover:bg-slate-200/70 border border-[var(--border-hairline)] px-2.5 py-1.5 rounded-md cursor-pointer whitespace-nowrap"><SyncIcon className={`w-3.5 h-3.5 shrink-0 ${syncVisual.color}`} /><span>{syncStatus}</span></button>
+          {IS_STATIC_MODE && hasLocalOverrides && (<button type="button" onClick={handleResetOverrides} title="브라우저 수정 내역 초기화" aria-label="브라우저 수정 내역 초기화" className="cg-press p-1.5 text-slate-500 hover:text-red-700 bg-[var(--bg-subtle)] border border-[var(--border-hairline)] rounded-md cursor-pointer"><RotateCcw className="w-3.5 h-3.5" /></button>)}
         </div>
       </header>
       <main className="flex-1 flex flex-col lg:flex-row gap-3 p-3 overflow-hidden">
@@ -344,6 +332,7 @@ export default function App() {
         <ProjectLessonStudio theme={studioTheme} units={data.units} standardsMap={standardsMap} bridgeConnected={bridgeConnected} onUpdateTheme={handleUpdateTheme} onDeleteTheme={handleDeleteTheme} onCreateProjectFolder={handleCreateProjectFolder} onListProjectFiles={handleListProjectFiles} onOpenSyncDialog={() => setSyncDialogOpen(true)} onClose={() => setStudioThemeId(null)} />
       )}
       <DriveSyncDialog open={syncDialogOpen} onClose={() => setSyncDialogOpen(false)} sources={data.sources} syncStatus={syncStatus} syncSource={syncSource} onSaveBridgeConfig={handleSaveBridgeConfig} onDisconnectBridge={handleDisconnectBridge} onPullFromSheets={handlePullFromSheets} onPushToSheets={handlePushToSheets} />
+      <ConfirmDialog open={Boolean(confirmState)} title={confirmState?.title} message={confirmState?.message} confirmLabel={confirmState?.confirmLabel} destructive={confirmState?.destructive} onConfirm={confirmState?.onConfirm} onCancel={() => setConfirmState(null)} />
     </div>
   );
 }

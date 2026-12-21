@@ -6,10 +6,10 @@ export const SUBJECT_NODE_COLOR = {
   사회: '#FBBF24',
   과학: '#34D399',
   도덕: '#22D3EE',
-  음악: '#A78BFA',
-  미술: '#FB923C',
+  음악: '#FB923C',
+  미술: '#FACC15',
   체육: '#A3E635',
-  영어: '#818CF8',
+  영어: '#60A5FA',
 };
 
 const EDGE_PALETTE = {

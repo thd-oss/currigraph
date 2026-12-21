@@ -615,51 +615,37 @@ export default function InspectorPanel({
                   </label>
                 </div>
 
-                <label className="block text-[11px] font-medium text-slate-700">
-                  차시 통합 운영 흐름 메모
-                  <textarea
-                    rows={3}
-                    value={themeForm.sequenceMemo}
-                    onChange={(e) => setThemeForm({ ...themeForm, sequenceMemo: e.target.value })}
-                    className="mt-1 w-full px-2.5 py-1.5 text-xs bg-white border border-slate-300 rounded-md"
-                  />
-                </label>
+                <details className="rounded-lg bg-[var(--bg-subtle)] px-2.5 py-2 text-xs">
+                  <summary className="cursor-pointer font-semibold text-slate-700 select-none">세부 운영 설정</summary>
+                  <div className="mt-2 space-y-2">
+                    <label className="block text-[11px] font-medium text-slate-700">
+                      차시 통합 운영 흐름 메모
+                      <textarea
+                        rows={3}
+                        value={themeForm.sequenceMemo}
+                        onChange={(e) => setThemeForm({ ...themeForm, sequenceMemo: e.target.value })}
+                        className="mt-1 w-full px-2.5 py-1.5 text-xs bg-white border border-slate-300 rounded-md"
+                      />
+                    </label>
+                    <label className="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
+                      <input
+                        type="checkbox"
+                        checked={themeForm.alignUnitWeeks}
+                        onChange={(e) =>
+                          setThemeForm({ ...themeForm, alignUnitWeeks: e.target.checked })
+                        }
+                      />
+                      <span>저장 시 선택 단원 주차를 통합 블록 주차로 정렬</span>
+                    </label>
+                  </div>
+                </details>
 
-                <label className="flex items-center gap-2 text-xs text-slate-700 cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={themeForm.alignUnitWeeks}
-                    onChange={(e) =>
-                      setThemeForm({ ...themeForm, alignUnitWeeks: e.target.checked })
-                    }
-                  />
-                  <span>저장 시 선택 단원들의 시작 주차를 통합 블록 주차로 함께 정렬</span>
-                </label>
-
-                <div className="flex flex-col gap-1.5 pt-1">
+                <div className="pt-1">
                   <button
                     type="submit"
-                    className="w-full py-2 text-xs font-semibold text-white bg-teal-600 rounded-md hover:bg-teal-700 cursor-pointer"
+                    className="cg-press w-full py-2 text-xs font-semibold text-white bg-[var(--accent-solid)] rounded-lg hover:bg-[var(--accent-hover)] cursor-pointer"
                   >
-                    통합 수업 블록 저장
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={handleCopyPrompt}
-                    className="w-full py-1.5 px-2.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded-md hover:bg-slate-50 inline-flex items-center justify-center gap-1.5 cursor-pointer"
-                  >
-                    {copiedPrompt ? (
-                      <>
-                        <Check className="w-3.5 h-3.5 text-emerald-600" />
-                        <span>안티그래비티 지시문이 복사되었습니다</span>
-                      </>
-                    ) : (
-                      <>
-                        <Copy className="w-3.5 h-3.5 text-slate-500" />
-                        <span>안티그래비티 심화 설계 프롬프트 복사</span>
-                      </>
-                    )}
+                    통합 프로젝트 저장
                   </button>
                 </div>
               </form>

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { X, Sparkles, ArrowRight, CheckCircle2, FolderKanban } from 'lucide-react';
+import { X, Compass, CheckCircle2, FolderKanban } from 'lucide-react';
 import { SUBJECT_BADGE_STYLE } from '../utils/graphLogic.js';
 import { computeInstantGraphSuggestions } from '../utils/coverageEngine.js';
 
@@ -99,7 +99,7 @@ function RecommendationCard({
       )}
 
       {rec.rationale && (
-        <p className="text-[11px] text-slate-600 bg-slate-50 border border-slate-100 rounded-lg p-2 leading-relaxed">
+        <p className="text-[11px] text-slate-600 bg-[var(--bg-subtle)] rounded-lg p-2.5 leading-relaxed">
           {rec.rationale}
         </p>
       )}
@@ -109,7 +109,7 @@ function RecommendationCard({
           <button
             type="button"
             onClick={() => onOpenProjectStudio?.(adoptedTheme.id)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-800 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 transition-colors cursor-pointer"
+            className="cg-press inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-slate-800 bg-white border border-[var(--border-strong)] rounded-lg hover:bg-slate-50 cursor-pointer"
           >
             <FolderKanban className="w-3.5 h-3.5 text-teal-600" />
             스튜디오 열기
@@ -118,10 +118,9 @@ function RecommendationCard({
           <button
             type="button"
             onClick={() => onAdoptRecommendation?.(rec)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-teal-800 bg-teal-50 border border-teal-300 rounded-lg hover:bg-teal-600 hover:text-white hover:border-teal-600 transition-colors cursor-pointer"
+            className="cg-press inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-teal-800 bg-teal-50 border border-teal-300 rounded-lg hover:bg-[var(--accent-solid)] hover:text-white hover:border-[var(--accent-solid)] cursor-pointer"
           >
             프로젝트 채택
-            <ArrowRight className="w-3.5 h-3.5" />
           </button>
         )}
       </div>
@@ -186,7 +185,7 @@ export default function RecommendationDrawer({
 
   return (
     <div className="fixed inset-y-0 right-0 z-40 flex justify-end pointer-events-none" role="dialog" aria-label="추천 프로젝트">
-      <aside className="pointer-events-auto relative w-full max-w-[440px] h-full bg-white border-l border-slate-200 shadow-2xl flex flex-col">
+      <aside className="cg-drawer-enter pointer-events-auto relative w-full max-w-[440px] h-dvh bg-white border-l border-[var(--border-hairline)] flex flex-col pb-[env(safe-area-inset-bottom,0px)]" style={{ boxShadow: 'var(--shadow-overlay)' }}>
         <header className="px-5 py-4 border-b border-slate-200 flex items-center justify-between gap-3 shrink-0">
           <div className="flex items-center gap-2 min-w-0">
             <h2 className="text-base font-bold text-slate-900 truncate">추천 프로젝트</h2>
@@ -240,11 +239,11 @@ export default function RecommendationDrawer({
           </div>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-5 space-y-5">
+        <div className="scroll-pane flex-1 overflow-y-auto p-5 space-y-5">
           {selectedUnit && instantSuggestions.length > 0 && (
             <section className="space-y-2.5">
               <div className="flex items-center gap-1.5 text-xs font-bold text-teal-800">
-                <Sparkles className="w-3.5 h-3.5 text-teal-600" />
+                <Compass className="w-3.5 h-3.5 text-teal-600" />
                 <span>현재 단원 즉석 제안</span>
                 <span className="text-slate-500 font-medium truncate">
                   ({selectedUnit.subject} · {selectedUnit.title})

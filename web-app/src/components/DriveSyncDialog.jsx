@@ -1,8 +1,9 @@
 import React, { useEffect, useState, useRef } from 'react';
 import {
   X, ExternalLink, Cloud, HardDrive, Database, Eye, EyeOff,
-  MoreHorizontal, Download, Upload, Unlink, ChevronDown, ChevronUp,
+  Download, Upload, Unlink, ChevronDown, ChevronUp,
 } from 'lucide-react';
+import OverflowMenu from './ui/OverflowMenu.jsx';
 
 const STATUS_META = {
   bridge: { label: '연결됨', className: 'bg-emerald-50 text-emerald-700 border-emerald-200', Icon: Cloud },
@@ -18,29 +19,18 @@ export default function DriveSyncDialog({
   const [scriptUrl, setScriptUrl] = useState('');
   const [token, setToken] = useState('');
   const [showToken, setShowToken] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
   const [guideOpen, setGuideOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [errorText, setErrorText] = useState('');
-  const menuRef = useRef(null);
 
   useEffect(() => {
     if (!open) return undefined;
     const onKey = (e) => {
-      if (e.key === 'Escape') (menuOpen ? setMenuOpen(false) : onClose?.());
+      if (e.key === 'Escape') onClose?.();
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [open, menuOpen, onClose]);
-
-  useEffect(() => {
-    if (!menuOpen) return undefined;
-    const onDown = (e) => {
-      if (menuRef.current && !menuRef.current.contains(e.target)) setMenuOpen(false);
-    };
-    document.addEventListener('mousedown', onDown);
-    return () => document.removeEventListener('mousedown', onDown);
-  }, [menuOpen]);
+  }, [open, onClose]);
 
   if (!open) return null;
 
@@ -74,8 +64,8 @@ export default function DriveSyncDialog({
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="드라이브 및 시트 연결">
-      <div className="fixed inset-0 bg-slate-900/30 backdrop-blur-[1px]" onClick={onClose} aria-hidden="true" />
-      <div className="relative w-full max-w-lg bg-white border border-slate-200 rounded-2xl shadow-xl overflow-hidden flex flex-col max-h-[90vh]">
+      <div className="fixed inset-0 bg-slate-900/30" onClick={onClose} aria-hidden="true" />
+      <div className="cg-modal-enter relative w-full max-w-lg bg-white border border-[var(--border-hairline)] rounded-xl overflow-hidden flex flex-col max-h-[90dvh]" style={{ boxShadow: 'var(--shadow-overlay)' }}>
         <header className="px-5 py-4 border-b border-slate-200 flex items-center justify-between gap-3">
           <div className="flex items-center gap-2.5">
             <h2 className="text-base font-bold text-slate-900">드라이브 · 시트 연결</h2>
@@ -146,33 +136,19 @@ export default function DriveSyncDialog({
             )}
 
             <div className="flex items-center justify-between gap-2 pt-1">
-              <div className="relative" ref={menuRef}>
-                <button
-                  type="button"
-                  disabled={busy}
-                  onClick={() => setMenuOpen((v) => !v)}
-                  aria-label="동기화 추가 작업"
-                  aria-expanded={menuOpen}
-                  className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-semibold text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 cursor-pointer disabled:opacity-50"
-                >
-                  <MoreHorizontal className="w-4 h-4" /> 동기화 작업
-                </button>
-                {menuOpen && (
-                  <div className="absolute left-0 bottom-full mb-1.5 w-48 bg-white border border-slate-200 rounded-xl shadow-lg py-1 z-10 text-xs">
-                    <button type="button" disabled={busy || !isConnected} onClick={() => { setMenuOpen(false); runAction(onPullFromSheets); }} className="w-full px-3 py-2 flex items-center gap-2 text-left text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer">
-                      <Download className="w-3.5 h-3.5 text-slate-500" /> 시트에서 불러오기
-                    </button>
-                    <button type="button" disabled={busy || !isConnected} onClick={() => { setMenuOpen(false); runAction(onPushToSheets); }} className="w-full px-3 py-2 flex items-center gap-2 text-left text-slate-700 hover:bg-slate-50 disabled:opacity-40 cursor-pointer">
-                      <Upload className="w-3.5 h-3.5 text-slate-500" /> 시트에 저장
-                    </button>
-                    <div className="my-1 border-t border-slate-100" />
-                    <button type="button" disabled={busy || !isConnected} onClick={() => { setMenuOpen(false); runAction(onDisconnectBridge); }} className="w-full px-3 py-2 flex items-center gap-2 text-left text-red-700 hover:bg-red-50 disabled:opacity-40 cursor-pointer">
-                      <Unlink className="w-3.5 h-3.5" /> 연결 해제
-                    </button>
-                  </div>
-                )}
-              </div>
-              <button type="submit" disabled={busy} className="px-4 py-2 text-xs font-semibold text-white bg-teal-600 rounded-lg hover:bg-teal-700 transition-colors cursor-pointer disabled:opacity-50">
+              <OverflowMenu
+                ariaLabel="동기화 추가 작업"
+                buttonLabel="동기화 작업"
+                align="left"
+                placement="top"
+                disabled={busy}
+                items={[
+                  { id: 'pull', label: '시트에서 불러오기', icon: Download, disabled: !isConnected, onClick: () => runAction(onPullFromSheets) },
+                  { id: 'push', label: '시트에 저장', icon: Upload, disabled: !isConnected, onClick: () => runAction(onPushToSheets) },
+                  { id: 'disconnect', label: '연결 해제', icon: Unlink, destructive: true, dividerBefore: true, disabled: !isConnected, onClick: () => runAction(onDisconnectBridge) },
+                ]}
+              />
+              <button type="submit" disabled={busy} className="cg-press px-4 py-2 text-xs font-semibold text-white bg-[var(--accent-solid)] rounded-lg hover:bg-[var(--accent-hover)] cursor-pointer disabled:opacity-50">
                 {busy ? '확인 중...' : '연결 테스트 및 저장'}
               </button>
             </div>

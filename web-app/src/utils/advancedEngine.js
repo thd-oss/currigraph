@@ -9,7 +9,7 @@ export const CUSTOM_ACTIVITY_KINDS = [
 
 const MODULE_PALETTE = [
   '#0D9488', '#2563EB', '#059669', '#D97706',
-  '#0284C7', '#0F766E', '#4F46E5', '#B45309',
+  '#0284C7', '#0F766E', '#0369A1', '#B45309',
 ];
 
 function uniqueStrings(list) {

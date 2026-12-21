@@ -1,5 +1,5 @@
 import React, { useMemo, useRef, useState, useEffect } from 'react';
-import { AlertTriangle, CheckSquare, Square, Link2, Sparkles, ArrowLeftRight, FolderKanban } from 'lucide-react';
+import { AlertTriangle, CheckSquare, Square, Link2, Layers, ArrowLeftRight, FolderKanban } from 'lucide-react';
 import {
   SUBJECTS,
   TOTAL_WEEKS,
@@ -322,29 +322,19 @@ export default function SwimlaneTimeline({
             })}
           </div>
 
-          <div className="flex flex-wrap items-center gap-1">
-            {[
-              { id: 'FOCUS', label: '포커스' },
-              { id: 'CONFLICT', label: '위계 역전' },
-              { id: 'REQUIRES', label: '선수 관계' },
-              { id: 'THEMATIC', label: '주제 통합' },
-              { id: 'ALL', label: '전체' },
-              { id: 'NONE', label: '숨김' },
-            ].map((btn) => (
-              <button
-                key={btn.id}
-                type="button"
-                onClick={() => setEdgeFilter(btn.id)}
-                className={`px-2 py-1 text-xs font-medium rounded-md transition-colors cursor-pointer ${
-                  edgeFilter === btn.id
-                    ? 'bg-slate-900 text-white'
-                    : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
-                }`}
-              >
-                {btn.label}
-              </button>
-            ))}
-          </div>
+          <select
+            value={edgeFilter}
+            onChange={(e) => setEdgeFilter(e.target.value)}
+            aria-label="연결선 표시"
+            className="px-2.5 py-1 text-xs font-semibold text-slate-700 bg-white border border-[var(--border-strong)] rounded-lg cursor-pointer"
+          >
+            <option value="FOCUS">연결선: 포커스</option>
+            <option value="CONFLICT">연결선: 위계 역전</option>
+            <option value="REQUIRES">연결선: 선수 관계</option>
+            <option value="THEMATIC">연결선: 주제 통합</option>
+            <option value="ALL">연결선: 전체</option>
+            <option value="NONE">연결선: 숨김</option>
+          </select>
         </div>
 
         <div className="flex items-center gap-3">
@@ -378,7 +368,7 @@ export default function SwimlaneTimeline({
         </div>
       </div>
 
-      <div className="flex-1 overflow-auto relative">
+      <div className="scroll-pane flex-1 overflow-auto relative">
         <div style={{ width: SUBJECT_COL_W + trackWidth }} className="min-h-full">
           <div className="sticky top-0 z-30 flex bg-slate-100 border-b border-slate-200">
             <div
@@ -486,7 +476,7 @@ export default function SwimlaneTimeline({
                       onClick={() => onOpenProjectStudio?.(th.id)}
                       style={{ left, width, top, height: PROJECT_BLOCK_H }}
                       title={`${th.title} (${th.plannedWeekStart}~${th.plannedWeekEnd}주, -${th.savedHours || 0}차시)`}
-                      className={`absolute z-10 px-2.5 rounded-lg border flex items-center justify-between gap-2 text-left text-[11px] font-semibold transition-all cursor-pointer ${
+                      className={`cg-press absolute z-10 px-2.5 rounded-lg border flex items-center justify-between gap-2 text-left text-[11px] font-semibold transition-[background-color,border-color,color] duration-150 ease-[var(--ease-out)] cursor-pointer ${
                         isHighlighted
                           ? 'bg-teal-600 text-white border-teal-700 shadow-xs'
                           : 'bg-white text-teal-900 border-teal-400 hover:bg-teal-600 hover:text-white hover:border-teal-600'
@@ -794,10 +784,9 @@ export default function SwimlaneTimeline({
       {checkedUnitIds.length >= 2 && (
         <div className="px-4 py-2 bg-teal-50 border-t border-teal-200 flex items-center justify-between text-xs">
           <div className="flex items-center gap-2 text-teal-900 font-medium">
-            <Sparkles className="w-3.5 h-3.5 text-teal-700" />
+            <Layers className="w-3.5 h-3.5 text-teal-700" />
             <span>
-              <strong>{checkedUnitIds.length}개 단원</strong>이 통합 후보로 선택되었습니다. 우측
-              [통합 빌더] 탭에서 주제 블록으로 묶을 수 있습니다.
+              <strong>{checkedUnitIds.length}개 단원</strong> 선택됨
             </span>
           </div>
         </div>

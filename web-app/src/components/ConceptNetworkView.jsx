@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Pause, Play, RotateCcw, PlusSquare, AlertTriangle, Sparkles } from 'lucide-react';
+import { Pause, Play, RotateCcw, PlusSquare, AlertTriangle, Compass } from 'lucide-react';
 import { SUBJECTS, isEdgeInConflict } from '../utils/graphLogic.js';
 import {
   SUBJECT_NODE_COLOR,
@@ -272,7 +272,7 @@ export default function ConceptNetworkView({
 
       {/* 상단 최소 플로팅 컨트롤 바 */}
       <div className="pointer-events-none absolute top-3 left-3 right-3 flex flex-wrap items-center justify-between gap-2">
-        <div className="pointer-events-auto flex flex-wrap items-center gap-1.5 rounded-lg bg-slate-950/70 border border-white/10 px-2 py-1.5 backdrop-blur-md">
+        <div className="pointer-events-auto cg-translucent flex flex-wrap items-center gap-1.5 rounded-lg border px-2 py-1.5">
           {[
             { id: 'ALL', label: '전체' },
             { id: 'CONFLICT', label: '위계 역전' },
@@ -292,8 +292,9 @@ export default function ConceptNetworkView({
             </button>
           ))}
 
-          <span className="w-px h-4 bg-white/15 mx-1" />
+          <span className="hidden md:inline-block w-px h-4 bg-white/15 mx-1" />
 
+          <div className="hidden md:flex flex-wrap items-center gap-1">
           <button
             type="button"
             onClick={() => setSubjectFilter('ALL')}
@@ -322,6 +323,7 @@ export default function ConceptNetworkView({
               </button>
             );
           })}
+          </div>
         </div>
 
         <div className="pointer-events-auto flex items-center gap-1.5">
@@ -339,13 +341,13 @@ export default function ConceptNetworkView({
             <button
               type="button"
               onClick={onToggleRecommendations}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border backdrop-blur-md transition-colors cursor-pointer ${
+              className={`cg-press inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border cursor-pointer ${
                 showRecommendations
                   ? 'bg-teal-500 text-slate-950 border-teal-400'
-                  : 'bg-slate-950/75 text-teal-200 border-teal-400/40 hover:bg-teal-500/20'
+                  : 'cg-translucent text-teal-200 border-teal-400/40 hover:bg-teal-500/20'
               }`}
             >
-              <Sparkles className="w-3.5 h-3.5" />
+              <Compass className="w-3.5 h-3.5" />
               추천 시나리오
             </button>
           )}
@@ -354,7 +356,7 @@ export default function ConceptNetworkView({
             title={autoRotate ? '회전 멈춤' : '자동 회전'}
             aria-label={autoRotate ? '회전 멈춤' : '자동 회전'}
             onClick={() => setAutoRotate((v) => !v)}
-            className="p-2 rounded-lg bg-slate-950/70 border border-white/10 text-slate-200 hover:bg-white/10 backdrop-blur-md cursor-pointer"
+            className="cg-press cg-translucent p-2 rounded-lg border text-slate-200 hover:bg-white/10 cursor-pointer"
           >
             {autoRotate ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
           </button>
@@ -363,7 +365,7 @@ export default function ConceptNetworkView({
             title="시점 초기화"
             aria-label="시점 초기화"
             onClick={handleResetView}
-            className="p-2 rounded-lg bg-slate-950/70 border border-white/10 text-slate-200 hover:bg-white/10 backdrop-blur-md cursor-pointer"
+            className="cg-press cg-translucent p-2 rounded-lg border text-slate-200 hover:bg-white/10 cursor-pointer"
           >
             <RotateCcw className="w-3.5 h-3.5" />
           </button>
@@ -371,7 +373,7 @@ export default function ConceptNetworkView({
       </div>
 
       {/* 하단 좌측 미니멀 범례 */}
-      <div className="pointer-events-none absolute bottom-3 left-3 flex items-center gap-3 rounded-lg bg-slate-950/70 border border-white/10 px-3 py-1.5 text-[11px] text-slate-300 backdrop-blur-md">
+      <div className="pointer-events-none cg-translucent absolute bottom-3 left-3 flex items-center gap-3 rounded-lg border px-3 py-1.5 text-[11px] text-slate-300">
         <span className="inline-flex items-center gap-1.5">
           <span className="w-3.5 h-0.5 rounded bg-[#F5C451]" /> 선수
         </span>
@@ -385,7 +387,7 @@ export default function ConceptNetworkView({
 
       {/* 하단 우측 포커스 요약 카드 */}
       {(focusUnit || focusEdge) && (
-        <div className="pointer-events-none absolute bottom-3 right-3 max-w-xs rounded-lg bg-slate-950/82 border border-white/15 px-3.5 py-2.5 text-xs text-slate-100 backdrop-blur-md">
+        <div className="pointer-events-none cg-translucent absolute bottom-3 right-3 max-w-xs rounded-lg border px-3.5 py-2.5 text-xs text-slate-100">
           {focusUnit ? (
             <div className="space-y-1">
               <div className="flex items-center gap-2 text-[11px] tabular-nums">

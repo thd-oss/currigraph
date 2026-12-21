@@ -83,7 +83,8 @@ export default function CoverageAuditView({
 
   return (
     <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
-      <div className="px-5 py-4 bg-slate-50 border-b border-slate-200 space-y-3 shrink-0">
+      <div className="px-5 py-4 bg-slate-50 border-b border-[var(--border-hairline)] shrink-0">
+        <div className="max-w-7xl mx-auto w-full space-y-3">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
           {cards.map((c) => (
             <div key={c.label} className="p-3 rounded-xl bg-white border border-slate-200">
@@ -141,9 +142,11 @@ export default function CoverageAuditView({
             </button>
           ))}
         </div>
+        </div>
       </div>
 
-      <div className="flex-1 overflow-y-auto p-5">
+      <div className="scroll-pane flex-1 overflow-y-auto p-5">
+        <div className="max-w-7xl mx-auto w-full">
         {activeTab === 'UNITS' ? (
           <div className="space-y-2">
             {filteredUnitRows.length === 0 ? (
@@ -255,6 +258,7 @@ export default function CoverageAuditView({
             </div>
           </div>
         )}
+      </div>
       </div>
     </div>
   );

@@ -3,6 +3,7 @@ import AtomPalette from './AtomPalette.jsx';
 import ThemeAssemblerBoard from './ThemeAssemblerBoard.jsx';
 import AdvancedThemeDrawer from './AdvancedThemeDrawer.jsx';
 import AdvancedCoverageView from './AdvancedCoverageView.jsx';
+import ConfirmDialog from './ui/ConfirmDialog.jsx';
 import {
   buildAtomMap,
   assignAtomToModule,
@@ -29,6 +30,7 @@ export default function AdvancedWorkspace({
   const [semesterMode, setSemesterMode] = useState('ALL');
   const [activeModuleId, setActiveModuleId] = useState(modules[0]?.id || null);
   const [drawerModuleId, setDrawerModuleId] = useState(null);
+  const [confirmState, setConfirmState] = useState(null);
 
   useEffect(() => {
     if (modules.length === 0) {
@@ -68,18 +70,35 @@ export default function AdvancedWorkspace({
 
   const handleLoadTemplates = () => {
     if (!templates.length) return;
-    if (modules.length > 0 && !window.confirm('현재 고급 주제 구성을 8대 주제 예시안으로 교체할까요?')) return;
-    const cloned = cloneTemplateModules(templates);
-    onUpdateModules?.(cloned);
-    setActiveModuleId(cloned[0]?.id || null);
-    setDrawerModuleId(null);
+    const apply = () => {
+      const cloned = cloneTemplateModules(templates);
+      onUpdateModules?.(cloned);
+      setActiveModuleId(cloned[0]?.id || null);
+      setDrawerModuleId(null);
+    };
+    if (modules.length === 0) return apply();
+    setConfirmState({
+      title: '예시안 불러오기',
+      message: '현재 구성을 8대 주제 예시안으로 교체할까요?',
+      confirmLabel: '교체하기',
+      onConfirm: () => { setConfirmState(null); apply(); },
+    });
   };
 
   const handleClearModules = () => {
-    if (modules.length > 0 && !window.confirm('모든 주제를 비우고 백지 상태에서 새로 시작할까요?')) return;
-    onUpdateModules?.([]);
-    setActiveModuleId(null);
-    setDrawerModuleId(null);
+    if (modules.length === 0) return;
+    setConfirmState({
+      title: '백지 시작',
+      message: '모든 주제를 비우고 처음부터 새로 구성할까요?',
+      confirmLabel: '비우기',
+      destructive: true,
+      onConfirm: () => {
+        setConfirmState(null);
+        onUpdateModules?.([]);
+        setActiveModuleId(null);
+        setDrawerModuleId(null);
+      },
+    });
   };
 
   const handleUpdateModule = (nextMod) => {
@@ -87,9 +106,17 @@ export default function AdvancedWorkspace({
   };
 
   const handleDeleteModule = (moduleId) => {
-    if (!window.confirm('이 주제를 삭제할까요? 배당된 내용은 팔레트로 돌아갑니다.')) return;
-    onUpdateModules?.(modules.filter((m) => m.id !== moduleId));
-    if (drawerModuleId === moduleId) setDrawerModuleId(null);
+    setConfirmState({
+      title: '주제 삭제',
+      message: '이 주제를 삭제하면 배당된 내용은 팔레트로 돌아갑니다.',
+      confirmLabel: '삭제',
+      destructive: true,
+      onConfirm: () => {
+        setConfirmState(null);
+        onUpdateModules?.(modules.filter((m) => m.id !== moduleId));
+        if (drawerModuleId === moduleId) setDrawerModuleId(null);
+      },
+    });
   };
 
   const handleUpdateAtomHours = (atomId, nextHours) => {
@@ -154,6 +181,15 @@ export default function AdvancedWorkspace({
           onClose={() => setDrawerModuleId(null)}
         />
       )}
+      <ConfirmDialog
+        open={Boolean(confirmState)}
+        title={confirmState?.title}
+        message={confirmState?.message}
+        confirmLabel={confirmState?.confirmLabel}
+        destructive={confirmState?.destructive}
+        onConfirm={confirmState?.onConfirm}
+        onCancel={() => setConfirmState(null)}
+      />
     </>
   );
 }

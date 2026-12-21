@@ -47,7 +47,7 @@ export default function AtomPalette({
   };
 
   return (
-    <aside className="w-full lg:w-[360px] h-full flex flex-col bg-white border border-slate-200 rounded-xl overflow-hidden shrink-0">
+    <aside className="w-full lg:w-[360px] h-full flex flex-col bg-white border border-[var(--border-hairline)] rounded-xl overflow-hidden shrink-0">
       <div className="px-4 py-3 bg-slate-50 border-b border-slate-200 space-y-2.5 shrink-0">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
@@ -112,7 +112,7 @@ export default function AtomPalette({
         )}
       </div>
 
-      <div className="flex-1 overflow-y-auto p-3 space-y-2">
+      <div className="scroll-pane flex-1 overflow-y-auto p-3 space-y-2">
         {filteredAtoms.length === 0 ? (
           <div className="p-6 text-center text-xs text-slate-500 border border-dashed border-slate-200 rounded-xl">
             조건에 맞는 내용 카드가 없습니다.

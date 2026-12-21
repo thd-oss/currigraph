@@ -134,7 +134,8 @@ export default function ResourcesView({
         )}
       </div>
 
-      <div className="flex-1 overflow-y-auto p-5 space-y-6">
+      <div className="scroll-pane flex-1 overflow-y-auto p-5">
+        <div className="max-w-7xl mx-auto w-full space-y-6">
         {(spreadsheetMeta?.url || outputsFolder?.url) && (
           <section className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {spreadsheetMeta?.url && (
@@ -491,6 +492,7 @@ export default function ResourcesView({
             </div>
           </section>
         )}
+        </div>
       </div>
     </div>
   );

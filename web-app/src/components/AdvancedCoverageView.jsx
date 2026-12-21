@@ -52,7 +52,8 @@ export default function AdvancedCoverageView({
 
   return (
     <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
-      <div className="px-5 py-4 bg-slate-50 border-b border-slate-200 space-y-3 shrink-0">
+      <div className="px-5 py-4 bg-slate-50 border-b border-[var(--border-hairline)] shrink-0">
+        <div className="max-w-7xl mx-auto w-full space-y-3">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-2.5 tabular-nums">
           <div className="p-3 bg-white border border-slate-200 rounded-xl">
             <div className="text-[11px] font-medium text-slate-500">교수 내용·범위 원자</div>
@@ -132,9 +133,11 @@ export default function AdvancedCoverageView({
             </button>
           ))}
         </div>
+        </div>
       </div>
 
-      <div className="flex-1 overflow-y-auto p-5 space-y-4">
+      <div className="scroll-pane flex-1 overflow-y-auto p-5">
+        <div className="max-w-7xl mx-auto w-full space-y-4">
         {conflicts.length > 0 && activeTab === 'ATOMS' && (
           <section className="p-3.5 rounded-xl bg-red-50/70 border border-red-200 space-y-2">
             <h3 className="text-xs font-bold text-red-900 flex items-center gap-1.5">
@@ -244,6 +247,7 @@ export default function AdvancedCoverageView({
             </table>
           </div>
         )}
+        </div>
       </div>
     </div>
   );

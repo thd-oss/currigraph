@@ -163,7 +163,7 @@
     "resolvesEdgeIds": [
       "EDGE_THM_010"
     ],
-    "color": "#4F46E5"
+    "color": "#0284C7"
   },
   {
     "id": "REC_S2_01",
@@ -251,7 +251,7 @@
       "EDGE_REQ_029",
       "EDGE_THM_011"
     ],
-    "color": "#7C3AED"
+    "color": "#0369A1"
   },
   {
     "id": "REC_S2_04",
@@ -338,6 +338,6 @@
       "EDGE_REQ_004",
       "EDGE_REQ_014"
     ],
-    "color": "#9333EA"
+    "color": "#0F766E"
   }
 ]

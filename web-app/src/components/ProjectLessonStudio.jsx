@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  X, MoreHorizontal, Trash2, ArrowUp, ArrowDown, Plus, Merge, Split,
+  X, Trash2, ArrowUp, ArrowDown, Plus, Merge, Split,
   PauseCircle, Undo2, FolderPlus, ExternalLink, RefreshCw, FileText, Link2,
 } from 'lucide-react';
+import OverflowMenu from './ui/OverflowMenu.jsx';
 import { SUBJECT_BADGE_STYLE, TOTAL_WEEKS } from '../utils/graphLogic.js';
 import {
   buildDefaultScheduleForTheme, recalculateThemeHours, mergeScheduleSlots,
@@ -26,28 +27,17 @@ export default function ProjectLessonStudio({
   const [mergeForm, setMergeForm] = useState({ title: '', hours: 1, note: '' });
   const [showAddForm, setShowAddForm] = useState(false);
   const [addForm, setAddForm] = useState({ kind: 'INTRO', title: '', hours: 1, note: '' });
-  const [menuOpen, setMenuOpen] = useState(false);
-  const [folderFiles, setFolderFiles] = useState([]);
-  const [filesLoading, setFilesLoading] = useState(false);
   const [folderBusy, setFolderBusy] = useState(false);
   const [studioTab, setStudioTab] = useState('SCHEDULE');
-  const menuRef = useRef(null);
 
   useEffect(() => { setSelectedSlotIds([]); setShowAddForm(false); setFolderFiles([]); setStudioTab('SCHEDULE'); }, [theme?.id]);
 
   useEffect(() => {
     if (!theme) return undefined;
-    const onKey = (e) => { if (e.key === 'Escape') (menuOpen ? setMenuOpen(false) : onClose?.()); };
+    const onKey = (e) => { if (e.key === 'Escape') onClose?.(); };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [theme, menuOpen, onClose]);
-
-  useEffect(() => {
-    if (!menuOpen) return undefined;
-    const onDown = (e) => { if (menuRef.current && !menuRef.current.contains(e.target)) setMenuOpen(false); };
-    document.addEventListener('mousedown', onDown);
-    return () => document.removeEventListener('mousedown', onDown);
-  }, [menuOpen]);
+  }, [theme, onClose]);
 
   const unitMap = useMemo(() => new Map(units.map((u) => [u.id, u])), [units]);
   const lessonMap = useMemo(() => new Map(getAllLessonsFromUnits(units).map((l) => [l.lessonId, l])), [units]);
@@ -133,24 +123,16 @@ export default function ProjectLessonStudio({
 
   return (
     <div className="fixed inset-0 z-40 flex justify-end" role="dialog" aria-modal="true" aria-label="프로젝트 차시 스튜디오">
-      <div className="fixed inset-0 bg-slate-900/20 backdrop-blur-[1px]" onClick={onClose} aria-hidden="true" />
-      <aside className="relative w-full max-w-[600px] h-full bg-white border-l border-slate-200 shadow-xl flex flex-col">
+      <div className="fixed inset-0 bg-slate-900/20" onClick={onClose} aria-hidden="true" />
+      <aside className="cg-drawer-enter relative w-full max-w-[600px] h-dvh bg-white border-l border-[var(--border-hairline)] flex flex-col pb-[env(safe-area-inset-bottom,0px)]" style={{ boxShadow: 'var(--shadow-overlay)' }}>
         <header className="px-5 py-3.5 border-b border-slate-200 space-y-2.5 shrink-0">
           <div className="flex items-start justify-between gap-2">
             <input type="text" value={theme.title || ''} onChange={(e) => patchField({ title: e.target.value })} aria-label="프로젝트 제목" className="flex-1 min-w-0 text-base font-bold text-slate-900 bg-transparent border border-transparent hover:border-slate-200 focus:border-teal-500 focus:bg-white rounded-md px-1.5 py-0.5 focus:outline-none" />
             <div className="flex items-center gap-1 shrink-0">
-              <div className="relative" ref={menuRef}>
-                <button type="button" onClick={() => setMenuOpen((v) => !v)} aria-label="프로젝트 추가 메뉴" aria-expanded={menuOpen} className="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-lg cursor-pointer">
-                  <MoreHorizontal className="w-4 h-4" />
-                </button>
-                {menuOpen && (
-                  <div className="absolute right-0 top-full mt-1 w-40 bg-white border border-slate-200 rounded-xl shadow-lg py-1 z-20 text-xs">
-                    <button type="button" onClick={() => { setMenuOpen(false); onDeleteTheme?.(theme.id); }} className="w-full px-3 py-2 flex items-center gap-2 text-red-700 hover:bg-red-50 cursor-pointer">
-                      <Trash2 className="w-3.5 h-3.5" /> 프로젝트 삭제
-                    </button>
-                  </div>
-                )}
-              </div>
+              <OverflowMenu
+                ariaLabel="프로젝트 추가 메뉴"
+                items={[{ id: 'delete', label: '프로젝트 삭제', icon: Trash2, destructive: true, onClick: () => onDeleteTheme?.(theme.id) }]}
+              />
               <button type="button" onClick={onClose} aria-label="스튜디오 닫기" className="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-slate-100 rounded-lg cursor-pointer">
                 <X className="w-4 h-4" />
               </button>
@@ -184,7 +166,7 @@ export default function ProjectLessonStudio({
           </div>
         </header>
 
-        <div className="flex-1 overflow-y-auto p-5 space-y-4">
+        <div className="scroll-pane flex-1 overflow-y-auto p-5 space-y-4">
           {studioTab === 'SCHEDULE' && (
           <>
           <div className="flex items-center justify-between gap-2">

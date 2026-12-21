@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  X, MoreHorizontal, Trash2, ArrowUp, ArrowDown, Plus, FolderPlus,
+  X, Trash2, ArrowUp, ArrowDown, Plus, FolderPlus,
   ExternalLink, RefreshCw, FileText, Link2, BookOpen,
 } from 'lucide-react';
+import OverflowMenu from './ui/OverflowMenu.jsx';
 import { SUBJECT_BADGE_STYLE, TOTAL_WEEKS } from '../utils/graphLogic.js';
 import { SEMESTER_SPLIT_WEEK } from '../utils/coverageEngine.js';
 import { CUSTOM_ACTIVITY_KINDS, computeModuleStats, moveAtomInModule } from '../utils/advancedEngine.js';
@@ -24,13 +25,11 @@ export default function AdvancedThemeDrawer({
   onClose,
 }) {
   const [tab, setTab] = useState('CONTENT');
-  const [menuOpen, setMenuOpen] = useState(false);
   const [showAddAct, setShowAddAct] = useState(false);
   const [actForm, setActForm] = useState({ kind: 'INQUIRY', title: '', hours: 1, note: '' });
   const [folderFiles, setFolderFiles] = useState([]);
   const [filesLoading, setFilesLoading] = useState(false);
   const [folderBusy, setFolderBusy] = useState(false);
-  const menuRef = useRef(null);
 
   useEffect(() => {
     setTab('CONTENT');
@@ -40,21 +39,10 @@ export default function AdvancedThemeDrawer({
 
   useEffect(() => {
     if (!mod) return undefined;
-    const onKey = (e) => {
-      if (e.key === 'Escape') (menuOpen ? setMenuOpen(false) : onClose?.());
-    };
+    const onKey = (e) => { if (e.key === 'Escape') onClose?.(); };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [mod, menuOpen, onClose]);
-
-  useEffect(() => {
-    if (!menuOpen) return undefined;
-    const onDown = (e) => {
-      if (menuRef.current && !menuRef.current.contains(e.target)) setMenuOpen(false);
-    };
-    document.addEventListener('mousedown', onDown);
-    return () => document.removeEventListener('mousedown', onDown);
-  }, [menuOpen]);
+  }, [mod, onClose]);
 
   const stats = useMemo(
     () => (mod ? computeModuleStats(mod, atomMap) : { atomCount: 0, coreHours: 0, customHours: 0, totalHours: 0, standardIds: [], pageMapBySubject: {} }),
@@ -114,8 +102,8 @@ export default function AdvancedThemeDrawer({
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end" role="dialog" aria-modal="true" aria-label="주제 세부 편집">
-      <div className="fixed inset-0 bg-slate-900/20 backdrop-blur-[1px]" onClick={onClose} aria-hidden="true" />
-      <aside className="relative w-full max-w-[540px] h-full bg-white border-l border-slate-200 shadow-2xl flex flex-col">
+      <div className="fixed inset-0 bg-slate-900/20" onClick={onClose} aria-hidden="true" />
+      <aside className="cg-drawer-enter relative w-full max-w-[540px] h-dvh bg-white border-l border-[var(--border-hairline)] flex flex-col pb-[env(safe-area-inset-bottom,0px)]" style={{ boxShadow: 'var(--shadow-overlay)' }}>
         <header className="px-5 py-4 border-b border-slate-200 space-y-2.5 shrink-0">
           <div className="flex items-center justify-between gap-2">
             <input
@@ -126,22 +114,10 @@ export default function AdvancedThemeDrawer({
               className="flex-1 min-w-0 text-base font-bold text-slate-900 bg-transparent border border-transparent hover:border-slate-200 focus:border-teal-500 focus:bg-white rounded-md px-1.5 py-0.5 focus:outline-none"
             />
             <div className="flex items-center gap-1 shrink-0">
-              <div className="relative" ref={menuRef}>
-                <button type="button" onClick={() => setMenuOpen((v) => !v)} aria-label="주제 옵션" className="p-1.5 text-slate-500 hover:bg-slate-100 rounded-lg cursor-pointer">
-                  <MoreHorizontal className="w-4 h-4" />
-                </button>
-                {menuOpen && (
-                  <div className="absolute right-0 mt-1 w-36 bg-white border border-slate-200 rounded-lg shadow-lg py-1 z-20 text-xs">
-                    <button
-                      type="button"
-                      onClick={() => { setMenuOpen(false); onDeleteModule?.(mod.id); }}
-                      className="w-full px-3 py-1.5 text-left text-red-700 hover:bg-red-50 flex items-center gap-1.5 cursor-pointer"
-                    >
-                      <Trash2 className="w-3.5 h-3.5" /> 주제 삭제
-                    </button>
-                  </div>
-                )}
-              </div>
+              <OverflowMenu
+                ariaLabel="주제 옵션"
+                items={[{ id: 'delete', label: '주제 삭제', icon: Trash2, destructive: true, onClick: () => onDeleteModule?.(mod.id) }]}
+              />
               <button type="button" onClick={onClose} aria-label="세부 편집 닫기" className="p-1.5 text-slate-500 hover:bg-slate-100 rounded-lg cursor-pointer">
                 <X className="w-4 h-4" />
               </button>
@@ -190,7 +166,7 @@ export default function AdvancedThemeDrawer({
           </div>
         </header>
 
-        <div className="flex-1 overflow-y-auto p-5 space-y-4">
+        <div className="scroll-pane flex-1 overflow-y-auto p-5 space-y-4">
           {tab === 'CONTENT' && (
             <>
               <div className="flex items-center justify-between gap-2">
