@@ -17,6 +17,12 @@ const STD_STATUS_BADGE = {
   참고: { label: '참고', className: 'bg-slate-100 text-slate-600 border-slate-200' },
 };
 
+function formatUnitTitle(unitNumber, title) {
+  const text = String(title || '').trim();
+  if (!unitNumber || /^\d+\s*\./.test(text)) return text;
+  return `${unitNumber}. ${text}`;
+}
+
 export default function CoverageAuditView({
   units = [], themes = [], standards = [], edges = [],
   onJumpToUnit, onOpenProjectStudio,
@@ -158,7 +164,7 @@ export default function CoverageAuditView({
                       {row.subject} {row.semester}학기
                     </span>
                     <span className="font-bold text-slate-900 flex-1 min-w-[140px]">
-                      {row.unitNumber ? `${row.unitNumber}. ` : ''}{row.title}
+                      {formatUnitTitle(row.unitNumber, row.title)}
                     </span>
                     <span className="text-[11px] text-slate-500 tabular-nums">
                       {row.coveredLessons}/{row.totalLessons}차시

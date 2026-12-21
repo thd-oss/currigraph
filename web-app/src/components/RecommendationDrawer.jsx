@@ -185,13 +185,8 @@ export default function RecommendationDrawer({
   }, [recommendations, semesterFilter, categoryFilter]);
 
   return (
-    <div className="fixed inset-0 z-40 flex justify-end" role="dialog" aria-modal="true" aria-label="추천 프로젝트">
-      <div
-        className="fixed inset-0 bg-slate-900/20 backdrop-blur-[1px]"
-        onClick={onClose}
-        aria-hidden="true"
-      />
-      <aside className="relative w-full max-w-[460px] h-full bg-white border-l border-slate-200 shadow-xl flex flex-col">
+    <div className="fixed inset-y-0 right-0 z-40 flex justify-end pointer-events-none" role="dialog" aria-label="추천 프로젝트">
+      <aside className="pointer-events-auto relative w-full max-w-[440px] h-full bg-white border-l border-slate-200 shadow-2xl flex flex-col">
         <header className="px-5 py-4 border-b border-slate-200 flex items-center justify-between gap-3 shrink-0">
           <div className="flex items-center gap-2 min-w-0">
             <h2 className="text-base font-bold text-slate-900 truncate">추천 프로젝트</h2>

@@ -214,7 +214,7 @@ export default function ResourcesView({
 
           {!bridgeConnected ? (
             <div className="p-4 rounded-xl border border-dashed border-slate-200 bg-slate-50/50 text-xs text-slate-500">
-              드라이브를 연결하면 1학기·2학기 프로젝트 폴더와 산출물 파일 목록을 실시간으로 확인할 수 있습니다.
+              연결된 드라이브가 없습니다.
             </div>
           ) : outputsLoading ? (
             <div className="p-4 rounded-xl border border-slate-200 text-xs text-slate-500">

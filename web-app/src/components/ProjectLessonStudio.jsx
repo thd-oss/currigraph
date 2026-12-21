@@ -30,9 +30,10 @@ export default function ProjectLessonStudio({
   const [folderFiles, setFolderFiles] = useState([]);
   const [filesLoading, setFilesLoading] = useState(false);
   const [folderBusy, setFolderBusy] = useState(false);
+  const [studioTab, setStudioTab] = useState('SCHEDULE');
   const menuRef = useRef(null);
 
-  useEffect(() => { setSelectedSlotIds([]); setShowAddForm(false); setFolderFiles([]); }, [theme?.id]);
+  useEffect(() => { setSelectedSlotIds([]); setShowAddForm(false); setFolderFiles([]); setStudioTab('SCHEDULE'); }, [theme?.id]);
 
   useEffect(() => {
     if (!theme) return undefined;
@@ -172,9 +173,20 @@ export default function ProjectLessonStudio({
           </div>
 
           <input type="text" value={theme.drivingQuestion || ''} onChange={(e) => patchField({ drivingQuestion: e.target.value })} placeholder="핵심 탐구 질문 입력" aria-label="핵심 탐구 질문" className="w-full px-2.5 py-1.5 text-xs text-slate-700 bg-slate-50 border border-slate-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-teal-500" />
+          <div className="inline-flex p-0.5 bg-slate-100 border border-slate-200 rounded-lg text-xs font-semibold">
+            <button type="button" onClick={() => setStudioTab('SCHEDULE')} className={`px-3 py-1 rounded-md cursor-pointer tabular-nums ${studioTab === 'SCHEDULE' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>
+              차시 편성표 ({schedule.length})
+            </button>
+            <button type="button" onClick={() => setStudioTab('FILES')} className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-md cursor-pointer ${studioTab === 'FILES' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>
+              산출물 폴더
+              {theme.driveFolderUrl && <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" aria-label="연결됨" />}
+            </button>
+          </div>
         </header>
 
         <div className="flex-1 overflow-y-auto p-5 space-y-4">
+          {studioTab === 'SCHEDULE' && (
+          <>
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-xs font-bold text-slate-800 tabular-nums">차시 편성표 ({schedule.length}슬롯)</h3>
             <button type="button" onClick={() => setShowAddForm((v) => !v)} className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-semibold text-slate-700 bg-white border border-slate-300 rounded-lg hover:bg-slate-50 cursor-pointer">
@@ -274,7 +286,10 @@ export default function ProjectLessonStudio({
               </div>
             </section>
           )}
+          </>
+          )}
 
+          {studioTab === 'FILES' && (
           <section className="p-3.5 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
             <div className="flex items-center justify-between gap-2">
               <h3 className="text-xs font-bold text-slate-800">산출물 폴더</h3>
@@ -313,6 +328,7 @@ export default function ProjectLessonStudio({
               </div>
             )}
           </section>
+          )}
         </div>
       </aside>
     </div>
