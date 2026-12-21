@@ -1,0 +1,862 @@
+[
+  {
+    "id": "KOR_S1_U05",
+    "subject": "국어",
+    "semester": 1,
+    "unitNumber": 5,
+    "title": "중심 생각을 찾아 요약해요",
+    "defaultWeekStart": 13,
+    "defaultWeekEnd": 15,
+    "plannedWeekStart": 13,
+    "plannedWeekEnd": 15,
+    "totalHours": 8,
+    "standardIds": [
+      "[4국02-02]"
+    ],
+    "unitSummary": "문단의 중심 문장과 뒷받침 문장을 구분하고, 글의 목적에 맞게 핵심 내용을 요약하는 방법을 익힌다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_SKILL_SUMMARY_REPORT",
+        "depth": "core",
+        "lessonRange": "1~8차시",
+        "pages": [
+          128,
+          151
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "정보 요약",
+      "보고서 정리",
+      "핵심 문장"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~2",
+        "title": "문단의 중심 문장과 뒷받침 문장 찾기",
+        "hours": 2,
+        "pages": [
+          128,
+          134
+        ]
+      },
+      {
+        "lessonNo": "3~5",
+        "title": "글의 구조를 살피며 중요 내용 간추리기",
+        "hours": 3,
+        "pages": [
+          135,
+          144
+        ]
+      },
+      {
+        "lessonNo": "6~8",
+        "title": "조사한 내용을 요약하여 발표 자료 만들기",
+        "hours": 3,
+        "pages": [
+          145,
+          151
+        ]
+      }
+    ]
+  },
+  {
+    "id": "KOR_S2_U06",
+    "subject": "국어",
+    "semester": 2,
+    "unitNumber": 6,
+    "title": "타당한 근거로 설득하는 글",
+    "defaultWeekStart": 29,
+    "defaultWeekEnd": 32,
+    "plannedWeekStart": 29,
+    "plannedWeekEnd": 32,
+    "totalHours": 9,
+    "standardIds": [
+      "[4국03-03]"
+    ],
+    "unitSummary": "학교나 고장의 문제를 해결하기 위해 통계·조사 자료를 객관적 근거로 삼아 설득하는 글을 쓴다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_SKILL_PERSUASIVE_DATA",
+        "depth": "core",
+        "lessonRange": "3~9차시",
+        "pages": [
+          162,
+          186
+        ]
+      },
+      {
+        "conceptId": "C_TOPIC_LOCAL_CHANGE",
+        "depth": "intro",
+        "lessonRange": "5~8차시",
+        "pages": [
+          170,
+          182
+        ]
+      }
+    ],
+    "requiresConcepts": [
+      {
+        "conceptId": "C_SKILL_PICTOGRAPH",
+        "severity": "helpful",
+        "lessonRange": "5~6차시",
+        "evidencePages": [
+          172,
+          173
+        ],
+        "visualType": "그림그래프·막대그래프 인용 카드",
+        "visualDescription": "설득하는 글의 근거 예시로 제시된 우리 동네 시설 이용 현황 그림그래프",
+        "studentTask": "그래프에서 읽은 수치를 근거 문장으로 바꾸어 의견 글 본문 작성하기",
+        "isExplicitlyTaughtHere": false
+      }
+    ],
+    "themeKeywords": [
+      "우리 고장",
+      "통계 근거",
+      "의견 글쓰기"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~3",
+        "title": "의견과 타당한 근거의 조건 알아보기",
+        "hours": 3,
+        "pages": [
+          162,
+          169
+        ]
+      },
+      {
+        "lessonNo": "4~6",
+        "title": "통계 그래프를 근거로 글 계획하기",
+        "hours": 3,
+        "pages": [
+          170,
+          177
+        ]
+      },
+      {
+        "lessonNo": "7~9",
+        "title": "설득하는 글 쓰고 고쳐 쓰기",
+        "hours": 3,
+        "pages": [
+          178,
+          186
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MATH_S1_U02",
+    "subject": "수학",
+    "semester": 1,
+    "unitNumber": 2,
+    "title": "평면도형과 직각",
+    "defaultWeekStart": 3,
+    "defaultWeekEnd": 5,
+    "plannedWeekStart": 3,
+    "plannedWeekEnd": 5,
+    "totalHours": 8,
+    "standardIds": [
+      "[4수03-01]",
+      "[4수03-02]"
+    ],
+    "unitSummary": "각과 직각의 개념을 이해하고 직각이 이루는 수직 교차 기준을 통해 평면도형의 성질을 탐구한다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_SKILL_RIGHT_ANGLE_DIR",
+        "depth": "core",
+        "lessonRange": "3~6차시",
+        "pages": [
+          34,
+          47
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "평면과 공간",
+      "직각 기준선",
+      "위치 표현"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~2",
+        "title": "선분, 반직선, 직선 알아보기",
+        "hours": 2,
+        "pages": [
+          30,
+          33
+        ]
+      },
+      {
+        "lessonNo": "3~5",
+        "title": "각과 직각 알아보고 주변에서 찾기",
+        "hours": 3,
+        "pages": [
+          34,
+          43
+        ]
+      },
+      {
+        "lessonNo": "6~8",
+        "title": "직사각형과 정사각형 성질 탐구",
+        "hours": 3,
+        "pages": [
+          44,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MATH_S2_U04",
+    "subject": "수학",
+    "semester": 2,
+    "unitNumber": 4,
+    "title": "들이와 무게",
+    "defaultWeekStart": 24,
+    "defaultWeekEnd": 27,
+    "plannedWeekStart": 24,
+    "plannedWeekEnd": 27,
+    "totalHours": 10,
+    "standardIds": [
+      "[4수03-17]",
+      "[4수03-20]"
+    ],
+    "unitSummary": "들이 단위(L, mL)와 무게 단위(kg, g, t)의 개념과 눈금 읽는 법, 단위 환산을 처음으로 배운다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_SKILL_VOLUME_WEIGHT",
+        "depth": "core",
+        "lessonRange": "1~10차시",
+        "pages": [
+          82,
+          107
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "표준 단위",
+      "정량 측정",
+      "생활 속 측정"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~4",
+        "title": "들이의 단위 L, mL와 눈금 읽기",
+        "hours": 4,
+        "pages": [
+          82,
+          93
+        ]
+      },
+      {
+        "lessonNo": "5~8",
+        "title": "무게의 단위 kg, g와 저울 눈금 읽기",
+        "hours": 4,
+        "pages": [
+          94,
+          103
+        ]
+      },
+      {
+        "lessonNo": "9~10",
+        "title": "들이와 무게 어림하고 합과 차 구하기",
+        "hours": 2,
+        "pages": [
+          104,
+          107
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MATH_S2_U05",
+    "subject": "수학",
+    "semester": 2,
+    "unitNumber": 5,
+    "title": "그림그래프와 자료 해석",
+    "defaultWeekStart": 28,
+    "defaultWeekEnd": 31,
+    "plannedWeekStart": 28,
+    "plannedWeekEnd": 31,
+    "totalHours": 9,
+    "standardIds": [
+      "[4수04-01]"
+    ],
+    "unitSummary": "큰 그림과 작은 그림으로 단위 수량을 나타내는 그림그래프의 범례 원리와 작성·해석 방법을 처음 지도한다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_SKILL_PICTOGRAPH",
+        "depth": "core",
+        "lessonRange": "2~7차시",
+        "pages": [
+          112,
+          129
+        ]
+      },
+      {
+        "conceptId": "C_TOPIC_LOCAL_CHANGE",
+        "depth": "intro",
+        "lessonRange": "6~8차시",
+        "pages": [
+          124,
+          131
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "우리 고장",
+      "인구·시설 통계",
+      "그림그래프"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~3",
+        "title": "그림그래프의 구조와 대·소 그림 범례 알기",
+        "hours": 3,
+        "pages": [
+          110,
+          117
+        ]
+      },
+      {
+        "lessonNo": "4~6",
+        "title": "자료를 정리하여 그림그래프로 나타내기",
+        "hours": 3,
+        "pages": [
+          118,
+          125
+        ]
+      },
+      {
+        "lessonNo": "7~9",
+        "title": "그림그래프를 근거로 의사 결정하기",
+        "hours": 3,
+        "pages": [
+          126,
+          133
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SOC_S1_U01",
+    "subject": "사회",
+    "semester": 1,
+    "unitNumber": 1,
+    "title": "우리 고장의 위치와 지도",
+    "defaultWeekStart": 5,
+    "defaultWeekEnd": 8,
+    "plannedWeekStart": 5,
+    "plannedWeekEnd": 8,
+    "totalHours": 10,
+    "standardIds": [
+      "[4사05-01]",
+      "[4사05-02]"
+    ],
+    "unitSummary": "방위표와 지도 기호의 약속을 이해하고 백지도 위에서 우리 고장 주요 장소의 위치를 찾는다.",
+    "teachesConcepts": [],
+    "requiresConcepts": [
+      {
+        "conceptId": "C_SKILL_RIGHT_ANGLE_DIR",
+        "severity": "helpful",
+        "lessonRange": "2~3차시",
+        "evidencePages": [
+          18,
+          19
+        ],
+        "visualType": "십자 방위표와 지도 격자",
+        "visualDescription": "기준 건물에서 수직 교차하는 동·서·남·북 4방위 기준선 지도",
+        "studentTask": "십자 방위 기준선을 대고 주요 공공기관의 방향 판별하기",
+        "isExplicitlyTaughtHere": false
+      }
+    ],
+    "themeKeywords": [
+      "우리 고장",
+      "지도 읽기",
+      "방위와 공간"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~3",
+        "title": "방위표를 이용해 장소의 위치 말하기",
+        "hours": 3,
+        "pages": [
+          14,
+          21
+        ]
+      },
+      {
+        "lessonNo": "4~7",
+        "title": "지도 기호와 범례로 고장 모습 읽기",
+        "hours": 4,
+        "pages": [
+          22,
+          31
+        ]
+      },
+      {
+        "lessonNo": "8~10",
+        "title": "우리 고장 안내 지도 만들기",
+        "hours": 3,
+        "pages": [
+          32,
+          39
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SOC_S1_U03",
+    "subject": "사회",
+    "semester": 1,
+    "unitNumber": 3,
+    "title": "우리 고장의 인구와 변화",
+    "defaultWeekStart": 11,
+    "defaultWeekEnd": 14,
+    "plannedWeekStart": 11,
+    "plannedWeekEnd": 14,
+    "totalHours": 10,
+    "standardIds": [
+      "[4사10-02]"
+    ],
+    "unitSummary": "고장의 권역별 인구 분포와 변화 모습을 통계 지도로 살펴보고 고장의 발전 과제를 토의한다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_TOPIC_LOCAL_CHANGE",
+        "depth": "core",
+        "lessonRange": "1~10차시",
+        "pages": [
+          86,
+          109
+        ]
+      }
+    ],
+    "requiresConcepts": [
+      {
+        "conceptId": "C_SKILL_PICTOGRAPH",
+        "severity": "must",
+        "lessonRange": "3~4차시",
+        "evidencePages": [
+          90,
+          91
+        ],
+        "visualType": "그림그래프(지도 결합형)",
+        "visualDescription": "권역별 인구수를 큰 사람 그림(1,000명)과 작은 사람 그림(100명)으로 표시한 통계 지도",
+        "studentTask": "범례 단위를 환산해 권역별 인구를 계산·비교하고 인구 집중 까닭 추론하기",
+        "isExplicitlyTaughtHere": false
+      }
+    ],
+    "themeKeywords": [
+      "우리 고장",
+      "인구 통계",
+      "지역 문제 해결"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~2",
+        "title": "고장의 인구 분포 알아보기",
+        "hours": 2,
+        "pages": [
+          86,
+          89
+        ]
+      },
+      {
+        "lessonNo": "3~4",
+        "title": "그림 통계 지도로 고장 인구 특징 해석하기",
+        "hours": 2,
+        "pages": [
+          90,
+          93
+        ]
+      },
+      {
+        "lessonNo": "5~10",
+        "title": "인구 변화에 따른 고장의 과제 토의하기",
+        "hours": 6,
+        "pages": [
+          94,
+          109
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SOC_S2_U02",
+    "subject": "사회",
+    "semester": 2,
+    "unitNumber": 2,
+    "title": "환경과 더불어 사는 우리 고장",
+    "defaultWeekStart": 21,
+    "defaultWeekEnd": 24,
+    "plannedWeekStart": 21,
+    "plannedWeekEnd": 24,
+    "totalHours": 10,
+    "standardIds": [
+      "[4사09-01]",
+      "[4사10-01]"
+    ],
+    "unitSummary": "우리 고장의 쓰레기·하천 등 환경 문제를 조사하고 지속가능한 생태 고장을 위한 시민 실천을 기획한다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_TOPIC_ECO_SUSTAIN",
+        "depth": "core",
+        "lessonRange": "1~10차시",
+        "pages": [
+          54,
+          79
+        ]
+      }
+    ],
+    "requiresConcepts": [
+      {
+        "conceptId": "C_SKILL_SUMMARY_REPORT",
+        "severity": "helpful",
+        "lessonRange": "4~5차시",
+        "evidencePages": [
+          64,
+          65
+        ],
+        "visualType": "환경 실태 조사 보고서 양식",
+        "visualDescription": "기사 및 현장 조사 내용을 3문장 이내 핵심 내용으로 요약해 적는 조사표",
+        "studentTask": "고장 환경 문제 기사에서 중심 내용을 요약하여 조사 보고서 작성하기",
+        "isExplicitlyTaughtHere": false
+      }
+    ],
+    "themeKeywords": [
+      "생태와 환경",
+      "지속가능성",
+      "고장 환경 캠페인"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~3",
+        "title": "우리 고장의 자연환경과 환경 문제 탐색",
+        "hours": 3,
+        "pages": [
+          54,
+          61
+        ]
+      },
+      {
+        "lessonNo": "4~6",
+        "title": "지역 환경 실태 조사 및 핵심 요약 보고",
+        "hours": 3,
+        "pages": [
+          62,
+          69
+        ]
+      },
+      {
+        "lessonNo": "7~10",
+        "title": "환경과 공존하는 고장 실천 프로젝트",
+        "hours": 4,
+        "pages": [
+          70,
+          79
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SCI_S1_U02",
+    "subject": "과학",
+    "semester": 1,
+    "unitNumber": 2,
+    "title": "동물의 한살이 탐구",
+    "defaultWeekStart": 6,
+    "defaultWeekEnd": 9,
+    "plannedWeekStart": 6,
+    "plannedWeekEnd": 9,
+    "totalHours": 10,
+    "standardIds": [
+      "[4과04-01]",
+      "[4과04-03]"
+    ],
+    "unitSummary": "배추흰나비 등 여러 동물의 한살이를 관찰하고 단계별 특징을 간추려 한살이 탐구 보고서를 작성한다.",
+    "teachesConcepts": [],
+    "requiresConcepts": [
+      {
+        "conceptId": "C_SKILL_SUMMARY_REPORT",
+        "severity": "must",
+        "lessonRange": "8~9차시",
+        "evidencePages": [
+          38,
+          39
+        ],
+        "visualType": "과학 탐구 보고서 요약 양식",
+        "visualDescription": "관찰 일지와 참고 설명글을 읽고 단계별 중심 특징을 한 문장씩 요약해 적는 실험관찰 빈칸",
+        "studentTask": "동물 한살이 참고 자료의 중심 내용을 요약하여 탐구 보고서 완성하기",
+        "isExplicitlyTaughtHere": false
+      }
+    ],
+    "themeKeywords": [
+      "생명 탐구",
+      "관찰 보고서",
+      "동물의 한살이"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~4",
+        "title": "배추흰나비의 한살이 관찰하기",
+        "hours": 4,
+        "pages": [
+          26,
+          33
+        ]
+      },
+      {
+        "lessonNo": "5~7",
+        "title": "여러 가지 동물의 한살이 비교하기",
+        "hours": 3,
+        "pages": [
+          34,
+          37
+        ]
+      },
+      {
+        "lessonNo": "8~10",
+        "title": "핵심 특징을 요약해 한살이 보고서 발표하기",
+        "hours": 3,
+        "pages": [
+          38,
+          43
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SCI_S1_U04",
+    "subject": "과학",
+    "semester": 1,
+    "unitNumber": 4,
+    "title": "혼합물의 분리와 측정",
+    "defaultWeekStart": 13,
+    "defaultWeekEnd": 16,
+    "plannedWeekStart": 13,
+    "plannedWeekEnd": 16,
+    "totalHours": 10,
+    "standardIds": [
+      "[4과05-01]",
+      "[4과05-02]"
+    ],
+    "unitSummary": "물과 혼합물의 부피·무게를 실험 기구로 측정하고 알갱이 크기·자성 등의 성질로 혼합물을 분리한다.",
+    "teachesConcepts": [],
+    "requiresConcepts": [
+      {
+        "conceptId": "C_SKILL_VOLUME_WEIGHT",
+        "severity": "must",
+        "lessonRange": "2~3차시",
+        "evidencePages": [
+          74,
+          75
+        ],
+        "visualType": "측정도구(눈금실린더·전자저울)",
+        "visualDescription": "50 mL 눈금실린더의 최소 눈금(1 mL)과 전자저울의 g 단위 숫자를 읽어 기록하는 실험관찰 표",
+        "studentTask": "물 40 mL의 부피와 분리 전후 혼합물의 무게(g)를 측정해 비교하기",
+        "isExplicitlyTaughtHere": false
+      }
+    ],
+    "themeKeywords": [
+      "물질과 측정",
+      "실험 기구 조작",
+      "혼합물 분리"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~3",
+        "title": "혼합물의 부피(mL)와 무게(g) 측정하기",
+        "hours": 3,
+        "pages": [
+          72,
+          77
+        ]
+      },
+      {
+        "lessonNo": "4~7",
+        "title": "체와 자석을 이용해 혼합물 분리하기",
+        "hours": 4,
+        "pages": [
+          78,
+          85
+        ]
+      },
+      {
+        "lessonNo": "8~10",
+        "title": "생활 속 혼합물 분리 장치 설계하기",
+        "hours": 3,
+        "pages": [
+          86,
+          91
+        ]
+      }
+    ]
+  },
+  {
+    "id": "SCI_S2_U03",
+    "subject": "과학",
+    "semester": 2,
+    "unitNumber": 3,
+    "title": "생태계와 환경",
+    "defaultWeekStart": 22,
+    "defaultWeekEnd": 25,
+    "plannedWeekStart": 22,
+    "plannedWeekEnd": 25,
+    "totalHours": 10,
+    "standardIds": [
+      "[4과14-01]",
+      "[4과14-03]"
+    ],
+    "unitSummary": "생태계를 이루는 생물과 비생물 요소의 상호작용을 탐구하고 환경 오염으로부터 생태계를 지키는 방안을 찾는다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_TOPIC_ECO_SUSTAIN",
+        "depth": "core",
+        "lessonRange": "6~10차시",
+        "pages": [
+          64,
+          75
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "생태와 환경",
+      "생물 다양성",
+      "환경 오염 해결"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~5",
+        "title": "생태계 구성 요소와 먹이 그물 탐구",
+        "hours": 5,
+        "pages": [
+          54,
+          63
+        ]
+      },
+      {
+        "lessonNo": "6~10",
+        "title": "환경 오염이 생물에 미치는 영향과 생태계 보전",
+        "hours": 5,
+        "pages": [
+          64,
+          75
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MOR_S2_U02",
+    "subject": "도덕",
+    "semester": 2,
+    "unitNumber": 2,
+    "title": "생명을 존중하고 자연을 아끼는 삶",
+    "defaultWeekStart": 22,
+    "defaultWeekEnd": 24,
+    "plannedWeekStart": 22,
+    "plannedWeekEnd": 24,
+    "totalHours": 6,
+    "standardIds": [
+      "[4도04-01]",
+      "[4도04-02]"
+    ],
+    "unitSummary": "자연과 생명을 대하는 도덕적 태도를 성찰하고 학급과 가정에서 지속가능한 환경 보호 약속을 실천한다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_TOPIC_ECO_SUSTAIN",
+        "depth": "core",
+        "lessonRange": "1~6차시",
+        "pages": [
+          28,
+          45
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "생태와 환경",
+      "생명 존중",
+      "환경 윤리 실천"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~3",
+        "title": "생명과 자연이 우리에게 주는 가치 성찰하기",
+        "hours": 3,
+        "pages": [
+          28,
+          36
+        ]
+      },
+      {
+        "lessonNo": "4~6",
+        "title": "자연을 지키는 생활 속 실천 계획 세우기",
+        "hours": 3,
+        "pages": [
+          37,
+          45
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ART_S2_U03",
+    "subject": "미술",
+    "semester": 2,
+    "unitNumber": 3,
+    "title": "환경을 지키는 시각 정보 디자인",
+    "defaultWeekStart": 23,
+    "defaultWeekEnd": 25,
+    "plannedWeekStart": 23,
+    "plannedWeekEnd": 25,
+    "totalHours": 6,
+    "standardIds": [
+      "[4미02-03]",
+      "[4미02-04]"
+    ],
+    "unitSummary": "공익 메시지를 효과적으로 전달하는 픽토그램과 포스터 레이아웃을 익혀 학교·고장 환경 캠페인 포스터를 제작한다.",
+    "teachesConcepts": [
+      {
+        "conceptId": "C_TOPIC_ECO_SUSTAIN",
+        "depth": "core",
+        "lessonRange": "1~6차시",
+        "pages": [
+          38,
+          49
+        ]
+      }
+    ],
+    "requiresConcepts": [],
+    "themeKeywords": [
+      "생태와 환경",
+      "시각 정보 디자인",
+      "고장 환경 캠페인"
+    ],
+    "lessons": [
+      {
+        "lessonNo": "1~2",
+        "title": "시각 정보 디자인과 공익 포스터 탐색",
+        "hours": 2,
+        "pages": [
+          38,
+          41
+        ]
+      },
+      {
+        "lessonNo": "3~6",
+        "title": "환경 보호 캠페인 포스터 제작 및 전시",
+        "hours": 4,
+        "pages": [
+          42,
+          49
+        ]
+      }
+    ]
+  }
+]

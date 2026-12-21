@@ -1,0 +1,619 @@
+{
+  "updatedAt": "2026-12-21T20:21:10+09:00",
+  "driveFolders": {
+    "root": {
+      "id": "14IMOTXcqFnAUh2CyRn1xrTG2LVgD_rdk",
+      "name": "CurriGraph_교육과정_재구성",
+      "url": "https://drive.google.com/drive/folders/14IMOTXcqFnAUh2CyRn1xrTG2LVgD_rdk"
+    },
+    "curriculum": {
+      "id": "1ZgRtHWEqKnRkTtu9Ge9LQlUDOmYNt3nO",
+      "name": "01_현행_2022개정_교육과정_원문",
+      "url": "https://drive.google.com/drive/folders/1ZgRtHWEqKnRkTtu9Ge9LQlUDOmYNt3nO"
+    },
+    "textbooks": {
+      "id": "1I2EMJhI_p654sJmZw7UFOV3H28vxcbD5",
+      "name": "02_3학년_교과서_모음",
+      "url": "https://drive.google.com/drive/folders/1I2EMJhI_p654sJmZw7UFOV3H28vxcbD5"
+    }
+  },
+  "curriculumDocs": [
+    {
+      "id": "CURR_01_GEN",
+      "bookNo": "별책1",
+      "subject": "총론",
+      "title": "초·중등학교 교육과정 총론",
+      "noticeNo": "국가교육위원회 고시 제2026-1호",
+      "localPath": "raw_docs/curriculum_2022/01_[별책1]_초중등학교_교육과정_총론(제2026-1호).pdf",
+      "driveFileId": "1MfQh_I9d9w7NO5fwKzQa2krXoAivvDdB",
+      "driveUrl": "https://drive.google.com/file/d/1MfQh_I9d9w7NO5fwKzQa2krXoAivvDdB/view",
+      "sizeBytes": 612234,
+      "standardCount": 0
+    },
+    {
+      "id": "CURR_02_ELEM",
+      "bookNo": "별책2",
+      "subject": "초등학교 총괄",
+      "title": "초등학교 교육과정",
+      "noticeNo": "국가교육위원회 고시 제2026-1호",
+      "localPath": "raw_docs/curriculum_2022/02_[별책2]_초등학교_교육과정(제2026-1호).pdf",
+      "driveFileId": "10UXrasrBFTBYfRu2FmSjO4RWsVNbMng9",
+      "driveUrl": "https://drive.google.com/file/d/10UXrasrBFTBYfRu2FmSjO4RWsVNbMng9/view",
+      "sizeBytes": 6402622,
+      "standardCount": 0
+    },
+    {
+      "id": "CURR_03_GUIDE",
+      "bookNo": "해설서",
+      "subject": "총론 해설(초등)",
+      "title": "2022 개정 교육과정 총론 해설(초등학교)",
+      "noticeNo": "교육부 해설서",
+      "localPath": "raw_docs/curriculum_2022/03_2022_개정_교육과정_총론_해설_초등학교.pdf",
+      "driveFileId": "1CLJtCjhaf9u9JhmVqkLhc6bUrYEQwG6q",
+      "driveUrl": "https://drive.google.com/file/d/1CLJtCjhaf9u9JhmVqkLhc6bUrYEQwG6q/view",
+      "sizeBytes": 2201995,
+      "standardCount": 0
+    },
+    {
+      "id": "CURR_05_KOR",
+      "bookNo": "별책5",
+      "subject": "국어",
+      "title": "국어과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/05_[별책5]_국어과_교육과정.pdf",
+      "driveFileId": "12tOvmpit9S8taj9IJLeoE6iExxKSr41o",
+      "driveUrl": "https://drive.google.com/file/d/12tOvmpit9S8taj9IJLeoE6iExxKSr41o/view",
+      "sizeBytes": 2788986,
+      "standardCount": 30
+    },
+    {
+      "id": "CURR_06_MOR",
+      "bookNo": "별책6",
+      "subject": "도덕",
+      "title": "도덕과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/06_[별책6]_도덕과_교육과정.pdf",
+      "driveFileId": "1QFi5_jn2uXLTCyseXMspP8lmmN9pGxds",
+      "driveUrl": "https://drive.google.com/file/d/1QFi5_jn2uXLTCyseXMspP8lmmN9pGxds/view",
+      "sizeBytes": 1459964,
+      "standardCount": 12
+    },
+    {
+      "id": "CURR_07_SOC",
+      "bookNo": "별책7",
+      "subject": "사회",
+      "title": "사회과 교육과정",
+      "noticeNo": "국가교육위원회 고시 제2024-3호",
+      "localPath": "raw_docs/curriculum_2022/07_[별책7]_사회과_교육과정(제2024-3호).pdf",
+      "driveFileId": "1wbIOuy9VkY5rnD3QZA9pazPps_37ex5n",
+      "driveUrl": "https://drive.google.com/file/d/1wbIOuy9VkY5rnD3QZA9pazPps_37ex5n/view",
+      "sizeBytes": 4088662,
+      "standardCount": 22
+    },
+    {
+      "id": "CURR_08_MATH",
+      "bookNo": "별책8",
+      "subject": "수학",
+      "title": "수학과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/08_[별책8]_수학과_교육과정.pdf",
+      "driveFileId": "1FDUsdaFSoZxKCERR67YRiTsTDGN7b5yh",
+      "driveUrl": "https://drive.google.com/file/d/1FDUsdaFSoZxKCERR67YRiTsTDGN7b5yh/view",
+      "sizeBytes": 1938993,
+      "standardCount": 47
+    },
+    {
+      "id": "CURR_09_SCI",
+      "bookNo": "별책9",
+      "subject": "과학",
+      "title": "과학과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/09_[별책9]_과학과_교육과정.pdf",
+      "driveFileId": "1VjGZbqjOnQpjOOfQOL6ZqE-2xF2QVHF_",
+      "driveUrl": "https://drive.google.com/file/d/1VjGZbqjOnQpjOOfQOL6ZqE-2xF2QVHF_/view",
+      "sizeBytes": 2663278,
+      "standardCount": 51
+    },
+    {
+      "id": "CURR_10_PRAC",
+      "bookNo": "별책10",
+      "subject": "실과·정보",
+      "title": "실과(기술·가정)/정보과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/10_[별책10]_실과_기술가정_정보과_교육과정.pdf",
+      "driveFileId": "1djXxoD5uP9Q42L0gQ_lF6rqbx7wF3GQw",
+      "driveUrl": "https://drive.google.com/file/d/1djXxoD5uP9Q42L0gQ_lF6rqbx7wF3GQw/view",
+      "sizeBytes": 2806751,
+      "standardCount": 0
+    },
+    {
+      "id": "CURR_11_PE",
+      "bookNo": "별책11",
+      "subject": "체육",
+      "title": "체육과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/11_[별책11]_체육과_교육과정.pdf",
+      "driveFileId": "1j2vQ8F0BDj4esYrufc8nhnmplgsHKV-O",
+      "driveUrl": "https://drive.google.com/file/d/1j2vQ8F0BDj4esYrufc8nhnmplgsHKV-O/view",
+      "sizeBytes": 2371909,
+      "standardCount": 23
+    },
+    {
+      "id": "CURR_12_MUS",
+      "bookNo": "별책12",
+      "subject": "음악",
+      "title": "음악과 교육과정",
+      "noticeNo": "국가교육위원회 고시 제2024-3호",
+      "localPath": "raw_docs/curriculum_2022/12_[별책12]_음악과_교육과정(제2024-3호).pdf",
+      "driveFileId": "16ijs1zJJ_aF4uO1pQMuX2WXZncp_CfFb",
+      "driveUrl": "https://drive.google.com/file/d/16ijs1zJJ_aF4uO1pQMuX2WXZncp_CfFb/view",
+      "sizeBytes": 1943652,
+      "standardCount": 13
+    },
+    {
+      "id": "CURR_13_ART",
+      "bookNo": "별책13",
+      "subject": "미술",
+      "title": "미술과 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/13_[별책13]_미술과_교육과정.pdf",
+      "driveFileId": "1EjQ4qWOR7LdyjWLUNmfGyyqGQCX0zAC",
+      "driveUrl": "https://drive.google.com/file/d/1EjQ4qWOR7LdyjWLUNmfGyyqGQCX0zAC/view",
+      "sizeBytes": 1983114,
+      "standardCount": 13
+    },
+    {
+      "id": "CURR_14_ENG",
+      "bookNo": "별책14",
+      "subject": "영어",
+      "title": "영어과 교육과정",
+      "noticeNo": "국가교육위원회 고시 제2024-3호",
+      "localPath": "raw_docs/curriculum_2022/14_[별책14]_영어과_교육과정(제2024-3호).pdf",
+      "driveFileId": "1AX0mV9CKdR3gusVl1jWAVjhpXQOaxmzy",
+      "driveUrl": "https://drive.google.com/file/d/1AX0mV9CKdR3gusVl1jWAVjhpXQOaxmzy/view",
+      "sizeBytes": 2719273,
+      "standardCount": 20
+    },
+    {
+      "id": "CURR_15_INT",
+      "bookNo": "별책15",
+      "subject": "통합교과(1~2학년)",
+      "title": "바른 생활·슬기로운 생활·건강한 생활·즐거운 생활 교육과정",
+      "noticeNo": "국가교육위원회 고시 제2026-1호",
+      "localPath": "raw_docs/curriculum_2022/15_[별책15]_바슬건즐_교육과정(제2026-1호).pdf",
+      "driveFileId": "1AYx3WP5gAE09CprZy7JIqdxC-W9-8gjr",
+      "driveUrl": "https://drive.google.com/file/d/1AYx3WP5gAE09CprZy7JIqdxC-W9-8gjr/view",
+      "sizeBytes": 1449216,
+      "standardCount": 0
+    },
+    {
+      "id": "CURR_40_CRE",
+      "bookNo": "별책40",
+      "subject": "창의적 체험활동",
+      "title": "창의적 체험활동 교육과정",
+      "noticeNo": "교육부 고시 제2022-33호",
+      "localPath": "raw_docs/curriculum_2022/40_[별책40]_창의적_체험활동_교육과정.pdf",
+      "driveFileId": "1zfJk9hRrqP87LrPSM9wE9NrhKjcLOYQB",
+      "driveUrl": "https://drive.google.com/file/d/1zfJk9hRrqP87LrPSM9wE9NrhKjcLOYQB/view",
+      "sizeBytes": 666724,
+      "standardCount": 0
+    }
+  ],
+  "textbookCollections": [
+    {
+      "subject": "국어",
+      "status": "complete",
+      "coverage": "3-1 · 3-2 완비 (학생용 교과서·국어활동 PDF 전용)",
+      "driveFolderId": "1kMXVtE7M_tZ1kQBee0ZEAWEYutlBGbo6",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1kMXVtE7M_tZ1kQBee0ZEAWEYutlBGbo6",
+      "items": [
+        {
+          "name": "국어3-1가_나_교과서",
+          "kind": "folder",
+          "semester": "3-1",
+          "targetId": "1RQfHtMw1LWpn8DDOEJkK6Hmxa2eQYdR4",
+          "url": "https://drive.google.com/drive/folders/1RQfHtMw1LWpn8DDOEJkK6Hmxa2eQYdR4",
+          "note": "교과서 1~6단원·독서·매체·붙임 PDF (10종)"
+        },
+        {
+          "name": "국어활동3-1",
+          "kind": "folder",
+          "semester": "3-1",
+          "targetId": "1lfyieZWXZ17pPWJiqCVXVFt_35rF0xx-",
+          "url": "https://drive.google.com/drive/folders/1lfyieZWXZ17pPWJiqCVXVFt_35rF0xx-",
+          "note": "국어활동 1~6단원·글씨쓰기 PDF (7종)"
+        },
+        {
+          "name": "국어3-2가_나_교과서",
+          "kind": "folder",
+          "semester": "3-2",
+          "targetId": "1x9cNFLNJDPaRztcM67qhzKzeKfKnjSJ1",
+          "url": "https://drive.google.com/drive/folders/1x9cNFLNJDPaRztcM67qhzKzeKfKnjSJ1",
+          "note": "교과서 1~6단원·독서·매체·붙임 PDF (10종)"
+        },
+        {
+          "name": "국어활동3-2",
+          "kind": "folder",
+          "semester": "3-2",
+          "targetId": "1o-4GZH0A756m9SGBQyrcmqvuxkAX03h7",
+          "url": "https://drive.google.com/drive/folders/1o-4GZH0A756m9SGBQyrcmqvuxkAX03h7",
+          "note": "국어활동 1~6단원·글씨쓰기·붙임 PDF (8종)"
+        }
+      ]
+    },
+    {
+      "subject": "수학",
+      "status": "complete",
+      "coverage": "3-1 · 3-2 완비 (학생용 교과서·수학익힘·준비물·단원핵심개념 전용)",
+      "driveFolderId": "1oMlM5B9KJbBf3FgF0Nq57QV7sMVCWTLT",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1oMlM5B9KJbBf3FgF0Nq57QV7sMVCWTLT",
+      "items": [
+        {
+          "name": "(동아출판) 22개정_초등_수학 3-1 PDF.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1vNKbcpsXww2FFXYx3Ne9RzriGKOyjCq6",
+          "url": "https://drive.google.com/file/d/1vNKbcpsXww2FFXYx3Ne9RzriGKOyjCq6/view",
+          "note": "3-1 교과서 전체 합본"
+        },
+        {
+          "name": "(동아출판) 22개정_초등_수학익힘 3-1 PDF.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1fD_WptyeiQhfxPrVtAFpC1p0FVLoUtIe",
+          "url": "https://drive.google.com/file/d/1fD_WptyeiQhfxPrVtAFpC1p0FVLoUtIe/view",
+          "note": "3-1 수학익힘 전체 합본"
+        },
+        {
+          "name": "3-1_단원별",
+          "kind": "folder",
+          "semester": "3-1",
+          "targetId": "1dhxHFw2VbaPt98xvtnsbvpHJDDg3GQiK",
+          "url": "https://drive.google.com/drive/folders/1dhxHFw2VbaPt98xvtnsbvpHJDDg3GQiK",
+          "note": "1~6단원 학생용 교과서·수학익힘 PDF (12종)"
+        },
+        {
+          "name": "3-2",
+          "kind": "folder",
+          "semester": "3-2",
+          "targetId": "1wtAfJwKWUeBDENXDLOSFl3TfPiZrwBJp",
+          "url": "https://drive.google.com/drive/folders/1wtAfJwKWUeBDENXDLOSFl3TfPiZrwBJp",
+          "note": "1~6단원 교과서·수학익힘 + 준비물·단원핵심개념 (14종)"
+        },
+        {
+          "name": "(3-2-1)수학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1DCSpZv-LI6-KepBXocdaZid-BzsmdOG9",
+          "url": "https://drive.google.com/file/d/1DCSpZv-LI6-KepBXocdaZid-BzsmdOG9/view",
+          "note": "3-2 1단원 곱셈 교과서"
+        },
+        {
+          "name": "(3-2-2)수학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1-DkfoS-XR-zaYTEN70PfXnPbz3PNRhl7",
+          "url": "https://drive.google.com/file/d/1-DkfoS-XR-zaYTEN70PfXnPbz3PNRhl7/view",
+          "note": "3-2 2단원 나눗셈 교과서"
+        },
+        {
+          "name": "(3-2-3)수학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1mEY24M3W7N-NbByHMdKv8D_69Zo6V5ZV",
+          "url": "https://drive.google.com/file/d/1mEY24M3W7N-NbByHMdKv8D_69Zo6V5ZV/view",
+          "note": "3-2 3단원 원 교과서"
+        },
+        {
+          "name": "(3-2-4)수학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1oHEb7-xuIQn-4uWm-HQJTWBDKoXjZyAC",
+          "url": "https://drive.google.com/file/d/1oHEb7-xuIQn-4uWm-HQJTWBDKoXjZyAC/view",
+          "note": "3-2 4단원 분수 교과서"
+        },
+        {
+          "name": "(3-2-5)수학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1eHSsQLDrSsebfRiqmuoNVfxnQghf_9ap",
+          "url": "https://drive.google.com/file/d/1eHSsQLDrSsebfRiqmuoNVfxnQghf_9ap/view",
+          "note": "3-2 5단원 들이와 무게 교과서"
+        },
+        {
+          "name": "(3-2-6)수학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1NsylBdE6r977cyKsMT5-RdAOT1EApoUU",
+          "url": "https://drive.google.com/file/d/1NsylBdE6r977cyKsMT5-RdAOT1EApoUU/view",
+          "note": "3-2 6단원 그림그래프 교과서"
+        }
+      ]
+    },
+    {
+      "subject": "사회",
+      "status": "complete",
+      "coverage": "3-1 · 3-2 완비 (학생용 교과서 4종 · 활동자료 · 지역화 교과서)",
+      "driveFolderId": "1JQ4qeIVYOv8NGbVCmRApBSMw-Q2V5pYq",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1JQ4qeIVYOv8NGbVCmRApBSMw-Q2V5pYq",
+      "items": [
+        {
+          "name": "[사회]3-1_1_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1aWttMEfbwqz13k4vI_lJWKdUJPFJnAKE",
+          "url": "https://drive.google.com/file/d/1aWttMEfbwqz13k4vI_lJWKdUJPFJnAKE/view",
+          "note": "3-1 1단원 학생 교과서"
+        },
+        {
+          "name": "[사회]3-1_2_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1fvu0GXqX6VI29xABFggZ1HUgY8WWKM--",
+          "url": "https://drive.google.com/file/d/1fvu0GXqX6VI29xABFggZ1HUgY8WWKM--/view",
+          "note": "3-1 2단원 학생 교과서"
+        },
+        {
+          "name": "사회 3-1_활동자료.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1DffDcK9LzMU4fD-X3nAUAayuOU8UMRxo",
+          "url": "https://drive.google.com/file/d/1DffDcK9LzMU4fD-X3nAUAayuOU8UMRxo/view",
+          "note": "3-1 학생 활동자료"
+        },
+        {
+          "name": "2026 우리 고장 시흥.pptx",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1kC9aSdry_5vMlR2Y-2bJYpnKWwmLw3As",
+          "url": "https://drive.google.com/file/d/1kC9aSdry_5vMlR2Y-2bJYpnKWwmLw3As/view",
+          "note": "지역화 교과서 (시흥)"
+        },
+        {
+          "name": "3_2_사회_1_교과서 (1).pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1wqdTDXaYnlAaveM_bdzWT4Dmis2KDbOK",
+          "url": "https://drive.google.com/file/d/1wqdTDXaYnlAaveM_bdzWT4Dmis2KDbOK/view",
+          "note": "3-2 1단원 학생 교과서"
+        },
+        {
+          "name": "3_2_사회_2_교과서 (1).pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1LxgQ_XYqG8A5-ftH-4_Cp6Ij9swWTZV1",
+          "url": "https://drive.google.com/file/d/1LxgQ_XYqG8A5-ftH-4_Cp6Ij9swWTZV1/view",
+          "note": "3-2 2단원 학생 교과서"
+        }
+      ]
+    },
+    {
+      "subject": "과학",
+      "status": "complete",
+      "coverage": "3-1 · 3-2 완비 (학생용 교과서 9종 · 실험관찰 8종)",
+      "driveFolderId": "153dy6DspFcm66uh0ORw5XsNs5Lzm1u7R",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/153dy6DspFcm66uh0ORw5XsNs5Lzm1u7R",
+      "items": [
+        {
+          "name": "[과학]3-1-0_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1bhk9pjRf17YVpahGj-oM2-C1EpXseYbe",
+          "url": "https://drive.google.com/file/d/1bhk9pjRf17YVpahGj-oM2-C1EpXseYbe/view",
+          "note": "3-1 탐구열기 교과서"
+        },
+        {
+          "name": "[과학]3-1-1_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1BzKeV5ggDIupRiY9_INkVOhJT52P_i3k",
+          "url": "https://drive.google.com/file/d/1BzKeV5ggDIupRiY9_INkVOhJT52P_i3k/view",
+          "note": "3-1 1단원 교과서"
+        },
+        {
+          "name": "[과학]3-1-1_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1NLvaoDPQk_2laDq9HTAvdp4TqgErJrOc",
+          "url": "https://drive.google.com/file/d/1NLvaoDPQk_2laDq9HTAvdp4TqgErJrOc/view",
+          "note": "3-1 1단원 실험관찰"
+        },
+        {
+          "name": "[과학]3-1-2_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1HOigZnbsICblCmsGX3nuCz6P22xRhfSZ",
+          "url": "https://drive.google.com/file/d/1HOigZnbsICblCmsGX3nuCz6P22xRhfSZ/view",
+          "note": "3-1 2단원 교과서"
+        },
+        {
+          "name": "[과학]3-1-2_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1AWABGQlul1bqj9LHl-RjTg3FUT7xD-_J",
+          "url": "https://drive.google.com/file/d/1AWABGQlul1bqj9LHl-RjTg3FUT7xD-_J/view",
+          "note": "3-1 2단원 실험관찰"
+        },
+        {
+          "name": "[과학]3-1-3_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1Kzat6-kUC9SahOWoYkwKk-i1BpBFROFA",
+          "url": "https://drive.google.com/file/d/1Kzat6-kUC9SahOWoYkwKk-i1BpBFROFA/view",
+          "note": "3-1 3단원 교과서"
+        },
+        {
+          "name": "[과학]3-1-3_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1H2L-I1EYUcpW45w4Rn-orja9kEcDxU3z",
+          "url": "https://drive.google.com/file/d/1H2L-I1EYUcpW45w4Rn-orja9kEcDxU3z/view",
+          "note": "3-1 3단원 실험관찰"
+        },
+        {
+          "name": "[과학]3-1-4_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1TjHTdotBpFYINcbMUp3ZlE8qM1-dTkO0",
+          "url": "https://drive.google.com/file/d/1TjHTdotBpFYINcbMUp3ZlE8qM1-dTkO0/view",
+          "note": "3-1 4단원 교과서"
+        },
+        {
+          "name": "[과학]3-1-4_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1uQH_xBfGeB9xKjMxayls8boO5WFH_4xv",
+          "url": "https://drive.google.com/file/d/1uQH_xBfGeB9xKjMxayls8boO5WFH_4xv/view",
+          "note": "3-1 4단원 실험관찰"
+        },
+        {
+          "name": "3_2_과학_1_과학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1ruCFdXzgOCBDkMmBx2ICxgVvpEnk-mVO",
+          "url": "https://drive.google.com/file/d/1ruCFdXzgOCBDkMmBx2ICxgVvpEnk-mVO/view",
+          "note": "3-2 1단원 교과서"
+        },
+        {
+          "name": "3_2_과학_1_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1ydDHbJ6PVKCfyajZoY1Y7DFY_WUC6bSn",
+          "url": "https://drive.google.com/file/d/1ydDHbJ6PVKCfyajZoY1Y7DFY_WUC6bSn/view",
+          "note": "3-2 1단원 실험관찰"
+        },
+        {
+          "name": "3_2_과학_2_과학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1OfqQb_sxL0SJTKzpg2rCC8cuZc_6VwE2",
+          "url": "https://drive.google.com/file/d/1OfqQb_sxL0SJTKzpg2rCC8cuZc_6VwE2/view",
+          "note": "3-2 2단원 교과서"
+        },
+        {
+          "name": "3_2_과학_2_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1WndQ_yjDABDj9cUQe1GVc8FVOmOVEzXo",
+          "url": "https://drive.google.com/file/d/1WndQ_yjDABDj9cUQe1GVc8FVOmOVEzXo/view",
+          "note": "3-2 2단원 실험관찰"
+        },
+        {
+          "name": "3_2_과학_3_과학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1tShBGUUH1AZhYJvlMwyG3w2AFFIiWACk",
+          "url": "https://drive.google.com/file/d/1tShBGUUH1AZhYJvlMwyG3w2AFFIiWACk/view",
+          "note": "3-2 3단원 교과서"
+        },
+        {
+          "name": "3_2_과학_3_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "17KEMDXOmiD60r1c7q1dRDYv9eLWdKu0m",
+          "url": "https://drive.google.com/file/d/17KEMDXOmiD60r1c7q1dRDYv9eLWdKu0m/view",
+          "note": "3-2 3단원 실험관찰"
+        },
+        {
+          "name": "3_2_과학_4_과학.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1SZ2TQ_6SLXh7SC5TYgzahXqpbS6wkw5n",
+          "url": "https://drive.google.com/file/d/1SZ2TQ_6SLXh7SC5TYgzahXqpbS6wkw5n/view",
+          "note": "3-2 4단원 교과서"
+        },
+        {
+          "name": "3_2_과학_4_실험관찰.pdf",
+          "kind": "file",
+          "semester": "3-2",
+          "targetId": "1-2ESwhzaTyolLabI9E7LuYvcHpiFQeLu",
+          "url": "https://drive.google.com/file/d/1-2ESwhzaTyolLabI9E7LuYvcHpiFQeLu/view",
+          "note": "3-2 4단원 실험관찰"
+        }
+      ]
+    },
+    {
+      "subject": "도덕",
+      "status": "complete",
+      "coverage": "3학년 1~8단원 학생용 교과서 완비 (32종 + 1단원 합본)",
+      "driveFolderId": "1OMUo_UGlTj6cEr-IZBzkhy4LINBF5fur",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/1OMUo_UGlTj6cEr-IZBzkhy4LINBF5fur",
+      "items": [
+        {
+          "name": "도덕3_1_교과서.pdf",
+          "kind": "file",
+          "semester": "3-1",
+          "targetId": "1uAjq--5V5TGuyDNoA6-vBNMyiXhQGe5M",
+          "url": "https://drive.google.com/file/d/1uAjq--5V5TGuyDNoA6-vBNMyiXhQGe5M/view",
+          "note": "1단원 합본 PDF"
+        },
+        {
+          "name": "도덕",
+          "kind": "folder",
+          "semester": "3학년 전체",
+          "targetId": "1b8J1V-OGgUFOb4stDnF0jfsgZAL26hNm",
+          "url": "https://drive.google.com/drive/folders/1b8J1V-OGgUFOb4stDnF0jfsgZAL26hNm",
+          "note": "1~8단원 차시별 학생 교과서 PDF (32종)"
+        }
+      ]
+    },
+    {
+      "subject": "음악",
+      "status": "complete",
+      "coverage": "3학년 1~4단원 학생용 교과서 완비 (4종)",
+      "driveFolderId": "16c2XSTg2aQQYGiA6uWqxhs5yxanYQ6g4",
+      "driveFolderUrl": "https://drive.google.com/drive/folders/16c2XSTg2aQQYGiA6uWqxhs5yxanYQ6g4",
+      "items": [
+        {
+          "name": "[음악]3_1_교과서.pdf",
+          "kind": "file",
+          "semester": "3학년 전체",
+          "targetId": "1Rnxfs8jvTf1HXcs3PEZThHFzuwzfoFgI",
+          "url": "https://drive.google.com/file/d/1Rnxfs8jvTf1HXcs3PEZThHFzuwzfoFgI/view",
+          "note": "1단원 교과서"
+        },
+        {
+          "name": "[음악]3_2_교과서.pdf",
+          "kind": "file",
+          "semester": "3학년 전체",
+          "targetId": "1ijm2INWuA_ichApdDk-LTeb5RTttf0Mh",
+          "url": "https://drive.google.com/file/d/1ijm2INWuA_ichApdDk-LTeb5RTttf0Mh/view",
+          "note": "2단원 교과서"
+        },
+        {
+          "name": "[음악]3_3_교과서.pdf",
+          "kind": "file",
+          "semester": "3학년 전체",
+          "targetId": "1yTzggUk8SgGhBDV4EaaJ5xEP37F1tcgL",
+          "url": "https://drive.google.com/file/d/1yTzggUk8SgGhBDV4EaaJ5xEP37F1tcgL/view",
+          "note": "3단원 교과서"
+        },
+        {
+          "name": "[음악]3_4_교과서.pdf",
+          "kind": "file",
+          "semester": "3학년 전체",
+          "targetId": "1-jgEy067Br4_9cdVg6c-BkBhsBjfVpMP",
+          "url": "https://drive.google.com/file/d/1-jgEy067Br4_9cdVg6c-BkBhsBjfVpMP/view",
+          "note": "4단원 교과서"
+        }
+      ]
+    }
+  ],
+  "missingTextbooks": [
+    {
+      "subject": "미술",
+      "scope": "3학년 전체",
+      "note": "교과서 PDF 미보유 (수업자료만 존재)"
+    },
+    {
+      "subject": "체육",
+      "scope": "3학년 전체",
+      "note": "교과서 PDF 미보유 (수업자료만 존재)"
+    },
+    {
+      "subject": "영어",
+      "scope": "3학년 전체",
+      "note": "교과서 PDF 미보유"
+    }
+  ]
+}

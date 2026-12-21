@@ -1,0 +1,65 @@
+[
+  {
+    "id": "C_SKILL_PICTOGRAPH",
+    "type": "SKILL",
+    "category": "자료와 통계",
+    "canonicalName": "그림그래프 읽기와 범례 환산",
+    "aliases": ["그림그래프", "그림 통계 지도 해석", "대·소 그림 범례(1000/100단위) 계산"],
+    "primaryTeachSubject": "수학",
+    "description": "그림의 크기·개수로 수량을 나타낸 그래프에서 범례 단위를 확인하고 수치를 환산·비교하는 기능"
+  },
+  {
+    "id": "C_SKILL_VOLUME_WEIGHT",
+    "type": "SKILL",
+    "category": "도형과 측정",
+    "canonicalName": "들이(mL, L)와 무게(g, kg) 측정",
+    "aliases": ["들이와 무게 단위", "눈금실린더 mL 눈금 읽기", "전자저울 g 단위 측정"],
+    "primaryTeachSubject": "수학",
+    "description": "표준 단위 mL, L와 g, kg의 크기 관계를 알고 측정 기구의 작은 눈금 단위를 정확히 읽는 기능"
+  },
+  {
+    "id": "C_SKILL_SUMMARY_REPORT",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "중심 생각 요약 및 보고서 정리",
+    "aliases": ["문단 요약하기", "핵심 문장 간추리기", "탐구·조사 보고서 핵심 정리"],
+    "primaryTeachSubject": "국어",
+    "description": "관찰하거나 조사한 자료에서 중심 내용을 간추려 구조화된 보고서 문장으로 요약하는 기능"
+  },
+  {
+    "id": "C_SKILL_RIGHT_ANGLE_DIR",
+    "type": "SKILL",
+    "category": "공간과 도형",
+    "canonicalName": "직각·평면 기준 방향과 위치 파악",
+    "aliases": ["직각과 십자 기준선", "4방위 기준 방향 찾기"],
+    "primaryTeachSubject": "수학",
+    "description": "평면 위 수직·직각 교차 기준선을 바탕으로 상하좌우 및 동서남북 방향을 혼동 없이 판별하는 기능"
+  },
+  {
+    "id": "C_SKILL_PERSUASIVE_DATA",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "통계 자료를 근거로 의견 글쓰기",
+    "aliases": ["설득하는 글쓰기", "그래프를 근거로 주장하기"],
+    "primaryTeachSubject": "국어",
+    "description": "주장을 뒷받침하기 위해 통계 표나 그래프 수치를 객관적 근거로 인용하여 글을 쓰는 기능"
+  },
+  {
+    "id": "C_TOPIC_LOCAL_CHANGE",
+    "type": "TOPIC",
+    "category": "지역과 공동체",
+    "canonicalName": "우리 고장의 인구와 생활 변화",
+    "aliases": ["고장 통계 탐구", "살기 좋은 우리 고장 제안"],
+    "primaryTeachSubject": null,
+    "description": "우리 고장·학교의 실제 데이터를 조사해 변화 모습을 읽고 개선 방안을 제안하는 통합 주제"
+  },
+  {
+    "id": "C_TOPIC_ECO_SUSTAIN",
+    "type": "TOPIC",
+    "category": "생태와 지속가능성",
+    "canonicalName": "생태계 보전과 지속가능한 환경",
+    "aliases": ["지역 환경 문제 해결", "생명 존중과 환경 보호 캠페인"],
+    "primaryTeachSubject": null,
+    "description": "생태계 원리 이해부터 지역 환경 조사, 환경 윤리 성찰, 공익 시각 디자인 실천까지 아우르는 통합 주제"
+  }
+]

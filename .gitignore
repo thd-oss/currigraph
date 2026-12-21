@@ -1,0 +1,8 @@
+raw_docs/
+split_units/
+web-app/node_modules/
+web-app/dist/
+.DS_Store
+**/__pycache__/
+*.pyc
+*.tmp

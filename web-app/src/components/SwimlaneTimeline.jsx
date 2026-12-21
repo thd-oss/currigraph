@@ -1,0 +1,632 @@
+import React, { useMemo, useRef, useState, useEffect } from 'react';
+import { AlertTriangle, CheckSquare, Square, Link2, Sparkles, ArrowLeftRight } from 'lucide-react';
+import {
+  SUBJECTS,
+  TOTAL_WEEKS,
+  SUBJECT_BADGE_STYLE,
+  isEdgeInConflict,
+  assignSubLanes,
+} from '../utils/graphLogic.js';
+
+const SUBJECT_COL_W = 112;
+const LANE_PAD_Y = 12;
+const CARD_H = 58;
+const SUBLANE_GAP = 8;
+
+export default function SwimlaneTimeline({
+  units,
+  edges,
+  conceptsMap,
+  themes,
+  selectedUnitId,
+  selectedEdgeId,
+  checkedUnitIds,
+  highlightedThemeId,
+  onSelectUnit,
+  onSelectEdge,
+  onToggleCheckUnit,
+  onPreviewUnitWeeks,
+  onCommitUnitWeeks,
+}) {
+  const [compact, setCompact] = useState(true);
+  const [edgeFilter, setEdgeFilter] = useState('ALL');
+  const [dragInfo, setDragInfo] = useState(null);
+  const dragRef = useRef(null);
+
+  const colW = compact ? 34 : 60;
+  const trackWidth = TOTAL_WEEKS * colW;
+
+  const unitMap = useMemo(() => new Map(units.map((u) => [u.id, u])), [units]);
+
+  const layout = useMemo(() => {
+    const rows = [];
+    const unitRects = new Map();
+    let currentTop = 0;
+
+    for (const subject of SUBJECTS) {
+      const subjectUnits = units.filter((u) => u.subject === subject);
+      const { laneCount, subLaneByUnitId } = assignSubLanes(subjectUnits);
+      const rowHeight = LANE_PAD_Y * 2 + laneCount * CARD_H + (laneCount - 1) * SUBLANE_GAP;
+      const totalHours = subjectUnits.reduce((acc, u) => acc + (u.totalHours || 0), 0);
+
+      for (const u of subjectUnits) {
+        const subLane = subLaneByUnitId[u.id] || 0;
+        const left = (u.plannedWeekStart - 1) * colW + 3;
+        const width = Math.max(colW - 6, (u.plannedWeekEnd - u.plannedWeekStart + 1) * colW - 6);
+        const topInRow = LANE_PAD_Y + subLane * (CARD_H + SUBLANE_GAP);
+        const globalTop = currentTop + topInRow;
+
+        unitRects.set(u.id, {
+          left,
+          right: left + width,
+          width,
+          topInRow,
+          globalTop,
+          centerY: globalTop + CARD_H / 2,
+        });
+      }
+
+      rows.push({ subject, top: currentTop, height: rowHeight, subjectUnits, totalHours });
+      currentTop += rowHeight;
+    }
+
+    return { rows, unitRects, totalHeight: currentTop };
+  }, [units, colW]);
+
+  const unitStatusMap = useMemo(() => {
+    const map = new Map();
+    for (const u of units) {
+      map.set(u.id, { hasConflict: false, hasBridge: false, themeTitles: [] });
+    }
+    for (const edge of edges) {
+      if (isEdgeInConflict(edge, unitMap)) {
+        if (map.has(edge.sourceUnitId)) map.get(edge.sourceUnitId).hasConflict = true;
+        if (map.has(edge.targetUnitId)) map.get(edge.targetUnitId).hasConflict = true;
+      } else if (edge.type === 'REQUIRES' && edge.resolution?.mode === 'bridged') {
+        if (map.has(edge.targetUnitId)) map.get(edge.targetUnitId).hasBridge = true;
+      }
+    }
+    for (const th of themes) {
+      for (const uid of th.unitIds || []) {
+        if (map.has(uid)) map.get(uid).themeTitles.push(th.title);
+      }
+    }
+    return map;
+  }, [units, edges, themes, unitMap]);
+
+  useEffect(() => {
+    if (!dragInfo) return undefined;
+
+    const handleMove = (e) => {
+      const state = dragRef.current;
+      if (!state) return;
+      const dx = e.clientX - state.startClientX;
+      if (Math.abs(dx) > 4) state.moved = true;
+
+      const rawDelta = Math.round(dx / state.colW);
+      const minDelta = 1 - state.origStart;
+      const maxDelta = TOTAL_WEEKS - state.origEnd;
+      const clampedDelta = Math.max(minDelta, Math.min(maxDelta, rawDelta));
+
+      if (clampedDelta !== state.lastDelta) {
+        state.lastDelta = clampedDelta;
+        onPreviewUnitWeeks(
+          state.unitId,
+          state.origStart + clampedDelta,
+          state.origEnd + clampedDelta
+        );
+      }
+    };
+
+    const handleUp = () => {
+      const state = dragRef.current;
+      dragRef.current = null;
+      setDragInfo(null);
+      if (!state) return;
+
+      if (!state.moved) {
+        onSelectUnit(state.unitId);
+      } else if (state.lastDelta !== 0) {
+        onCommitUnitWeeks(
+          state.unitId,
+          state.origStart + state.lastDelta,
+          state.origEnd + state.lastDelta
+        );
+      }
+    };
+
+    window.addEventListener('pointermove', handleMove);
+    window.addEventListener('pointerup', handleUp);
+    return () => {
+      window.removeEventListener('pointermove', handleMove);
+      window.removeEventListener('pointerup', handleUp);
+    };
+  }, [dragInfo, onPreviewUnitWeeks, onCommitUnitWeeks, onSelectUnit]);
+
+  const startDrag = (e, unit) => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    const state = {
+      unitId: unit.id,
+      startClientX: e.clientX,
+      origStart: unit.plannedWeekStart,
+      origEnd: unit.plannedWeekEnd,
+      lastDelta: 0,
+      moved: false,
+      colW,
+    };
+    dragRef.current = state;
+    setDragInfo({ unitId: unit.id });
+  };
+
+  const visibleEdges = useMemo(() => {
+    if (edgeFilter === 'NONE') return [];
+
+    return edges
+      .map((edge) => {
+        const sRect = layout.unitRects.get(edge.sourceUnitId);
+        const tRect = layout.unitRects.get(edge.targetUnitId);
+        const sUnit = unitMap.get(edge.sourceUnitId);
+        const tUnit = unitMap.get(edge.targetUnitId);
+        if (!sRect || !tRect || !sUnit || !tUnit) return null;
+
+        const conflict = isEdgeInConflict(edge, unitMap);
+        const bridged = edge.type === 'REQUIRES' && edge.resolution?.mode === 'bridged';
+        const ignored = edge.type === 'REQUIRES' && edge.resolution?.mode === 'ignored';
+
+        if (edgeFilter === 'CONFLICT' && !conflict) return null;
+        if (edgeFilter === 'REQUIRES' && edge.type !== 'REQUIRES') return null;
+        if (edgeFilter === 'THEMATIC' && edge.type !== 'THEMATIC') return null;
+
+        let x1;
+        let y1 = sRect.centerY;
+        let x2;
+        let y2 = tRect.centerY;
+        let cx1;
+        let cy1;
+        let cx2;
+        let cy2;
+
+        const invertedWeeks = sUnit.plannedWeekStart > tUnit.plannedWeekStart;
+
+        if (invertedWeeks && edge.type === 'REQUIRES') {
+          x1 = sRect.left;
+          x2 = tRect.right;
+          const span = Math.abs(x1 - x2);
+          const lift = Math.abs(y1 - y2) < 20 ? -36 : 0;
+          cx1 = x1 - Math.max(36, span * 0.34);
+          cy1 = y1 + lift;
+          cx2 = x2 + Math.max(36, span * 0.34);
+          cy2 = y2 + lift;
+        } else if (sRect.right < tRect.left) {
+          x1 = sRect.right;
+          x2 = tRect.left;
+          const span = x2 - x1;
+          cx1 = x1 + Math.max(24, span * 0.42);
+          cy1 = y1;
+          cx2 = x2 - Math.max(24, span * 0.42);
+          cy2 = y2;
+        } else {
+          x1 = sRect.left + sRect.width * 0.5;
+          x2 = tRect.left + tRect.width * 0.5;
+          cx1 = Math.min(x1, x2) - 34;
+          cy1 = y1;
+          cx2 = Math.min(x1, x2) - 34;
+          cy2 = y2;
+        }
+
+        const midX = 0.125 * x1 + 0.375 * cx1 + 0.375 * cx2 + 0.125 * x2;
+        const midY = 0.125 * y1 + 0.375 * cy1 + 0.375 * cy2 + 0.125 * y2;
+        const conceptName =
+          conceptsMap.get(edge.conceptIds?.[0])?.canonicalName?.split(' ')[0] || '선수기능';
+        const weekGap = sUnit.plannedWeekStart - tUnit.plannedWeekStart;
+
+        return {
+          edge,
+          conflict,
+          bridged,
+          ignored,
+          path: `M ${x1} ${y1} C ${cx1} ${cy1}, ${cx2} ${cy2}, ${x2} ${y2}`,
+          midX,
+          midY,
+          conceptName,
+          weekGap,
+        };
+      })
+      .filter(Boolean);
+  }, [edges, edgeFilter, layout.unitRects, unitMap, conceptsMap]);
+
+  return (
+    <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
+      <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 bg-slate-50 border-b border-slate-200">
+        <div className="flex items-center gap-1.5">
+          <span className="text-xs font-semibold text-slate-500 mr-1">관계선 표시</span>
+          {[
+            { id: 'ALL', label: '전체' },
+            { id: 'CONFLICT', label: '위계 역전만' },
+            { id: 'REQUIRES', label: '선수 관계' },
+            { id: 'THEMATIC', label: '주제 통합' },
+            { id: 'NONE', label: '숨김' },
+          ].map((btn) => (
+            <button
+              key={btn.id}
+              type="button"
+              onClick={() => setEdgeFilter(btn.id)}
+              className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors cursor-pointer ${
+                edgeFilter === btn.id
+                  ? 'bg-slate-900 text-white'
+                  : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
+              }`}
+            >
+              {btn.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="flex items-center gap-4">
+          <div className="hidden xl:flex items-center gap-3 text-xs text-slate-600">
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-4 h-0.5 border-t-2 border-dashed border-red-600" />
+              위계 역전(충돌)
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-4 h-0.5 border-t-2 border-dashed border-amber-500" />
+              브릿지 해결
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-4 h-0.5 bg-blue-500" />
+              정상 선수
+            </span>
+            <span className="inline-flex items-center gap-1.5">
+              <span className="w-4 h-0.5 border-t-2 border-dotted border-teal-600" />
+              주제 통합
+            </span>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setCompact((v) => !v)}
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-200 rounded-md hover:bg-slate-100 cursor-pointer"
+          >
+            <ArrowLeftRight className="w-3.5 h-3.5 text-slate-500" />
+            {compact ? '넓게 보기 (상세)' : '34주 한눈에 보기'}
+          </button>
+        </div>
+      </div>
+
+      <div className="flex-1 overflow-auto relative">
+        <div style={{ width: SUBJECT_COL_W + trackWidth }} className="min-h-full">
+          <div className="sticky top-0 z-30 flex bg-slate-100 border-b border-slate-200">
+            <div
+              style={{ width: SUBJECT_COL_W }}
+              className="sticky left-0 z-40 shrink-0 bg-slate-100 border-r border-slate-200 px-3 py-2 flex flex-col justify-center"
+            >
+              <span className="text-xs font-semibold text-slate-700">교과 레인</span>
+              <span className="text-[11px] text-slate-500">드래그하여 주차 이동</span>
+            </div>
+
+            <div style={{ width: trackWidth }} className="flex flex-col">
+              <div className="flex border-b border-slate-200 text-[11px] font-semibold">
+                <div
+                  style={{ width: 17 * colW }}
+                  className="px-3 py-1 text-slate-700 bg-slate-100/90 border-r-2 border-slate-300"
+                >
+                  1학기 (1~17주)
+                </div>
+                <div
+                  style={{ width: 17 * colW }}
+                  className="px-3 py-1 text-slate-700 bg-slate-50/90"
+                >
+                  2학기 (18~34주)
+                </div>
+              </div>
+
+              <div className="flex">
+                {Array.from({ length: TOTAL_WEEKS }, (_, idx) => {
+                  const week = idx + 1;
+                  const isSemDivider = week === 17;
+                  return (
+                    <div
+                      key={week}
+                      style={{ width: colW }}
+                      className={`py-1 text-center text-[11px] tabular-nums text-slate-500 border-r ${
+                        isSemDivider
+                          ? 'border-r-2 border-r-slate-300 font-semibold text-slate-700'
+                          : 'border-slate-200/70'
+                      }`}
+                    >
+                      {week}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+
+          <div className="relative" style={{ height: layout.totalHeight }}>
+            {themes.map((th) => {
+              const bandLeft = SUBJECT_COL_W + (th.plannedWeekStart - 1) * colW;
+              const bandWidth = (th.plannedWeekEnd - th.plannedWeekStart + 1) * colW;
+              const isHighlighted = highlightedThemeId === th.id;
+              return (
+                <div
+                  key={th.id}
+                  style={{ left: bandLeft, width: bandWidth, height: layout.totalHeight }}
+                  className={`absolute top-0 pointer-events-none transition-colors ${
+                    isHighlighted
+                      ? 'bg-teal-100/55 border-x-2 border-teal-500'
+                      : 'bg-teal-50/45 border-x border-teal-200/80'
+                  }`}
+                >
+                  <div className="px-1.5 py-0.5 text-[10px] font-semibold text-teal-800 bg-teal-100/90 truncate">
+                    통합: {th.title} (-{th.savedHours}차시)
+                  </div>
+                </div>
+              );
+            })}
+
+            {layout.rows.map((row) => (
+              <div
+                key={row.subject}
+                style={{ height: row.height }}
+                className="flex border-b border-slate-200/90 relative"
+              >
+                <div
+                  style={{ width: SUBJECT_COL_W }}
+                  className="sticky left-0 z-20 shrink-0 bg-white/95 border-r border-slate-200 px-3 py-2.5 flex flex-col justify-between"
+                >
+                  <div className="flex items-center gap-1.5">
+                    <span
+                      className={`px-2 py-0.5 text-xs font-semibold rounded-md border ${
+                        SUBJECT_BADGE_STYLE[row.subject] || 'bg-slate-100 text-slate-700'
+                      }`}
+                    >
+                      {row.subject}
+                    </span>
+                  </div>
+                  <span className="text-[11px] text-slate-400 tabular-nums">
+                    총 {row.totalHours}차시
+                  </span>
+                </div>
+
+                <div style={{ width: trackWidth }} className="relative h-full">
+                  <div className="absolute inset-0 flex pointer-events-none">
+                    {Array.from({ length: TOTAL_WEEKS }, (_, idx) => (
+                      <div
+                        key={idx}
+                        style={{ width: colW }}
+                        className={`h-full border-r ${
+                          idx + 1 === 17
+                            ? 'border-r-2 border-r-slate-300'
+                            : 'border-slate-100'
+                        }`}
+                      />
+                    ))}
+                  </div>
+
+                  {row.subjectUnits.map((unit) => {
+                    const rect = layout.unitRects.get(unit.id);
+                    const status = unitStatusMap.get(unit.id);
+                    const isSelected = selectedUnitId === unit.id;
+                    const isChecked = checkedUnitIds.includes(unit.id);
+                    const isMoved = unit.plannedWeekStart !== unit.defaultWeekStart;
+                    const isDragging = dragInfo?.unitId === unit.id;
+
+                    return (
+                      <div
+                        key={unit.id}
+                        onPointerDown={(e) => startDrag(e, unit)}
+                        style={{
+                          left: rect.left,
+                          top: rect.topInRow,
+                          width: rect.width,
+                          height: CARD_H,
+                        }}
+                        className={`absolute z-10 rounded-lg border px-2 py-1.5 select-none transition-shadow flex flex-col justify-between ${
+                          isDragging ? 'cursor-grabbing shadow-md z-30' : 'cursor-grab'
+                        } ${
+                          status?.hasConflict
+                            ? 'bg-red-50/95 border-red-300 hover:border-red-500'
+                            : isChecked
+                            ? 'bg-teal-50/95 border-teal-400'
+                            : 'bg-white border-slate-300 hover:border-blue-400'
+                        } ${isSelected ? 'ring-2 ring-blue-600 border-blue-600' : ''}`}
+                      >
+                        <div className="flex items-start justify-between gap-1 min-w-0">
+                          <div className="flex items-center gap-1 min-w-0">
+                            <button
+                              type="button"
+                              title="통합 수업 빌더에 선택"
+                              onPointerDown={(e) => e.stopPropagation()}
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                onToggleCheckUnit(unit.id);
+                              }}
+                              className="shrink-0 text-slate-400 hover:text-teal-700 cursor-pointer"
+                            >
+                              {isChecked ? (
+                                <CheckSquare className="w-3.5 h-3.5 text-teal-600" />
+                              ) : (
+                                <Square className="w-3.5 h-3.5" />
+                              )}
+                            </button>
+                            <span className="text-xs font-semibold text-slate-900 truncate">
+                              {unit.title}
+                            </span>
+                          </div>
+
+                          {status?.hasConflict && (
+                            <AlertTriangle className="w-3.5 h-3.5 text-red-600 shrink-0" />
+                          )}
+                        </div>
+
+                        <div className="flex items-center justify-between gap-1 text-[10px] tabular-nums">
+                          <span className="text-slate-600 truncate">
+                            {unit.plannedWeekStart}~{unit.plannedWeekEnd}주 · {unit.totalHours}차시
+                          </span>
+
+                          <div className="flex items-center gap-1 shrink-0">
+                            {isMoved && (
+                              <span className="px-1 py-0.2 bg-blue-50 text-blue-700 rounded font-medium">
+                                이동됨
+                              </span>
+                            )}
+                            {status?.hasBridge && (
+                              <span className="px-1 py-0.2 bg-amber-100 text-amber-800 rounded font-medium">
+                                +브릿지
+                              </span>
+                            )}
+                            {status?.themeTitles.length > 0 && (
+                              <Link2 className="w-3 h-3 text-teal-600" />
+                            )}
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+
+            <svg
+              width={trackWidth}
+              height={layout.totalHeight}
+              style={{ left: SUBJECT_COL_W }}
+              className="absolute top-0 z-20 pointer-events-none overflow-visible"
+            >
+              <defs>
+                <marker
+                  id="arrow-conflict"
+                  viewBox="0 0 10 10"
+                  refX="8"
+                  refY="5"
+                  markerWidth="6"
+                  markerHeight="6"
+                  orient="auto"
+                >
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#DC2626" />
+                </marker>
+                <marker
+                  id="arrow-bridge"
+                  viewBox="0 0 10 10"
+                  refX="8"
+                  refY="5"
+                  markerWidth="6"
+                  markerHeight="6"
+                  orient="auto"
+                >
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#D97706" />
+                </marker>
+                <marker
+                  id="arrow-valid"
+                  viewBox="0 0 10 10"
+                  refX="8"
+                  refY="5"
+                  markerWidth="5"
+                  markerHeight="5"
+                  orient="auto"
+                >
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB" />
+                </marker>
+              </defs>
+
+              {visibleEdges.map((item) => {
+                const { edge, conflict, bridged, ignored, path } = item;
+                const isSelectedEdge = selectedEdgeId === edge.id;
+                const isRelatedToSelectedUnit =
+                  selectedUnitId &&
+                  (edge.sourceUnitId === selectedUnitId || edge.targetUnitId === selectedUnitId);
+
+                let stroke = '#3B82F6';
+                let dash = undefined;
+                let width = isSelectedEdge || isRelatedToSelectedUnit ? 2.4 : 1.5;
+                let opacity = isSelectedEdge || isRelatedToSelectedUnit ? 0.95 : 0.42;
+                let markerEnd = 'url(#arrow-valid)';
+
+                if (edge.type === 'THEMATIC') {
+                  stroke = '#0D9488';
+                  dash = '3 4';
+                  markerEnd = undefined;
+                  opacity = isSelectedEdge || isRelatedToSelectedUnit ? 0.9 : 0.45;
+                } else if (conflict) {
+                  stroke = '#DC2626';
+                  dash = '6 4';
+                  width = isSelectedEdge ? 3 : 2.3;
+                  opacity = 0.95;
+                  markerEnd = 'url(#arrow-conflict)';
+                } else if (bridged) {
+                  stroke = '#D97706';
+                  dash = '5 3';
+                  width = 2;
+                  opacity = 0.85;
+                  markerEnd = 'url(#arrow-bridge)';
+                } else if (ignored) {
+                  stroke = '#94A3B8';
+                  dash = '2 4';
+                  opacity = 0.35;
+                }
+
+                return (
+                  <g key={edge.id}>
+                    <path
+                      d={path}
+                      fill="none"
+                      stroke={stroke}
+                      strokeWidth={width}
+                      strokeDasharray={dash}
+                      strokeOpacity={opacity}
+                      markerEnd={markerEnd}
+                    />
+                    <path
+                      d={path}
+                      fill="none"
+                      stroke="transparent"
+                      strokeWidth={14}
+                      className="pointer-events-auto cursor-pointer"
+                      onClick={() => onSelectEdge(edge.id)}
+                    />
+                  </g>
+                );
+              })}
+            </svg>
+
+            {visibleEdges
+              .filter((item) => item.conflict || item.bridged)
+              .map((item) => (
+                <button
+                  key={`badge-${item.edge.id}`}
+                  type="button"
+                  onClick={() => onSelectEdge(item.edge.id)}
+                  style={{
+                    left: SUBJECT_COL_W + item.midX,
+                    top: item.midY,
+                  }}
+                  className={`absolute z-30 -translate-x-1/2 -translate-y-1/2 px-2 py-0.5 rounded-full text-[10px] font-semibold tabular-nums shadow-xs border cursor-pointer transition-transform hover:scale-105 ${
+                    item.conflict
+                      ? 'bg-red-600 text-white border-red-700'
+                      : 'bg-amber-50 text-amber-800 border-amber-300'
+                  }`}
+                >
+                  {item.conflict
+                    ? `${item.conceptName} (${item.weekGap}주 역전)`
+                    : `${item.conceptName} (브릿지)`}
+                </button>
+              ))}
+          </div>
+        </div>
+      </div>
+
+      {checkedUnitIds.length >= 2 && (
+        <div className="px-4 py-2 bg-teal-50 border-t border-teal-200 flex items-center justify-between text-xs">
+          <div className="flex items-center gap-2 text-teal-900 font-medium">
+            <Sparkles className="w-3.5 h-3.5 text-teal-700" />
+            <span>
+              <strong>{checkedUnitIds.length}개 단원</strong>이 통합 후보로 선택되었습니다. 우측
+              [통합 빌더] 탭에서 주제 블록으로 묶을 수 있습니다.
+            </span>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

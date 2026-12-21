@@ -1,0 +1,122 @@
+[
+  {
+    "id": "EDGE_REQ_001",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "SOC_S1_U03",
+    "conceptIds": ["C_SKILL_PICTOGRAPH"],
+    "strength": "must",
+    "rationale": "사회 1학기 3단원(90~91쪽)에서 큰 그림(1,000명)·작은 그림(100명) 범례 단위의 그림그래프 해석을 요구하나, 그림그래프 원리는 수학 2학기 5단원(28주차)에서 처음 지도함.",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+  },
+  {
+    "id": "EDGE_REQ_002",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U04",
+    "targetUnitId": "SCI_S1_U04",
+    "conceptIds": ["C_SKILL_VOLUME_WEIGHT"],
+    "strength": "must",
+    "rationale": "과학 1학기 4단원(74~75쪽)에서 mL 눈금실린더와 g 단위 전자저울 측정 활동을 수행하나, 들이(L, mL)와 무게(kg, g) 표준 단위는 수학 2학기 4단원(24주차)에서 처음 도입됨.",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+  },
+  {
+    "id": "EDGE_REQ_003",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S1_U05",
+    "targetUnitId": "SCI_S1_U02",
+    "conceptIds": ["C_SKILL_SUMMARY_REPORT"],
+    "strength": "must",
+    "rationale": "과학 1학기 2단원(38~39쪽, 6주차)에서 참고 글의 중심 내용을 요약해 한살이 탐구 보고서를 작성하게 하나, 문단의 중심 생각 찾기와 요약하기는 국어 1학기 5단원(13주차)에 배치됨.",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+  },
+  {
+    "id": "EDGE_REQ_004",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U02",
+    "targetUnitId": "SOC_S1_U01",
+    "conceptIds": ["C_SKILL_RIGHT_ANGLE_DIR"],
+    "strength": "helpful",
+    "rationale": "수학 1학기 2단원(3주차)에서 직각과 수직 교차 기준선을 익힌 뒤 사회 1학기 1단원(5주차) 십자 방위표 판독으로 자연스럽게 연결됨.",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+  },
+  {
+    "id": "EDGE_REQ_005",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S1_U05",
+    "targetUnitId": "SOC_S2_U02",
+    "conceptIds": ["C_SKILL_SUMMARY_REPORT"],
+    "strength": "helpful",
+    "rationale": "국어 1학기 요약하기 학습 후 사회 2학기 지역 환경 기사·조사 자료 요약 보고서 작성에 활용됨.",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+  },
+  {
+    "id": "EDGE_REQ_006",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "KOR_S2_U06",
+    "conceptIds": ["C_SKILL_PICTOGRAPH"],
+    "strength": "helpful",
+    "rationale": "수학 2학기 5단원(28주차)에서 직접 그린 그림그래프를 직후 국어 2학기 6단원(29주차) 설득하는 글쓰기의 객관적 통계 근거로 연계함.",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+  },
+  {
+    "id": "EDGE_THM_001",
+    "type": "THEMATIC",
+    "sourceUnitId": "SOC_S2_U02",
+    "targetUnitId": "SCI_S2_U03",
+    "conceptIds": ["C_TOPIC_ECO_SUSTAIN"],
+    "strength": "recommended",
+    "rationale": "사회 지역 환경 문제 조사와 과학 생태계 오염·보전 탐구의 중복 조사 차시를 통합 운영 가능.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_002",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S2_U03",
+    "targetUnitId": "MOR_S2_U02",
+    "conceptIds": ["C_TOPIC_ECO_SUSTAIN"],
+    "strength": "recommended",
+    "rationale": "과학적 생태계 상호작용 이해를 도덕 생명 존중·환경 보호 실천 서약과 결합.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_003",
+    "type": "THEMATIC",
+    "sourceUnitId": "SOC_S2_U02",
+    "targetUnitId": "ART_S2_U03",
+    "conceptIds": ["C_TOPIC_ECO_SUSTAIN"],
+    "strength": "recommended",
+    "rationale": "사회 환경 캠페인 기획 산출물을 미술 시각 정보 디자인 공익 포스터 제작으로 통합 평가 가능.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_004",
+    "type": "THEMATIC",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "KOR_S2_U06",
+    "conceptIds": ["C_TOPIC_LOCAL_CHANGE"],
+    "strength": "recommended",
+    "rationale": "우리 학교·고장 설문 데이터를 수학에서 그림그래프로 시각화한 뒤 국어에서 해결책 제안 글쓰기로 직결.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  }
+]
