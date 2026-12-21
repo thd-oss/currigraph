@@ -1,0 +1,140 @@
+{
+  "id": "MOR_S1_U03",
+  "subject": "도덕",
+  "semester": 1,
+  "unitNumber": 3,
+  "title": "3. 함께하는 우리 가족",
+  "defaultWeekStart": 9,
+  "defaultWeekEnd": 12,
+  "plannedWeekStart": 9,
+  "plannedWeekEnd": 12,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도02-01]"
+  ],
+  "unitSummary": "가족 구성원 모두의 행복을 위해 존중·감사·협력을 생각 그물과 가족 행복 비법서로 정리하고, 조선 학자 이현보 사례와 몸짓 역할놀이로 효를, 아기 돼지 삼 형제 갈등과 역할놀이로 우애를 탐구하며, 가훈·가족 엽서와 사자소학 읽기로 가족 사랑을 실천하는 2022 개정 도덕 3학년 3단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_FAMILY_FILIAL_BOND",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        38,
+        53
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        43,
+        44,
+        48,
+        51
+      ],
+      "severity": "helpful",
+      "visualType": "부모님·조부모님께 드리는 안부 인사와 감사 표현, 형제",
+      "visualDescription": "부모님·조부모님께 드리는 안부 인사와 감사 표현, 형제자매 갈등 상황 역할놀이 대화 수행",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "evidencePages": [
+        44
+      ],
+      "severity": "helpful",
+      "visualType": "말을 하지 않고 몸짓만으로 효 실천 상황을 표현하는 비",
+      "visualDescription": "말을 하지 않고 몸짓만으로 효 실천 상황을 표현하는 비언어적 역할놀이 활동",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "evidencePages": [
+        41
+      ],
+      "severity": "helpful",
+      "visualType": "'가족 행복 비법서 1장 실천 기록표'에 날짜별 실천 ",
+      "visualDescription": "'가족 행복 비법서 1장 실천 기록표'에 날짜별 실천 여부를 기록·자기 점검",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "evidencePages": [
+        50,
+        51
+      ],
+      "severity": "helpful",
+      "visualType": "가족에게 전하고 싶은 마음을 담은 가훈 제작 까닭과 가",
+      "visualDescription": "가족에게 전하고 싶은 마음을 담은 가훈 제작 까닭과 가족 엽서 글쓰기",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "evidencePages": [
+        42,
+        46,
+        53
+      ],
+      "severity": "helpful",
+      "visualType": "이현보(애일당) 이야기, 아기 돼지 삼 형제 각색, 「",
+      "visualDescription": "이현보(애일당) 이야기, 아기 돼지 삼 형제 각색, 「사자소학」 글 읽고 의미 탐구",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "가족의 행복",
+    "효",
+    "우애",
+    "가족 행복 비법서",
+    "가훈과 엽서"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "가족의 행복은 소중해요",
+      "hours": 1,
+      "pages": [
+        38,
+        41
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "효를 실천해요",
+      "hours": 1,
+      "pages": [
+        42,
+        45
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "우애를 지켜요",
+      "hours": 1,
+      "pages": [
+        46,
+        49
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "가족을 아끼고 사랑해요",
+      "hours": 1,
+      "pages": [
+        50,
+        53
+      ]
+    }
+  ]
+}

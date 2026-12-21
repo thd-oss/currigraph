@@ -1,0 +1,144 @@
+{
+  "id": "MOR_S1_U02",
+  "subject": "도덕",
+  "semester": 1,
+  "unitNumber": 2,
+  "title": "2. 성실하게 사는 삶",
+  "defaultWeekStart": 5,
+  "defaultWeekEnd": 8,
+  "plannedWeekStart": 5,
+  "plannedWeekEnd": 8,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도01-03]"
+  ],
+  "unitSummary": "참된 마음·노력하는 마음·참고 이겨 내는 마음으로 성실의 뜻과 필요성을 탐구하고, 헤아릴 수 있는 숫자와 일주일 실천 시간을 넣은 생활 계획을 세워 점검·실천하며, 역할놀이와 이순신·어느 목수·김정호(대동여지도) 사례로 성실한 삶의 태도를 기르는 2022 개정 도덕 3학년 2단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_DILIGENCE_TIME_MGMT",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        22,
+        37
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "evidencePages": [
+        24,
+        25
+      ],
+      "severity": "helpful",
+      "visualType": "1차시 성실 비교 사례에서 '인터넷에서 숙제를 베껴서 ",
+      "visualDescription": "1차시 성실 비교 사례에서 '인터넷에서 숙제를 베껴서 낼래' 상황을 판단하며 디지털 학습 윤리를 전제로 활용",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "evidencePages": [
+        29,
+        30,
+        31,
+        33
+      ],
+      "severity": "helpful",
+      "visualType": "하루 중 실천할 시간 정하기, 일주일 실천 빈도·하루 ",
+      "visualDescription": "하루 중 실천할 시간 정하기, 일주일 실천 빈도·하루 30분 독서 등 시간 관리 계획 수립 및 점검",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "evidencePages": [
+        29,
+        30,
+        31
+      ],
+      "severity": "helpful",
+      "visualType": "실천 계획에 헤아릴 수 있는 숫자를 넣고 일주일 실천 ",
+      "visualDescription": "실천 계획에 헤아릴 수 있는 숫자를 넣고 일주일 실천 정도를 표에 기록·점검",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "evidencePages": [
+        26,
+        27,
+        31
+      ],
+      "severity": "helpful",
+      "visualType": "소방관·의사·경찰 등이 맡은 일을 성실히 하지 않았을 ",
+      "visualDescription": "소방관·의사·경찰 등이 맡은 일을 성실히 하지 않았을 때의 결과와 성공하지 못한 원인 분석",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "evidencePages": [
+        34,
+        35,
+        37
+      ],
+      "severity": "helpful",
+      "visualType": "이순신, 어느 목수 이야기, 김정호 「대동여지도」 인물",
+      "visualDescription": "이순신, 어느 목수 이야기, 김정호 「대동여지도」 인물·우화 사례를 읽고 본받을 자세 탐색",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "성실",
+    "정성",
+    "시간 관리 계획",
+    "역할놀이",
+    "이순신과 김정호"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "성실은 무엇일까요?",
+      "hours": 1,
+      "pages": [
+        22,
+        27
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "성실하게 보내는 하루",
+      "hours": 1,
+      "pages": [
+        28,
+        31
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "성실한 모습을 생각해요",
+      "hours": 1,
+      "pages": [
+        32,
+        33
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "성실함으로 만들어 가는 삶",
+      "hours": 1,
+      "pages": [
+        34,
+        37
+      ]
+    }
+  ]
+}

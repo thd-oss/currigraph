@@ -1,0 +1,93 @@
+{
+  "id": "KOR_S2_U02",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 2,
+  "title": "2. 유창하게 읽고 발표해요",
+  "defaultWeekStart": 21,
+  "defaultWeekEnd": 23,
+  "plannedWeekStart": 21,
+  "plannedWeekEnd": 23,
+  "totalHours": 15,
+  "standardIds": [
+    "[4국01-05]",
+    "[4국01-06]",
+    "[4국02-01]",
+    "[4국06-01]"
+  ],
+  "unitSummary": "「나무」, 「신기한 구슬」, 「박에스더」, 「이름처럼 쓰는 숫자」를 유창하게 소리 내어 읽고 토의·인물 조사를 수행하며, 글과 그림 등 다양한 매체 자료를 활용해 발표 자료를 만들어 발표한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "depth": "core",
+      "lessonRange": "8~12차시",
+      "pages": [
+        89,
+        99
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "depth": "supporting",
+      "lessonRange": "3~7차시",
+      "pages": [
+        70,
+        89
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "depth": "supporting",
+      "lessonRange": "7차시",
+      "pages": [
+        89,
+        89
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "유창하게 읽기",
+    "토의",
+    "발표 자료",
+    "인물 조사"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 유창하게 읽고 발표하기",
+      "hours": 2,
+      "pages": [
+        66,
+        69
+      ]
+    },
+    {
+      "lessonNo": "3~8",
+      "title": "글을 유창하게 소리 내어 읽고 토의·조사하기",
+      "hours": 6,
+      "pages": [
+        70,
+        89
+      ]
+    },
+    {
+      "lessonNo": "9~12",
+      "title": "글과 그림을 활용하여 표현하고 발표하기",
+      "hours": 4,
+      "pages": [
+        90,
+        99
+      ]
+    },
+    {
+      "lessonNo": "13~15",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        100,
+        105
+      ]
+    }
+  ]
+}

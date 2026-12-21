@@ -1,0 +1,138 @@
+{
+  "id": "MOR_S2_U07",
+  "subject": "도덕",
+  "semester": 2,
+  "unitNumber": 7,
+  "title": "7. 생명을 소중히 여기는 우리",
+  "defaultWeekStart": 26,
+  "defaultWeekEnd": 29,
+  "plannedWeekStart": 26,
+  "plannedWeekEnd": 29,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도04-01]"
+  ],
+  "unitSummary": "이해인 시 「아기에게」로 한 번뿐인 생명의 소중함을 느끼고, 꽃 꺾기·연못 쓰레기 투기·나무 심기·반려견 돌봄 그림과 119 구급 대원·국립생태원·의사 사례로 생명 존중 방법을 찾으며, 모둠별 생명 존중 전시회 기획·점검·발표와 생명 존중 고리 만들기 및 슈바이처 이야기로 실천 의지를 다지는 2022 개정 도덕 3학년 7단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_LIFE_RESPECT",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        100,
+        115
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "depth": "supporting",
+      "lessonRange": "2차시",
+      "pages": [
+        104,
+        107
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "evidencePages": [
+        106,
+        107
+      ],
+      "severity": "helpful",
+      "visualType": "생명 존중/경시 행동과 까닭을 표로 비교 정리하고 사람",
+      "visualDescription": "생명 존중/경시 행동과 까닭을 표로 비교 정리하고 사람·단체·시설별 생명 존중 사례 조사·분류",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "evidencePages": [
+        109,
+        110,
+        112
+      ],
+      "severity": "helpful",
+      "visualType": "모둠별 생명 존중 전시회 계획표(누구·무엇·준비물·방법",
+      "visualDescription": "모둠별 생명 존중 전시회 계획표(누구·무엇·준비물·방법) 및 점검표·소감표 정리",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        108,
+        109,
+        111,
+        112
+      ],
+      "severity": "helpful",
+      "visualType": "모둠 토의로 전시회 주제를 합의하고 전시회 소감 및 가",
+      "visualDescription": "모둠 토의로 전시회 주제를 합의하고 전시회 소감 및 가장 인상 깊었던 점 발표",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "evidencePages": [
+        102,
+        115
+      ],
+      "severity": "helpful",
+      "visualType": "이해인 시 「아기에게」와 「생명을 소중히 여긴 슈바이처",
+      "visualDescription": "이해인 시 「아기에게」와 「생명을 소중히 여긴 슈바이처」 인물 이야기를 읽고 의미 성찰",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "생명 존중",
+    "생명 경시 사례",
+    "국립생태원",
+    "생명 존중 전시회",
+    "슈바이처"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "생명은 왜 소중할까요?",
+      "hours": 1,
+      "pages": [
+        100,
+        103
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "생명을 존중하는 방법",
+      "hours": 1,
+      "pages": [
+        104,
+        107
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "생명 존중을 실천해요",
+      "hours": 1,
+      "pages": [
+        108,
+        111
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "생명을 존중하는 마음을 키워요",
+      "hours": 1,
+      "pages": [
+        112,
+        115
+      ]
+    }
+  ]
+}

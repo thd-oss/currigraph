@@ -1,0 +1,156 @@
+{
+  "id": "MOR_S2_U05",
+  "subject": "도덕",
+  "semester": 2,
+  "unitNumber": 5,
+  "title": "5. 너와 나의 공감",
+  "defaultWeekStart": 18,
+  "defaultWeekEnd": 21,
+  "plannedWeekStart": 18,
+  "plannedWeekEnd": 21,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도02-03]"
+  ],
+  "unitSummary": "그림책 「가만히 들어 주었어」로 공감의 필요성을 깨닫고, 자기 감정 설명서로 같은 상황 속 감정의 다양성을 이해하며, 경청·반응·마음 표현의 공감 1·2·3단계를 연습해 실천하고, 반칙·이기적 행동처럼 공감할 수 없는 상황을 분별하며 맹자의 측은지심 이야기로 확장하는 2022 개정 도덕 3학년 5단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_EMPATHY_COMPASSION",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        70,
+        85
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        78,
+        79,
+        80
+      ],
+      "severity": "helpful",
+      "visualType": "공감 1단계(귀 기울여 듣기·기다리기)와 3단계('그랬",
+      "visualDescription": "공감 1단계(귀 기울여 듣기·기다리기)와 3단계('그랬구나', '너는 ~한 마음이겠구나') 공감 대화·피드백 수행",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "evidencePages": [
+        78,
+        79,
+        83,
+        84
+      ],
+      "severity": "helpful",
+      "visualType": "공감 2단계에서 다정하게 눈 마주치기·미소 짓기·고개 ",
+      "visualDescription": "공감 2단계에서 다정하게 눈 마주치기·미소 짓기·고개 끄덕이기·같은 표정 짓기 등 비언어적 표현 활용",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "evidencePages": [
+        72,
+        73,
+        74,
+        75,
+        85
+      ],
+      "severity": "helpful",
+      "visualType": "「가만히 들어 주었어」의 동물 친구들(닭·곰·코끼리·토",
+      "visualDescription": "「가만히 들어 주었어」의 동물 친구들(닭·곰·코끼리·토끼) 행동 비교 및 맹자 우물 이야기 감상",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "evidencePages": [
+        82
+      ],
+      "severity": "helpful",
+      "visualType": "반칙으로 이기려거나 책을 숨기려는 친구의 마음에 공감할",
+      "visualDescription": "반칙으로 이기려거나 책을 숨기려는 친구의 마음에 공감할 수 있는지 도덕적·비판적으로 판단",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "evidencePages": [
+        81,
+        83
+      ],
+      "severity": "helpful",
+      "visualType": "일주일 공감 실천표 기록 및 자기 점검 체크리스트 수행",
+      "visualDescription": "일주일 공감 실천표 기록 및 자기 점검 체크리스트 수행",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "evidencePages": [
+        83
+      ],
+      "severity": "helpful",
+      "visualType": "친구에게 공감했던 경험을 떠올려 공감을 잘하겠다는 다짐",
+      "visualDescription": "친구에게 공감했던 경험을 떠올려 공감을 잘하겠다는 다짐 글쓰기",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "공감",
+    "자기 감정 설명서",
+    "공감 1·2·3단계",
+    "경청과 비언어 반응",
+    "맹자 측은지심"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "공감이 필요한 까닭",
+      "hours": 1,
+      "pages": [
+        70,
+        75
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "감정 읽기",
+      "hours": 1,
+      "pages": [
+        76,
+        77
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "공감하는 방법",
+      "hours": 1,
+      "pages": [
+        78,
+        81
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "공감, 더 나아가기",
+      "hours": 1,
+      "pages": [
+        82,
+        85
+      ]
+    }
+  ]
+}

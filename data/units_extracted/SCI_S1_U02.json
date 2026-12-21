@@ -1,0 +1,180 @@
+{
+  "id": "SCI_S1_U02",
+  "subject": "과학",
+  "semester": 1,
+  "unitNumber": 2,
+  "title": "2. 동물의 생활",
+  "defaultWeekStart": 6,
+  "defaultWeekEnd": 9,
+  "plannedWeekStart": 6,
+  "plannedWeekEnd": 9,
+  "totalHours": 11,
+  "standardIds": [
+    "[4과02-01]",
+    "[4과02-02]",
+    "[4과02-03]"
+  ],
+  "unitSummary": "여러 가지 동물을 관찰해 분류 기준으로 나누고, 우리 주변·땅속·물속·극지방·사막 등 서식 환경과 동물의 생김새·생활 방식의 관련성을 탐구하며, 동물의 특징을 이용한 생활용품을 조사·설계·공유한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_CLASSIFY_CRITERIA",
+      "depth": "core",
+      "lessonRange": "2차시",
+      "pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_BIOMIMICRY",
+      "depth": "core",
+      "lessonRange": "7~9차시",
+      "pages": [
+        52,
+        55
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "depth": "supporting",
+      "lessonRange": "3~6차시",
+      "pages": [
+        42,
+        51
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "helpful",
+      "lessonRange": "2차시",
+      "evidencePages": [
+        "실험관찰 22",
+        "실험관찰 23"
+      ],
+      "visualType": "동물 특징 분류표",
+      "visualDescription": "실험관찰 22쪽에 토끼·거미·문어·상어·개미·뱀·개구리·달팽이·제비·붕어·지렁이·나비 12종과 4개 특징 열(날개·다리·더듬이·지느러미)의 ○표 기록표가 제시됨",
+      "studentTask": "동물의 관찰 특징을 표에 ○표로 조사·정리하고 공통점과 차이점을 찾아 분류하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "1, 7~9차시",
+      "evidencePages": [
+        38,
+        39,
+        52,
+        "실험관찰 24"
+      ],
+      "visualType": "AR/스마트 기기 관찰 및 공유 플랫폼 안내",
+      "visualDescription": "교과서 38~39쪽 AR 동물 사파리 사진 공유, 52쪽 스마트 기기·동물도감 조사 및 공유 플랫폼 활용이 요구됨",
+      "studentTask": "스마트 기기·도감으로 동물을 조사하고 공유 플랫폼에 올려 발표·공유하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "helpful",
+      "lessonRange": "8~9차시",
+      "evidencePages": [
+        54,
+        "실험관찰 32"
+      ],
+      "visualType": "모둠 토의·설계 활동",
+      "visualDescription": "동물의 특징을 이용한 생활용품 설계 과정에서 친구들과 의견을 나누며 토의·협력 소통이 요구됨",
+      "studentTask": "서로의 의견을 존중하며 생활용품 아이디어를 토의·설계해 공유하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "동물 분류 기준",
+    "서식 환경과 적응",
+    "물속·땅속·극지방·사막 동물",
+    "생체모방 생활용품",
+    "증강 현실 관찰"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 및 동물 사파리로 떠나 볼까? (AR)",
+      "hours": 1,
+      "pages": [
+        36,
+        39
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "동물 탐험대, 동물을 분류하라!",
+      "hours": 1,
+      "pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "우리 주변에는 어떤 동물이 살까?",
+      "hours": 1,
+      "pages": [
+        42,
+        43
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "땅속에 사는 동물의 특징 알아보기",
+      "hours": 1,
+      "pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "물에는 어떤 동물이 살까? (물갈퀴 실험)",
+      "hours": 2,
+      "pages": [
+        46,
+        49
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "극지방이나 사막에는 어떤 동물이 살까?",
+      "hours": 1,
+      "pages": [
+        50,
+        51
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "동물의 특징을 이용한 생활용품을 찾아라!",
+      "hours": 1,
+      "pages": [
+        52,
+        53
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "동물의 특징을 이용한 생활용품 설계하기",
+      "hours": 2,
+      "pages": [
+        54,
+        55
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "단원 정리 및 스스로 확인하기",
+      "hours": 1,
+      "pages": [
+        56,
+        59
+      ]
+    }
+  ]
+}

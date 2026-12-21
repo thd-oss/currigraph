@@ -1,0 +1,206 @@
+{
+  "id": "MATH_S2_U02",
+  "subject": "수학",
+  "semester": 2,
+  "unitNumber": 2,
+  "title": "나눗셈",
+  "defaultWeekStart": 21,
+  "defaultWeekEnd": 23,
+  "plannedWeekStart": 21,
+  "plannedWeekEnd": 23,
+  "totalHours": 14,
+  "standardIds": [
+    "[4수01-06]",
+    "[4수01-08]"
+  ],
+  "unitSummary": "새 활용 제품 만들기 상황을 소재로 (두·세 자리 수)÷(한 자리 수)의 세로셈, 몫과 나머지의 의미, 계산 결과 확인하기(검산), 나눗셈의 어림셈을 학습한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_DIVISION_REMAINDER",
+      "depth": "core",
+      "lessonRange": "2~9차시",
+      "pages": [
+        36,
+        51
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_ESTIMATION",
+      "depth": "reinforce",
+      "lessonRange": "10차시",
+      "pages": [
+        52,
+        53
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DIVISION_BASIC",
+      "severity": "critical",
+      "lessonRange": "1~4차시",
+      "evidencePages": [
+        34
+      ],
+      "visualType": "선수학습 확인 문제",
+      "visualDescription": "단원 도입 떠올려 보기(9÷3, 24÷4, 56÷7, 36÷9)",
+      "studentTask": "3-1에서 배운 곱셈구구 범위의 나눗셈을 바탕으로 더 큰 수의 나눗셈 세로셈을 수행하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MULT_2X1",
+      "severity": "helpful",
+      "lessonRange": "7차시, 11차시",
+      "evidencePages": [
+        46,
+        54
+      ],
+      "visualType": "나눗셈 검산식",
+      "visualDescription": "p.54 2번 문제에서 83÷6의 몫(13)과 나머지(5)를 구한 뒤 □×□=□, □+□=□ 형태로 확인하는 검산 활동",
+      "studentTask": "나누는 수와 두 자리 수 몫을 곱하고 나머지를 더해 나누어지는 수가 되는지 확인하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "severity": "helpful",
+      "lessonRange": "1~10차시",
+      "evidencePages": [
+        34,
+        35,
+        38,
+        42,
+        48
+      ],
+      "visualType": "단원 상황 맥락 일러스트",
+      "visualDescription": "우유갑 정리함, 병뚜껑 컵 받침, 페트병 벽걸이 화분, 재활용 비누, 휴지 심 작품 등 새 활용(업사이클링) 제품 만들기 맥락",
+      "studentTask": "재활용 재료를 똑같이 나누는 실생활 문제를 나눗셈식으로 모델링하여 해결하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "두·세 자리 수 나눗셈",
+    "몫과 나머지",
+    "검산",
+    "어림셈",
+    "새 활용"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (새 활용 제품을 만들어요)",
+      "hours": 1,
+      "pages": [
+        34,
+        35
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "내림이 없는 (몇십)÷(몇)을 어떻게 계산할까요",
+      "hours": 1,
+      "pages": [
+        36,
+        37
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "내림이 없는 (몇십몇)÷(몇)을 어떻게 계산할까요",
+      "hours": 1,
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "내림이 있는 (두 자리 수)÷(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "나머지가 있는 (두 자리 수)÷(한 자리 수) (1)",
+      "hours": 1,
+      "pages": [
+        42,
+        43
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "나머지가 있는 (두 자리 수)÷(한 자리 수) (2)",
+      "hours": 1,
+      "pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "나눗셈의 계산이 맞는지 어떻게 확인할 수 있을까요",
+      "hours": 1,
+      "pages": [
+        46,
+        47
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "나머지가 없는 (세 자리 수)÷(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        48,
+        49
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "나머지가 있는 (세 자리 수)÷(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        50,
+        51
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "나눗셈의 어림셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        52,
+        53
+      ]
+    },
+    {
+      "lessonNo": "11~12",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        54,
+        57
+      ]
+    },
+    {
+      "lessonNo": "13",
+      "title": "놀이 및 게임",
+      "hours": 1,
+      "pages": [
+        58,
+        59
+      ]
+    },
+    {
+      "lessonNo": "14",
+      "title": "이집트 나눗셈 알아보기",
+      "hours": 1,
+      "pages": [
+        60,
+        61
+      ]
+    }
+  ]
+}

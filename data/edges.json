@@ -2,83 +2,508 @@
   {
     "id": "EDGE_REQ_001",
     "type": "REQUIRES",
-    "sourceUnitId": "MATH_S2_U05",
-    "targetUnitId": "SOC_S1_U03",
-    "conceptIds": ["C_SKILL_PICTOGRAPH"],
+    "sourceUnitId": "KOR_S1_M01",
+    "targetUnitId": "SCI_S1_U00",
+    "conceptIds": [
+      "C_SKILL_MEDIA_ETHICS"
+    ],
     "strength": "must",
-    "rationale": "사회 1학기 3단원(90~91쪽)에서 큰 그림(1,000명)·작은 그림(100명) 범례 단위의 그림그래프 해석을 요구하나, 그림그래프 원리는 수학 2학기 5단원(28주차)에서 처음 지도함.",
+    "rationale": "과학 \"안전하게 탐구하기\"에서 매체 소통 예절과 저작권·초상권·개인 정보 보호(12쪽, 디지털 활동 수칙 안내문) 활동을 요구하나, 원리는 국어 \"매체 단원: 서로 배려하며 소통해요\"에서 직접 지도함 (1주차 vs 지도 9주차, 8주 역전).",
     "origin": "auto_concept_match",
     "reviewStatus": "approved",
-    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
   },
   {
     "id": "EDGE_REQ_002",
     "type": "REQUIRES",
-    "sourceUnitId": "MATH_S2_U04",
-    "targetUnitId": "SCI_S1_U04",
-    "conceptIds": ["C_SKILL_VOLUME_WEIGHT"],
+    "sourceUnitId": "KOR_S1_M01",
+    "targetUnitId": "SOC_S1_U01_1",
+    "conceptIds": [
+      "C_SKILL_MEDIA_ETHICS"
+    ],
     "strength": "must",
-    "rationale": "과학 1학기 4단원(74~75쪽)에서 mL 눈금실린더와 g 단위 전자저울 측정 활동을 수행하나, 들이(L, mL)와 무게(kg, g) 표준 단위는 수학 2학기 4단원(24주차)에서 처음 도입됨.",
+    "rationale": "사회 \"우리가 사는 곳의 여러 장소\"에서 매체 소통 예절과 저작권·초상권·개인 정보 보호(30쪽, 디지털 공유 게시판(공유 애플리케이션) 화면) 활동을 요구하나, 원리는 국어 \"매체 단원: 서로 배려하며 소통해요\"에서 직접 지도함 (1주차 vs 지도 9주차, 8주 역전).",
     "origin": "auto_concept_match",
     "reviewStatus": "approved",
-    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
   },
   {
     "id": "EDGE_REQ_003",
     "type": "REQUIRES",
-    "sourceUnitId": "KOR_S1_U05",
-    "targetUnitId": "SCI_S1_U02",
-    "conceptIds": ["C_SKILL_SUMMARY_REPORT"],
+    "sourceUnitId": "KOR_S1_M01",
+    "targetUnitId": "SOC_S2_U01_1",
+    "conceptIds": [
+      "C_SKILL_MEDIA_ETHICS"
+    ],
     "strength": "must",
-    "rationale": "과학 1학기 2단원(38~39쪽, 6주차)에서 참고 글의 중심 내용을 요약해 한살이 탐구 보고서를 작성하게 하나, 문단의 중심 생각 찾기와 요약하기는 국어 1학기 5단원(13주차)에 배치됨.",
+    "rationale": "사회 \"사회 변화로 달라진 생활 모습\"에서 매체 소통 예절과 저작권·초상권·개인 정보 보호(24쪽, 신문 기사 2편(개인 정보 노출·AI 거짓 정보)) 활동을 요구하나, 원리는 국어 \"매체 단원: 서로 배려하며 소통해요\"에서 직접 지도함 (9주차 → 18주차 순행).",
     "origin": "auto_concept_match",
     "reviewStatus": "approved",
-    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
   },
   {
     "id": "EDGE_REQ_004",
     "type": "REQUIRES",
-    "sourceUnitId": "MATH_S1_U02",
-    "targetUnitId": "SOC_S1_U01",
-    "conceptIds": ["C_SKILL_RIGHT_ANGLE_DIR"],
-    "strength": "helpful",
-    "rationale": "수학 1학기 2단원(3주차)에서 직각과 수직 교차 기준선을 익힌 뒤 사회 1학기 1단원(5주차) 십자 방위표 판독으로 자연스럽게 연결됨.",
+    "sourceUnitId": "KOR_S1_M01",
+    "targetUnitId": "SOC_S2_U02_3",
+    "conceptIds": [
+      "C_SKILL_MEDIA_ETHICS"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"통신수단의 변화로 달라진 생활 모습\"에서 매체 소통 예절과 저작권·초상권·개인 정보 보호(137·138쪽, 스마트폰·컴퓨터 올바른 사용 수칙) 활동을 요구하나, 원리는 국어 \"매체 단원: 서로 배려하며 소통해요\"에서 직접 지도함 (9주차 → 32주차 순행).",
     "origin": "auto_concept_match",
     "reviewStatus": "approved",
-    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
   },
   {
     "id": "EDGE_REQ_005",
     "type": "REQUIRES",
-    "sourceUnitId": "KOR_S1_U05",
-    "targetUnitId": "SOC_S2_U02",
-    "conceptIds": ["C_SKILL_SUMMARY_REPORT"],
-    "strength": "helpful",
-    "rationale": "국어 1학기 요약하기 학습 후 사회 2학기 지역 환경 기사·조사 자료 요약 보고서 작성에 활용됨.",
+    "sourceUnitId": "KOR_S1_U04",
+    "targetUnitId": "SCI_S2_U02",
+    "conceptIds": [
+      "C_SKILL_SUMMARY_REPORT"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"2. 지구와 바다\"에서 중심 생각 요약 및 보고서 정리(54·실험관찰 33쪽, 갯벌 조사 보고서 빈칸 양식) 활동을 요구하나, 원리는 국어 \"4. 중요한 내용을 찾아요\"에서 직접 지도함 (10주차 → 22주차 순행).",
     "origin": "auto_concept_match",
     "reviewStatus": "approved",
-    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
   },
   {
     "id": "EDGE_REQ_006",
     "type": "REQUIRES",
-    "sourceUnitId": "MATH_S2_U05",
-    "targetUnitId": "KOR_S2_U06",
-    "conceptIds": ["C_SKILL_PICTOGRAPH"],
-    "strength": "helpful",
-    "rationale": "수학 2학기 5단원(28주차)에서 직접 그린 그림그래프를 직후 국어 2학기 6단원(29주차) 설득하는 글쓰기의 객관적 통계 근거로 연계함.",
+    "sourceUnitId": "KOR_S1_U04",
+    "targetUnitId": "SCI_S2_U04",
+    "conceptIds": [
+      "C_SKILL_SUMMARY_REPORT"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"4. 감염병과 건강한 생활\"에서 중심 생각 요약 및 보고서 정리(실험관찰 61·실험관찰 62쪽, 손 씻기 탐구 보고서 빈칸 양식) 활동을 요구하나, 원리는 국어 \"4. 중요한 내용을 찾아요\"에서 직접 지도함 (10주차 → 31주차 순행).",
     "origin": "auto_concept_match",
     "reviewStatus": "approved",
-    "resolution": { "mode": "unresolved", "bridgeMemo": null }
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_007",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S1_U04",
+    "targetUnitId": "SOC_S1_U02_3",
+    "conceptIds": [
+      "C_SKILL_SUMMARY_REPORT"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"우리 지역 사람들의 달라진 생활 모습\"에서 중심 생각 요약 및 보고서 정리(131쪽, 생활 모습 변화 조사 보고서 양식(활동자료 12, 169쪽)) 활동을 요구하나, 원리는 국어 \"4. 중요한 내용을 찾아요\"에서 직접 지도함 (10주차 → 15주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_008",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U02",
+    "targetUnitId": "SOC_S1_U02_3",
+    "conceptIds": [
+      "C_SKILL_MEDIA_PRESENT"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"우리 지역 사람들의 달라진 생활 모습\"에서 목적에 맞는 매체 자료 탐색·발표 자료 제작(134쪽, 디지털+ 영상 편집 도구 제작 활동) 활동을 요구하나, 원리는 국어 \"2. 유창하게 읽고 발표해요\"에서 직접 지도함 (15주차 vs 지도 21주차, 6주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_009",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U02",
+    "targetUnitId": "SOC_S2_U01_1",
+    "conceptIds": [
+      "C_SKILL_MEDIA_PRESENT"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"사회 변화로 달라진 생활 모습\"에서 목적에 맞는 매체 자료 탐색·발표 자료 제작(31쪽, 카드 뉴스 제작 활동(활동자료 1, 151쪽)) 활동을 요구하나, 원리는 국어 \"2. 유창하게 읽고 발표해요\"에서 직접 지도함 (18주차 vs 지도 21주차, 3주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_010",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U03",
+    "targetUnitId": "SCI_S2_U01",
+    "conceptIds": [
+      "C_SKILL_SOURCE_VERIFY"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"1. 물체와 물질\"에서 자료의 출처 확인과 신뢰성 판단(31·실험관찰 17쪽, 학습 지킴이 안내 문구) 활동을 요구하나, 원리는 국어 \"3. 정확하게 글을 써요\"에서 직접 지도함 (18주차 vs 지도 24주차, 6주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_011",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U03",
+    "targetUnitId": "SOC_S1_U02_2",
+    "conceptIds": [
+      "C_SKILL_SOURCE_VERIFY"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"주변에서 만나는 과거의 모습\"에서 자료의 출처 확인과 신뢰성 판단(98·107쪽, 과거 신문 기사 및 방송 다큐멘터리 재구성 자료) 활동을 요구하나, 원리는 국어 \"3. 정확하게 글을 써요\"에서 직접 지도함 (11주차 vs 지도 24주차, 13주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_012",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U03",
+    "targetUnitId": "SOC_S1_U02_3",
+    "conceptIds": [
+      "C_SKILL_SOURCE_VERIFY",
+      "C_SKILL_CAUSE_EFFECT"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"우리 지역 사람들의 달라진 생활 모습\"에서 자료의 출처 확인과 신뢰성 판단(127쪽, 신문 기사 및 사진 자료(출처 표기)) · 원인과 결과·시간·절차 순서 파악과 설명 글쓰기(127쪽, 신문 기사 독해 질문) 활동을 요구하나, 원리는 국어 \"3. 정확하게 글을 써요\"에서 직접 지도함 (15주차 vs 지도 24주차, 9주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_013",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U03",
+    "targetUnitId": "SOC_S2_U01_1",
+    "conceptIds": [
+      "C_SKILL_SOURCE_VERIFY"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"사회 변화로 달라진 생활 모습\"에서 자료의 출처 확인과 신뢰성 판단(13·18·24쪽, 신문 기사 및 통계 출처 표기) 활동을 요구하나, 원리는 국어 \"3. 정확하게 글을 써요\"에서 직접 지도함 (18주차 vs 지도 24주차, 6주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_014",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U03",
+    "targetUnitId": "SOC_S2_U02_2",
+    "conceptIds": [
+      "C_SKILL_CAUSE_EFFECT"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"교통의 변화로 달라진 생활 모습\"에서 원인과 결과·시간·절차 순서 파악과 설명 글쓰기(99·105·111쪽, 옛날→오늘날 변화 화살표 도식 및 문제점 4컷) 활동을 요구하나, 원리는 국어 \"3. 정확하게 글을 써요\"에서 직접 지도함 (24주차 → 29주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_015",
+    "type": "REQUIRES",
+    "sourceUnitId": "KOR_S2_U06",
+    "targetUnitId": "SCI_S2_U02",
+    "conceptIds": [
+      "C_SKILL_PERSUASIVE_DATA"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"2. 지구와 바다\"에서 통계 자료를 근거로 의견 글쓰기(56·57·실험관찰 34·실험관찰 35쪽, 갯벌 보전 홍보 자료 제작 안내) 활동을 요구하나, 원리는 국어 \"6. 감상과 표현의 즐거움\"에서 직접 지도함 (22주차 vs 지도 33주차, 11주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_016",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U01",
+    "targetUnitId": "SCI_S1_U01",
+    "conceptIds": [
+      "C_SKILL_ADD_SUB_3DIGIT",
+      "C_SKILL_ESTIMATION"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"1. 힘과 우리 생활\"에서 세 자리 수의 덧셈과 뺄셈(실험관찰 11·실험관찰 13쪽, 무게 차이 계산 빈칸 양식) · 어림셈과 수량 어림하기(22·실험관찰 10쪽, 무게 어림 순서 부등호 활동) 활동을 요구하나, 원리는 수학 \"덧셈과 뺄셈\"에서 직접 지도함 (1주차 → 2주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_017",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U02",
+    "targetUnitId": "MATH_S2_U03",
+    "conceptIds": [
+      "C_SKILL_LINE_SHAPES"
+    ],
+    "strength": "must",
+    "rationale": "수학 \"원\"에서 선분·직선·반직선과 기본 평면도형(62·68쪽, 선수학습 확인 및 원 종이접기 선분) 활동을 요구하나, 원리는 수학 \"평면도형\"에서 직접 지도함 (4주차 → 24주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_018",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U02",
+    "targetUnitId": "SOC_S1_U01_1",
+    "conceptIds": [
+      "C_SKILL_RIGHT_ANGLE_DIR"
+    ],
+    "strength": "helpful",
+    "rationale": "사회 \"우리가 사는 곳의 여러 장소\"에서 직각·평면 기준 방향과 위치 파악(8·9쪽, 마을 조감도 삽화 및 단서 카드) 활동을 요구하나, 원리는 수학 \"평면도형\"에서 직접 지도함 (1주차 vs 지도 4주차, 3주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_019",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U03",
+    "targetUnitId": "MATH_S2_U02",
+    "conceptIds": [
+      "C_SKILL_DIVISION_BASIC"
+    ],
+    "strength": "must",
+    "rationale": "수학 \"나눗셈\"에서 나눗셈의 의미와 곱셈구구 몫 구하기(34쪽, 선수학습 확인 문제) 활동을 요구하나, 원리는 수학 \"나눗셈\"에서 직접 지도함 (7주차 → 21주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_020",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U04",
+    "targetUnitId": "MATH_S2_U01",
+    "conceptIds": [
+      "C_SKILL_MULT_2X1"
+    ],
+    "strength": "must",
+    "rationale": "수학 \"곱셈\"에서 (두 자리 수)×(한 자리 수) 곱셈(8·21쪽, 선수학습 확인 및 세로셈) 활동을 요구하나, 원리는 수학 \"곱셈\"에서 직접 지도함 (9주차 → 18주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_021",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U05",
+    "targetUnitId": "MATH_S1_U06",
+    "conceptIds": [
+      "C_SKILL_LENGTH_MM_KM"
+    ],
+    "strength": "must",
+    "rationale": "수학 \"분수와 소수\"에서 길이 단위(mm·km) 환산과 거리 어림 측정(122·134·138·142쪽, mm 눈금 자·단위 환산) 활동을 요구하나, 원리는 수학 \"길이와 시간\"에서 직접 지도함 (12주차 → 15주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_022",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U05",
+    "targetUnitId": "SCI_S1_U04",
+    "conceptIds": [
+      "C_SKILL_LENGTH_MM_KM"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"4. 생물의 한살이\"에서 길이 단위(mm·km) 환산과 거리 어림 측정(90·91·실험관찰 54쪽, 과학-수학 연계 박스 및 실제 크기 사진) 활동을 요구하나, 원리는 수학 \"길이와 시간\"에서 직접 지도함 (12주차 → 14주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_023",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U06",
+    "targetUnitId": "MATH_S2_U04",
+    "conceptIds": [
+      "C_SKILL_FRACTION_BASIC"
+    ],
+    "strength": "must",
+    "rationale": "수학 \"분수\"에서 분수의 기초 개념과 크기 비교(80·92쪽, 선수학습 확인 문제) 활동을 요구하나, 원리는 수학 \"분수와 소수\"에서 직접 지도함 (15주차 → 26주차 순행).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_024",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S1_U06",
+    "targetUnitId": "MUS_S1_U01",
+    "conceptIds": [
+      "C_SKILL_FRACTION_BASIC"
+    ],
+    "strength": "helpful",
+    "rationale": "음악 \"1. 귀 기울여 들어요\"에서 분수의 기초 개념과 크기 비교(9·22·23쪽, 박자표(3/4·4/4) 및 음표·쉼표 길이 표기) 활동을 요구하나, 원리는 수학 \"분수와 소수\"에서 직접 지도함 (1주차 vs 지도 15주차, 14주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_025",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "KOR_S2_U03",
+    "conceptIds": [
+      "C_SKILL_VOLUME_WEIGHT"
+    ],
+    "strength": "helpful",
+    "rationale": "국어 \"3. 정확하게 글을 써요\"에서 들이(mL, L)와 무게(g, kg) 측정(국어활동 42쪽, 하루 물 섭취 필요량 mL 막대그래프) 활동을 요구하나, 원리는 수학 \"들이와 무게\"에서 직접 지도함 (24주차 vs 지도 29주차, 5주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_026",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "SCI_S1_U01",
+    "conceptIds": [
+      "C_SKILL_VOLUME_WEIGHT"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"1. 힘과 우리 생활\"에서 들이(mL, L)와 무게(g, kg) 측정(22·24·33·실험관찰 10·실험관찰 11·실험관찰 12·실험관찰 13쪽, 전자저울·용수철저울 사진, 눈금 확대도 및 무게 기록표) 활동을 요구하나, 원리는 수학 \"들이와 무게\"에서 직접 지도함 (2주차 vs 지도 29주차, 27주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_027",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "SCI_S2_U02",
+    "conceptIds": [
+      "C_SKILL_VOLUME_WEIGHT"
+    ],
+    "strength": "must",
+    "rationale": "과학 \"2. 지구와 바다\"에서 들이(mL, L)와 무게(g, kg) 측정(48·실험관찰 26쪽, 실험 준비물 비커(100 mL) 표기 및 액체 사진) 활동을 요구하나, 원리는 수학 \"들이와 무게\"에서 직접 지도함 (22주차 vs 지도 29주차, 7주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_028",
+    "type": "REQUIRES",
+    "sourceUnitId": "MATH_S2_U06",
+    "targetUnitId": "SOC_S2_U01_1",
+    "conceptIds": [
+      "C_SKILL_PICTOGRAPH"
+    ],
+    "strength": "must",
+    "rationale": "사회 \"사회 변화로 달라진 생활 모습\"에서 그림그래프 읽기와 범례 환산(18쪽, 사람 아이콘 100개 그림그래프('우리나라가 100명이 사는 마을이라면')) 활동을 요구하나, 원리는 수학 \"그림그래프\"에서 직접 지도함 (18주차 vs 지도 32주차, 14주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
+  },
+  {
+    "id": "EDGE_REQ_029",
+    "type": "REQUIRES",
+    "sourceUnitId": "SCI_S2_U03",
+    "targetUnitId": "MUS_S1_U02",
+    "conceptIds": [
+      "C_SKILL_SOUND_PROP"
+    ],
+    "strength": "helpful",
+    "rationale": "음악 \"2. 마음을 전해요\"에서 소리의 성질(떨림·세기·높낮이·전달)과 소음 줄이기(38·39쪽, 타악기 사진과 음색 표현 말풍선) 활동을 요구하나, 원리는 과학 \"3. 소리의 성질\"에서 직접 지도함 (9주차 vs 지도 27주차, 18주 역전).",
+    "origin": "auto_concept_match",
+    "reviewStatus": "approved",
+    "resolution": {
+      "mode": "unresolved",
+      "bridgeMemo": null
+    }
   },
   {
     "id": "EDGE_THM_001",
     "type": "THEMATIC",
-    "sourceUnitId": "SOC_S2_U02",
-    "targetUnitId": "SCI_S2_U03",
-    "conceptIds": ["C_TOPIC_ECO_SUSTAIN"],
+    "sourceUnitId": "SOC_S1_U01_1",
+    "targetUnitId": "MATH_S1_U05",
+    "conceptIds": [
+      "C_TOPIC_LOCAL_CHANGE"
+    ],
     "strength": "recommended",
-    "rationale": "사회 지역 환경 문제 조사와 과학 생태계 오염·보전 탐구의 중복 조사 차시를 통합 운영 가능.",
+    "rationale": "사회 '우리가 사는 곳의 여러 장소'(시흥 장소 경험·안내)와 수학 '길이와 시간'(p.120~121 우리 동네 안내 지도 거리 측정) 프로젝트 통합 운영.",
     "origin": "ai_inferred",
     "reviewStatus": "approved",
     "resolution": null
@@ -86,11 +511,13 @@
   {
     "id": "EDGE_THM_002",
     "type": "THEMATIC",
-    "sourceUnitId": "SCI_S2_U03",
-    "targetUnitId": "MOR_S2_U02",
-    "conceptIds": ["C_TOPIC_ECO_SUSTAIN"],
+    "sourceUnitId": "KOR_S1_U04",
+    "targetUnitId": "SOC_S1_U02_3",
+    "conceptIds": [
+      "C_TOPIC_LOCAL_CHANGE"
+    ],
     "strength": "recommended",
-    "rationale": "과학적 생태계 상호작용 이해를 도덕 생명 존중·환경 보호 실천 서약과 결합.",
+    "rationale": "국어 '중요한 내용을 찾아요'(우리 고장 유적지 중심 내용 요약)와 사회 '우리 지역 사람들의 달라진 생활 모습'(시흥 변화 조사 보고서) 연계.",
     "origin": "ai_inferred",
     "reviewStatus": "approved",
     "resolution": null
@@ -98,11 +525,13 @@
   {
     "id": "EDGE_THM_003",
     "type": "THEMATIC",
-    "sourceUnitId": "SOC_S2_U02",
-    "targetUnitId": "ART_S2_U03",
-    "conceptIds": ["C_TOPIC_ECO_SUSTAIN"],
+    "sourceUnitId": "SOC_S1_U02_2",
+    "targetUnitId": "MUS_S2_U03",
+    "conceptIds": [
+      "C_TOPIC_LOCAL_HERITAGE"
+    ],
     "strength": "recommended",
-    "rationale": "사회 환경 캠페인 기획 산출물을 미술 시각 정보 디자인 공익 포스터 제작으로 통합 평가 가능.",
+    "rationale": "사회 '주변에서 만나는 과거의 모습'(지역 문화유산 탐색)과 음악 '맘껏 즐겨요'(p.64~65 웃다리풍물·국가유산 포털) 통합 감상.",
     "origin": "ai_inferred",
     "reviewStatus": "approved",
     "resolution": null
@@ -110,11 +539,125 @@
   {
     "id": "EDGE_THM_004",
     "type": "THEMATIC",
-    "sourceUnitId": "MATH_S2_U05",
-    "targetUnitId": "KOR_S2_U06",
-    "conceptIds": ["C_TOPIC_LOCAL_CHANGE"],
+    "sourceUnitId": "SOC_S2_U02_1",
+    "targetUnitId": "MUS_S2_U03",
+    "conceptIds": [
+      "C_TOPIC_LOCAL_HERITAGE"
+    ],
     "strength": "recommended",
-    "rationale": "우리 학교·고장 설문 데이터를 수학에서 그림그래프로 시각화한 뒤 국어에서 해결책 제안 글쓰기로 직결.",
+    "rationale": "사회 '옛날과 오늘날의 풍습'과 음악 '맘껏 즐겨요'(전통 풍물·민요·장단) 융합 수업으로 전통문화 체험 강화.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_005",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S1_U04",
+    "targetUnitId": "MUS_S1_U01",
+    "conceptIds": [
+      "C_TOPIC_LIFE_CYCLE"
+    ],
+    "strength": "recommended",
+    "rationale": "과학 '생물의 한살이' 관찰 활동과 음악 '귀 기울여 들어요'(p.16~17 올챙이와 개구리 한살이 순환도·의성어 표현) 연계.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_006",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S1_U04",
+    "targetUnitId": "MOR_S2_U07",
+    "conceptIds": [
+      "C_TOPIC_LIFE_RESPECT"
+    ],
+    "strength": "recommended",
+    "rationale": "과학 '생물의 한살이' 직접 관찰 경험을 도덕 '생명을 소중히 여기는 우리' 생명 존중 윤리 성찰로 확장.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_007",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S2_U02",
+    "targetUnitId": "MOR_S2_U08",
+    "conceptIds": [
+      "C_TOPIC_ECO_SUSTAIN"
+    ],
+    "strength": "recommended",
+    "rationale": "과학 '지구와 바다'(갯벌 가치·보전 홍보)와 도덕 '더 나은 세상을 위한 탐구'(멸종 위기·생태 보전) 통합 프로젝트.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_008",
+    "type": "THEMATIC",
+    "sourceUnitId": "MATH_S2_U05",
+    "targetUnitId": "MATH_S2_U06",
+    "conceptIds": [
+      "C_TOPIC_ECO_SUSTAIN"
+    ],
+    "strength": "recommended",
+    "rationale": "수학 3-2 5단원(p.130~131 물 사용량 줄이기)과 6단원(p.140~151 플라스틱·쓰레기 배출량 그림그래프) 생태 자료 연속 탐구.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_009",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S2_U02",
+    "targetUnitId": "MATH_S2_U06",
+    "conceptIds": [
+      "C_TOPIC_ECO_SUSTAIN"
+    ],
+    "strength": "recommended",
+    "rationale": "과학 '지구와 바다' 갯벌·환경 보전 주제를 수학 '그림그래프' 환경 데이터(L·kg·t) 시각화와 결합.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_010",
+    "type": "THEMATIC",
+    "sourceUnitId": "MOR_S1_U04",
+    "targetUnitId": "SOC_S2_U01_1",
+    "conceptIds": [
+      "C_TOPIC_AI_ETHICS"
+    ],
+    "strength": "recommended",
+    "rationale": "도덕 '인공지능 로봇 연구소에 가요!'(AI 윤리·개인정보·대필 경계)와 사회 '사회 변화로 달라진 생활 모습'(지능정보화·AI 가짜 뉴스) 융합.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_011",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S2_U04",
+    "targetUnitId": "MUS_S2_U04",
+    "conceptIds": [
+      "C_TOPIC_HEALTH_INFECT"
+    ],
+    "strength": "recommended",
+    "rationale": "과학 '감염병과 건강한 생활'(p.104~105 '가을바람' 개사 30초 손 씻기 홍보 노래)과 음악 '내일을 응원해요'(개사·발표·음악회) 직결.",
+    "origin": "ai_inferred",
+    "reviewStatus": "approved",
+    "resolution": null
+  },
+  {
+    "id": "EDGE_THM_012",
+    "type": "THEMATIC",
+    "sourceUnitId": "SCI_S2_U03",
+    "targetUnitId": "MUS_S2_U03",
+    "conceptIds": [
+      "C_SKILL_SOUND_PROP"
+    ],
+    "strength": "recommended",
+    "rationale": "과학 '소리의 성질'(떨림·세기·높낮이·소음 줄이기)과 음악 '맘껏 즐겨요'(p.66~67 교실 소리 탐색·그림 악보) 통합 활동.",
     "origin": "ai_inferred",
     "reviewStatus": "approved",
     "resolution": null

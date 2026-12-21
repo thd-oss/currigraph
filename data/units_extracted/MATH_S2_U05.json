@@ -1,0 +1,179 @@
+{
+  "id": "MATH_S2_U05",
+  "subject": "수학",
+  "semester": 2,
+  "unitNumber": 5,
+  "title": "들이와 무게",
+  "defaultWeekStart": 29,
+  "defaultWeekEnd": 31,
+  "plannedWeekStart": 29,
+  "plannedWeekEnd": 31,
+  "totalHours": 14,
+  "standardIds": [
+    "[4수03-17]",
+    "[4수03-18]",
+    "[4수03-19]",
+    "[4수03-20]",
+    "[4수03-21]",
+    "[4수03-22]",
+    "[4수03-23]"
+  ],
+  "unitSummary": "전통 시장 상황에서 눈금 비커와 저울을 사용하여 들이(L, mL)와 무게(g, kg, t)의 단위를 이해·환산·어림·측정하고, 덧셈과 뺄셈 및 물 사용량 줄이기 수학적 모델링을 수행한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_VOLUME_WEIGHT",
+      "depth": "core",
+      "lessonRange": "2~10차시",
+      "pages": [
+        106,
+        123
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_ADD_SUB_3DIGIT",
+      "severity": "helpful",
+      "lessonRange": "5차시, 10차시",
+      "evidencePages": [
+        112,
+        122,
+        127
+      ],
+      "visualType": "단위 덧셈·뺄셈 세로셈",
+      "visualDescription": "3 L 500 mL + 5 L 200 mL, 5 kg 900 g - 3 kg 200 g 등 세 자리 수 단위가 포함된 덧셈·뺄셈",
+      "studentTask": "L-mL, kg-g 단위를 맞추어 세 자리 수의 덧셈·뺄셈 계산 수행하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "severity": "helpful",
+      "lessonRange": "14차시",
+      "evidencePages": [
+        130,
+        131
+      ],
+      "visualType": "수학적 모델링 활동",
+      "visualDescription": "물 사용량 줄이기 상황에서 물을 아끼는 방법을 수학적으로 조사·해결하는 활동",
+      "studentTask": "실생활 물 사용량을 조사하여 들이 단위로 비교하고 절약 방안 도출하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "들이(L·mL)",
+    "무게(g·kg·t)",
+    "눈금 비커·저울",
+    "어림 측정",
+    "물 절약"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (전통 시장에 가요)",
+      "hours": 1,
+      "pages": [
+        104,
+        105
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "들이를 어떻게 비교할까요",
+      "hours": 1,
+      "pages": [
+        106,
+        107
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "들이의 단위는 무엇일까요 (L, mL)",
+      "hours": 1,
+      "pages": [
+        108,
+        109
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "들이를 어떻게 어림하고 잴까요",
+      "hours": 1,
+      "pages": [
+        110,
+        111
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "들이의 덧셈과 뺄셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        112,
+        113
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "무게를 어떻게 비교할까요",
+      "hours": 1,
+      "pages": [
+        114,
+        115
+      ]
+    },
+    {
+      "lessonNo": "7~8",
+      "title": "무게의 단위는 무엇일까요 (g, kg, t)",
+      "hours": 2,
+      "pages": [
+        116,
+        119
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "무게를 어떻게 어림하고 잴까요",
+      "hours": 1,
+      "pages": [
+        120,
+        121
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "무게의 덧셈과 뺄셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        122,
+        123
+      ]
+    },
+    {
+      "lessonNo": "11~12",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        124,
+        127
+      ]
+    },
+    {
+      "lessonNo": "13",
+      "title": "놀이 및 게임 (어림 올림픽)",
+      "hours": 1,
+      "pages": [
+        128,
+        129
+      ]
+    },
+    {
+      "lessonNo": "14",
+      "title": "수학적 모델링 (물 사용량 줄이기)",
+      "hours": 1,
+      "pages": [
+        130,
+        131
+      ]
+    }
+  ]
+}

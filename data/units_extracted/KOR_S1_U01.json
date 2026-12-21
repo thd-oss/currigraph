@@ -1,0 +1,74 @@
+{
+  "id": "KOR_S1_U01",
+  "subject": "국어",
+  "semester": 1,
+  "unitNumber": 1,
+  "title": "1. 생생하게 표현해요",
+  "defaultWeekStart": 2,
+  "defaultWeekEnd": 3,
+  "plannedWeekStart": 2,
+  "plannedWeekEnd": 3,
+  "totalHours": 12,
+  "standardIds": [
+    "[4국01-03]",
+    "[4국05-04]",
+    "[4국05-05]"
+  ],
+  "unitSummary": "「웃음 참는 나무」, 「오늘부터는」, 「줄넘기」 등에서 감각적 표현을 찾아 장면을 상상·낭송하고, 「슬비의 대답」·「레오의 특별한 꿈」으로 상황에 맞는 표정·몸짓·목소리·말투로 표현하는 법을 익힌다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "depth": "core",
+      "lessonRange": "1~12차시",
+      "pages": [
+        32,
+        65
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "감각적 표현",
+    "시 낭송",
+    "표정과 몸짓",
+    "말투"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 느낌을 살려 생생하게 나타내기",
+      "hours": 2,
+      "pages": [
+        32,
+        35
+      ]
+    },
+    {
+      "lessonNo": "3~5",
+      "title": "감각적 표현의 재미를 느끼며 시 감상하기",
+      "hours": 3,
+      "pages": [
+        36,
+        45
+      ]
+    },
+    {
+      "lessonNo": "6~9",
+      "title": "표정과 몸짓, 목소리나 말투로 표현하기",
+      "hours": 4,
+      "pages": [
+        46,
+        59
+      ]
+    },
+    {
+      "lessonNo": "10~12",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        60,
+        65
+      ]
+    }
+  ]
+}

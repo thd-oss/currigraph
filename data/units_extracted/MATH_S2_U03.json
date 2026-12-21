@@ -1,0 +1,114 @@
+{
+  "id": "MATH_S2_U03",
+  "subject": "수학",
+  "semester": 2,
+  "unitNumber": 3,
+  "title": "원",
+  "defaultWeekStart": 24,
+  "defaultWeekEnd": 25,
+  "plannedWeekStart": 24,
+  "plannedWeekEnd": 25,
+  "totalHours": 9,
+  "standardIds": [
+    "[4수03-06]",
+    "[4수03-07]"
+  ],
+  "unitSummary": "올림픽 경기장 상황과 종이접기 활동을 통해 원의 중심·반지름·지름의 개념과 성질을 이해하고, 컴퍼스와 자를 이용해 여러 크기의 원과 원 무늬를 그린다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_CIRCLE_COMPASS",
+      "depth": "core",
+      "lessonRange": "2~5차시",
+      "pages": [
+        64,
+        71
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_LINE_SHAPES",
+      "severity": "critical",
+      "lessonRange": "1~4차시",
+      "evidencePages": [
+        62,
+        68
+      ],
+      "visualType": "선수학습 확인 및 원 종이접기 선분",
+      "visualDescription": "단원 도입 떠올려 보기('선분')와 p.68 원 모양 종이에 중심을 지나거나 지나지 않는 선분을 그어 가장 긴 선분을 찾는 활동",
+      "studentTask": "선분의 개념을 바탕으로 원의 반지름과 지름을 선분으로 정의하고 성질을 탐구하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "원의 중심",
+    "반지름·지름",
+    "컴퍼스",
+    "원 무늬"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (올림픽 경기장에 가요)",
+      "hours": 1,
+      "pages": [
+        62,
+        63
+      ]
+    },
+    {
+      "lessonNo": "2~3",
+      "title": "원의 중심, 반지름, 지름은 무엇일까요",
+      "hours": 2,
+      "pages": [
+        64,
+        67
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "원에는 어떤 성질이 있을까요",
+      "hours": 1,
+      "pages": [
+        68,
+        69
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "컴퍼스를 이용하여 원을 어떻게 그릴까요",
+      "hours": 1,
+      "pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "lessonNo": "6~7",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        72,
+        75
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "컴퍼스로 여러 가지 모양 그리기",
+      "hours": 1,
+      "pages": [
+        76,
+        77
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "지름과 반지름 활용하기",
+      "hours": 1,
+      "pages": [
+        78,
+        79
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": "MUS_S2_U04",
+  "subject": "음악",
+  "semester": 2,
+  "unitNumber": 4,
+  "title": "4. 내일을 응원해요",
+  "defaultWeekStart": 27,
+  "defaultWeekEnd": 34,
+  "plannedWeekStart": 27,
+  "plannedWeekEnd": 34,
+  "totalHours": 16,
+  "standardIds": [
+    "[4음01-01]",
+    "[4음01-02]",
+    "[4음01-03]",
+    "[4음01-04]",
+    "[4음02-01]",
+    "[4음02-02]",
+    "[4음02-03]",
+    "[4음02-04]",
+    "[4음03-02]",
+    "[4음03-03]"
+  ],
+  "unitSummary": "수화 표현('사랑의 노래'), 세계와 한국의 춤곡 비교('플라멩코와 향발무'), 코다이 리듬 음절과 3/4박자·핸드벨('눈꽃송이'), 단모리장단('냇물이 꽁꽁'), 쉼표·타악기 표현('멋진 눈사람'), 전라도 민요 자진모리 장단꼴('발자랑 손자랑'), '친구와 헤어질 때' 편지 낭독을 거쳐 '우리 반 음악회'를 기획·발표하며 한 해를 마무리한다. 부록으로 '바른 자세와 주법'(p.86~87)을 수록한다.",
+  "curriculumEditionCheck": {
+    "edition": "2022 개정 교육과정 (국가교육위원회 고시 제2024-3호)",
+    "legacyMixDetected": false,
+    "evidence": "다양성 존중(수화 표현), 세계 문화 비교(플라멩코·향발무), 코다이 리듬 음절 및 음악회 기획·예절 반영; 구 교육과정 용어 미검출"
+  },
+  "sourcePdf": "[음악]3_4_교과서.pdf",
+  "pageRange": [
+    68,
+    87
+  ],
+  "appendixPages": [
+    86,
+    87
+  ],
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MUS_BEAT_RHYTHM",
+      "depth": "core",
+      "lessonRange": "4차시, 6차시",
+      "pages": [
+        74,
+        75,
+        78,
+        79
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_JANGDAN_FOLK",
+      "depth": "core",
+      "lessonRange": "3차시, 5차시, 7차시",
+      "pages": [
+        72,
+        73,
+        76,
+        77,
+        80,
+        81
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_SOUND_INSTRUMENT",
+      "depth": "core",
+      "lessonRange": "4차시, 6차시, 8차시",
+      "pages": [
+        75,
+        78,
+        79,
+        82,
+        83,
+        86,
+        87
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_ELEMENTS_DYNAMICS",
+      "depth": "support",
+      "lessonRange": "2차시, 4차시",
+      "pages": [
+        70,
+        71,
+        75
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_CONCERT_ETIQUETTE",
+      "depth": "core",
+      "lessonRange": "9차시",
+      "pages": [
+        84,
+        85
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_TOPIC_LOCAL_HERITAGE",
+      "severity": "helpful",
+      "lessonRange": "3차시, 7차시",
+      "evidencePages": [
+        72,
+        73,
+        80
+      ],
+      "visualType": "전통 무용·민요 맥락 및 세시풍속 발문",
+      "visualDescription": "p.72 한국 궁중무용 '향발무'(향발·타령장단)와 스페인 '플라멩코' 비교, p.80 전라도 민요 '발자랑 손자랑'에서 '설날의 풍습을 떠올리며 노래를 불러 봅시다' 제시",
+      "studentTask": "우리 전통 춤과 설날 풍습을 배경지식으로 활용하여 플라멩코와 비교하고 장단·노랫말을 표현하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "severity": "helpful",
+      "lessonRange": "2차시, 5차시, 8차시",
+      "evidencePages": [
+        70,
+        71,
+        77,
+        83
+      ],
+      "visualType": "수화(비언어 표현)·겨울 말 반주·편지 낭독",
+      "visualDescription": "p.70~71 수화로 노랫말 표현, p.77 '오들오들 바들바들'·'씽씽씽' 말 반주, p.83 허밍 반주 위 작별 편지 낭독",
+      "studentTask": "비언어적 표현(수화·신체)과 감각적인 말·목소리로 노랫말과 마음을 생생하게 전달하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "severity": "helpful",
+      "lessonRange": "8차시, 9차시",
+      "evidencePages": [
+        83,
+        85
+      ],
+      "visualType": "작별 편지 예시 및 선물 까닭 쓰기",
+      "visualDescription": "p.83 친구·선생님께 쓰는 짧은 편지 3편 예시 및 p.85 '고마웠던 사람: / 선물할 음악: / 까닭:' 쓰기 칸",
+      "studentTask": "일 년을 돌아보며 주변 사람에게 마음을 전하는 짧은 편지와 음악 선물 까닭을 글로 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "helpful",
+      "lessonRange": "8차시",
+      "evidencePages": [
+        83
+      ],
+      "visualType": "선생님께 쓰는 감사 편지 예시",
+      "visualDescription": "p.83 편지 예시 '선생님, 저 서현이예요. 그동안 공부 가르쳐 주시고 도와주셔서 감사해요.' 높임 표현 사용",
+      "studentTask": "대상에 알맞은 높임 표현을 사용하여 감사·작별 편지를 쓰고 나누기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "수화 표현",
+    "D.C.·Fine",
+    "플라멩코·향발무",
+    "코다이 리듬 음절",
+    "핸드벨",
+    "단모리장단",
+    "설날 풍습",
+    "자진모리 장단꼴",
+    "우리 반 음악회",
+    "바른 자세와 주법"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 및 감상: 스케이터스 왈츠 (발퇴펠)",
+      "hours": 1,
+      "pages": [
+        68,
+        69
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "사랑의 노래 (김영아 작사·전준규 작곡, D.C.·Fine·수화 표현)",
+      "hours": 2,
+      "pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "감상: 플라멩코와 향발무 (타령장단·캐스터네츠·향발 비교 및 춤)",
+      "hours": 2,
+      "pages": [
+        72,
+        73
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "눈꽃송이 (서덕출 작사·박재훈 작곡, 코다이 리듬 음절·3/4박자·핸드벨)",
+      "hours": 2,
+      "pages": [
+        74,
+        75
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "냇물이 꽁꽁 (전래동요·김숙경 작곡, 단모리장단·겨울 말 반주)",
+      "hours": 1,
+      "pages": [
+        76,
+        77
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "멋진 눈사람 (김방옥 작사·작곡, 쉼표 신체 표현·타악기 연주)",
+      "hours": 2,
+      "pages": [
+        78,
+        79
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "발자랑 손자랑 (전라도 민요, 설날 풍습·자진모리 장단꼴 장구 연주)",
+      "hours": 2,
+      "pages": [
+        80,
+        81
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "친구와 헤어질 때 (김진영 작사·작곡, 리코더·음판 악기·편지 낭독)",
+      "hours": 2,
+      "pages": [
+        82,
+        83
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "창작·마무리: 우리 반 음악회를 열어요 (음악회 기획·예절·마무리 1~3)",
+      "hours": 2,
+      "pages": [
+        84,
+        85
+      ]
+    }
+  ]
+}

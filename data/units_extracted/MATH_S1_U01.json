@@ -1,0 +1,156 @@
+{
+  "id": "MATH_S1_U01",
+  "subject": "수학",
+  "semester": 1,
+  "unitNumber": 1,
+  "title": "덧셈과 뺄셈",
+  "defaultWeekStart": 1,
+  "defaultWeekEnd": 3,
+  "plannedWeekStart": 1,
+  "plannedWeekEnd": 3,
+  "totalHours": 13,
+  "standardIds": [
+    "[4수01-03]",
+    "[4수01-08]"
+  ],
+  "unitSummary": "가상 현실 체험관 상황과 수 모형을 활용하여 받아올림·받아내림이 있는 세 자리 수의 덧셈과 뺄셈 계산 원리를 익히고, 실생활 덧셈·뺄셈의 어림셈과 알뜰 시장 예산 계산을 수행한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_ADD_SUB_3DIGIT",
+      "depth": "core",
+      "lessonRange": "2~4차시, 6~8차시",
+      "pages": [
+        10,
+        23
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_ESTIMATION",
+      "depth": "core",
+      "lessonRange": "5차시, 9차시",
+      "pages": [
+        16,
+        17,
+        24,
+        25
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "세 자리 수",
+    "받아올림·받아내림",
+    "어림셈",
+    "알뜰 시장"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (가상 현실 체험관에 가요)",
+      "hours": 1,
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "받아올림이 없는 세 자리 수의 덧셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "받아올림이 한 번 있는 세 자리 수의 덧셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "받아올림이 여러 번 있는 세 자리 수의 덧셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "덧셈의 어림셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "받아내림이 없는 세 자리 수의 뺄셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        18,
+        19
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "받아내림이 한 번 있는 세 자리 수의 뺄셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "받아내림이 여러 번 있는 세 자리 수의 뺄셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        22,
+        23
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "뺄셈의 어림셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "lessonNo": "12",
+      "title": "놀이 및 게임 (덧셈·뺄셈 놀이)",
+      "hours": 1,
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "lessonNo": "13",
+      "title": "꽁꽁! 생각해요 (알뜰 시장에서 물건 사기)",
+      "hours": 1,
+      "pages": [
+        32,
+        33
+      ]
+    }
+  ]
+}

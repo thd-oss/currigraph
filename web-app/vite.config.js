@@ -2,6 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 import fs from 'node:fs/promises';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -26,7 +27,15 @@ async function readAllDataFiles() {
       }
     })
   );
-  return Object.fromEntries(entries);
+  const payload = Object.fromEntries(entries);
+  const versionInput = [
+    (payload.units || []).map((u) => u.id).join(','),
+    `e:${(payload.edges || []).length}`,
+    `t:${(payload.themes || []).length}`,
+    `c:${(payload.concepts || []).length}`,
+  ].join('|');
+  payload.datasetVersion = crypto.createHash('sha1').update(versionInput).digest('hex').slice(0, 10);
+  return payload;
 }
 
 function currigraphLocalDataPlugin() {

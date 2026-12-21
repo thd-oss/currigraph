@@ -1,0 +1,214 @@
+{
+  "id": "SCI_S2_U04",
+  "subject": "과학",
+  "semester": 2,
+  "unitNumber": 4,
+  "title": "4. 감염병과 건강한 생활",
+  "defaultWeekStart": 31,
+  "defaultWeekEnd": 34,
+  "plannedWeekStart": 31,
+  "plannedWeekEnd": 34,
+  "totalHours": 11,
+  "standardIds": [
+    "[4과08-01]",
+    "[4과08-02]",
+    "[4과08-03]"
+  ],
+  "unitSummary": "생활 속 감염병의 종류와 위험성을 토의하고, 감염 과정(형광 로션 실험·역할놀이)을 통해 생활 습관과 유행의 연관성을 이해하며, 손 씻기 배지 실험 탐구 보고서·다짐문 공유·'가을바람' 개사 예방 홍보 노래로 예방 수칙을 실천한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_HEALTH_INFECT",
+      "depth": "core",
+      "lessonRange": "1~8차시",
+      "pages": [
+        88,
+        107
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_EXPERIMENT_DESIGN",
+      "depth": "supporting",
+      "lessonRange": "6차시",
+      "pages": [
+        100,
+        102
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_STAT_CHART_READ",
+      "severity": "critical",
+      "lessonRange": "8차시",
+      "evidencePages": [
+        107
+      ],
+      "visualType": "감염병 환자 수 변화 통계 그래프",
+      "visualDescription": "교과서 107쪽 '역학 조사관' 진로·기술 자료에 '감염병 환자 수 변화'(가로축: 11월 셋째 주~12월 둘째 주, 세로축: 환자 수(명) 2,000~10,000) 그래프가 제시됨. 3학년 수학 교육과정에서 막대·꺾은선그래프와 만 단위 축 읽기는 직접 다루지 않음",
+      "studentTask": "주간별 감염병 환자 수 변화 그래프의 만 단위 축 눈금을 읽고 유행 추이 해석하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "severity": "critical",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        "실험관찰 61",
+        "실험관찰 62"
+      ],
+      "visualType": "손 씻기 탐구 보고서 빈칸 양식",
+      "visualDescription": "실험관찰 62쪽에 '탐구 목표 / 준비물 / 탐구 과정(1~5단계) / 탐구 결과(손 씻기 전·후 격자 배지 비교) / 탐구 정리' 구조화된 탐구 보고서 양식이 제시됨(과학 116쪽 참고)",
+      "studentTask": "3일 뒤 건조 필름 배지의 변화를 그림과 글로 비교해 탐구 보고서 작성하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "helpful",
+      "lessonRange": "3차시",
+      "evidencePages": [
+        94,
+        95,
+        "실험관찰 56"
+      ],
+      "visualType": "감염병 위험성 모둠 토의",
+      "visualDescription": "붙임쪽지에 경험을 모아 분류하고 감염병이 크게 유행할 때 일어날 일을 모둠별로 토의하는 활동이 제시됨",
+      "studentTask": "모둠원과 예의를 지키며 감염병의 위험성과 사회 영향 토의하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "severity": "helpful",
+      "lessonRange": "4~6차시",
+      "evidencePages": [
+        96,
+        98,
+        "실험관찰 60",
+        "실험관찰 62"
+      ],
+      "visualType": "감염 과정-생활 습관-예방 결과 연결 활동",
+      "visualDescription": "형광 로션 전파 실험 및 역할놀이·정지 장면·그림일기 등으로 생활 습관이 감염병 유행으로 이어지는 원인과 결과를 표현함",
+      "studentTask": "감염 과정과 생활 습관의 인과관계를 설명·표현하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        103,
+        "실험관찰 63"
+      ],
+      "visualType": "다짐문 사진 촬영 및 공유 플랫폼 게시",
+      "visualDescription": "감염병 예방 다짐문을 사진으로 찍어 공유 플랫폼(112쪽 사용법 참고)에 올리고 일주일 실천하는 활동이 제시됨",
+      "studentTask": "예방 다짐문을 제작·촬영해 공유 플랫폼에 공유하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "helpful",
+      "lessonRange": "7~8차시",
+      "evidencePages": [
+        103,
+        107,
+        "실험관찰 63"
+      ],
+      "visualType": "응원 댓글 안내 및 개인 정보 삭제 안내",
+      "visualDescription": "실험관찰 63쪽에서 친구 다짐문에 응원 댓글을 달고, 교과서 107쪽 역학 조사 지원 시스템 설명에 '수집한 개인 정보는 바로 삭제되었습니다' 문구가 등장함",
+      "studentTask": "응원 댓글 예절을 지키고 방역 속 개인 정보 보호의 의미 이해하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "severity": "helpful",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        105
+      ],
+      "visualType": "손 씻기 개사 노래 악보('가을바람')",
+      "visualDescription": "교과서 105쪽 '가을바람' 개사 예시 노랫말에 '흐르는 물에서 30초'가 등장하며 초 단위 시간 감각을 활용함(1학기 수학 5단원 기학습)",
+      "studentTask": "30초 동안 올바르게 손을 씻는 시간 감각을 노래와 실천에 적용하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "감염병과 병원체",
+    "감염병 위험성 토의",
+    "손 씻기 탐구 보고서",
+    "가을바람 개사 홍보 노래",
+    "역학 조사관·환자 수 그래프"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 (마스크가 필요한 사람 찾기)",
+      "hours": 1,
+      "pages": [
+        88,
+        91
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "생활 속 감염병을 찾아라! (카드놀이)",
+      "hours": 1,
+      "pages": [
+        92,
+        93
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "감염병은 왜 위험할까? (토의)",
+      "hours": 1,
+      "pages": [
+        94,
+        95
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "감염병에는 어떻게 걸릴까? (형광 로션 실험)",
+      "hours": 1,
+      "pages": [
+        96,
+        97
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "감염병에 걸릴 수 있는 생활 습관 표현하기",
+      "hours": 1,
+      "pages": [
+        98,
+        99
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "건강을 지키는 감염병 예방 수칙 (손 씻기 배지 실험·보고서)",
+      "hours": 2,
+      "pages": [
+        100,
+        102
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "예방 수칙 공유 및 홍보 노래 만들기 ('가을바람' 개사)",
+      "hours": 2,
+      "pages": [
+        103,
+        105
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "나는야 감염병 명탐정! 역학 조사관 (통계 그래프) 및 단원 정리",
+      "hours": 2,
+      "pages": [
+        106,
+        109
+      ]
+    }
+  ]
+}

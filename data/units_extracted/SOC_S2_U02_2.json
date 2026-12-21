@@ -1,0 +1,137 @@
+{
+  "id": "SOC_S2_U02_2",
+  "subject": "사회",
+  "semester": 2,
+  "unitNumber": "2-2",
+  "title": "교통의 변화로 달라진 생활 모습",
+  "defaultWeekStart": 29,
+  "defaultWeekEnd": 31,
+  "plannedWeekStart": 29,
+  "plannedWeekEnd": 31,
+  "totalHours": 10,
+  "standardIds": [
+    "[4사04-02]"
+  ],
+  "unitSummary": "옛날과 오늘날의 육상·해상·항공 교통수단과 교통 시설 변화를 비교하고, 교통 발달에 따른 생활 변화·문제점(교통사고·환경 오염 등)·미래 교통을 탐색한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_TRANSPORT",
+      "depth": "core",
+      "lessonRange": "1~10차시",
+      "pages": [
+        94,
+        119
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "severity": "must",
+      "lessonRange": "2~6차시",
+      "evidencePages": [
+        99,
+        105,
+        111
+      ],
+      "visualType": "옛날→오늘날 변화 화살표 도식 및 문제점 4컷",
+      "visualDescription": "증기·석유 동력 발달→속도/적재량 변화(99, 105쪽), 교통 발달→불편·위험 문제점 발생(111쪽) 인과 구조",
+      "studentTask": "교통수단의 동력 변화가 이동 거리·시간·짐의 양과 교통 문제에 미친 영향을 연결해 설명하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PERSUASIVE_DATA",
+      "severity": "recommended",
+      "lessonRange": "3차시",
+      "evidencePages": [
+        99
+      ],
+      "visualType": "이유 말하기 문장 틀",
+      "visualDescription": "'나는 ___을/를 타 보고 싶습니다. 왜냐하면 ___ 때문입니다.' 근거 제시 글쓰기 틀",
+      "studentTask": "옛날 교통수단 중 타 보고 싶은 것을 고르고 까닭을 들어 글로 쓰기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "recommended",
+      "lessonRange": "4차시",
+      "evidencePages": [
+        102
+      ],
+      "visualType": "하늘·바다 교통수단 정리 표",
+      "visualDescription": "공항·항구 그림 속 비행기·헬리콥터·크루즈선·화물선·여객선·잠수함·요트 중 선택해 이용 모습을 기록하는 2열 표",
+      "studentTask": "이용해 보고 싶은 하늘·바다 교통수단을 고르고 이용 모습을 한 문장으로 표에 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIMELINE_READ",
+      "severity": "recommended",
+      "lessonRange": "2~5차시",
+      "evidencePages": [
+        97,
+        98,
+        99,
+        105
+      ],
+      "visualType": "옛날(말·달구지·가마·뗏목·돛단배·나룻배)→초기 기계(증기·프로펠러)→오늘날(KTX·여객선·트럭) 비교 흐름",
+      "studentTask": "시간 흐름에 따른 교통수단과 동력원의 변화를 순서대로 이해하고 비교하기",
+      "isExplicitlyTaughtHere": false,
+      "visualDescription": ""
+    }
+  ],
+  "themeKeywords": [
+    "교통수단 변화",
+    "교통 시설",
+    "도선사",
+    "교통 문제와 안전",
+    "미래 교통",
+    "초고속 자기 부상 열차"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "옛날 사람들이 교통수단을 이용했던 모습(말·달구지·뗏목·가마·돛단배·나룻배)",
+      "hours": 2,
+      "pages": [
+        94,
+        98
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "기계의 힘으로의 전환 및 오늘날 교통수단·시설(땅·하늘·바다)",
+      "hours": 2,
+      "pages": [
+        99,
+        104
+      ]
+    },
+    {
+      "lessonNo": "5~6",
+      "title": "교통의 변화로 달라진 생활 모습과 직업(도선사)",
+      "hours": 2,
+      "pages": [
+        105,
+        110
+      ]
+    },
+    {
+      "lessonNo": "7~8",
+      "title": "교통 변화의 문제점과 해결 노력·미래 교통수단 상상",
+      "hours": 2,
+      "pages": [
+        111,
+        115
+      ]
+    },
+    {
+      "lessonNo": "9~10",
+      "title": "주제 마무리(미래 교통 상상·새로운 교통 표지판 만들기)",
+      "hours": 2,
+      "pages": [
+        116,
+        119
+      ]
+    }
+  ]
+}

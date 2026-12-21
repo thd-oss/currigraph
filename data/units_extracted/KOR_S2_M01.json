@@ -1,0 +1,104 @@
+{
+  "id": "KOR_S2_M01",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 0,
+  "title": "매체 단원: 온라인 상황에서 글을 써요",
+  "defaultWeekStart": 27,
+  "defaultWeekEnd": 27,
+  "plannedWeekStart": 27,
+  "plannedWeekEnd": 27,
+  "totalHours": 6,
+  "standardIds": [
+    "[4국06-02]",
+    "[4국06-03]"
+  ],
+  "unitSummary": "온라인 소통에서 초상권과 개인 정보를 보호하는 방법을 알고, 문자·사진·동영상·소리·표·그래프 등 매체의 특성을 고려하여 온라인 게시 글과 발표 자료를 작성하는 2022 개정 3-2나 매체 단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "depth": "core",
+      "lessonRange": "1~3차시",
+      "pages": [
+        152,
+        163
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "depth": "core",
+      "lessonRange": "3~6차시",
+      "pages": [
+        164,
+        175
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_STAT_CHART_READ",
+      "severity": "helpful",
+      "lessonRange": "3~5차시",
+      "evidencePages": [
+        165
+      ],
+      "visualType": "온라인 매체 표·그래프 선택 활동",
+      "visualDescription": "165쪽에서 온라인 글쓰기에 '표나 그래프 가운데에서 필요한 것을 선택해서 활용'하도록 안내함",
+      "studentTask": "주제에 맞는 표나 그래프를 골라 온라인 게시 글에 삽입하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "초상권",
+    "개인 정보 보호",
+    "온라인 글쓰기",
+    "매체 특성"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "다가가기: 온라인 상황에서 소통한 경험 이야기하기",
+      "hours": 1,
+      "pages": [
+        152,
+        157
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "이해하기 1: 초상권과 개인 정보를 보호하는 방법 알기",
+      "hours": 1,
+      "pages": [
+        158,
+        163
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "이해하기 2: 온라인 상황에서 문자·사진·동영상·표·그래프 활용하기",
+      "hours": 1,
+      "pages": [
+        164,
+        167
+      ]
+    },
+    {
+      "lessonNo": "4~5",
+      "title": "실천하기: 매체의 특성을 고려하며 글 쓰기",
+      "hours": 2,
+      "pages": [
+        168,
+        173
+      ]
+    },
+    {
+      "lessonNo": "6~6",
+      "title": "돌아보기: 배운 내용 적용하기",
+      "hours": 1,
+      "pages": [
+        174,
+        175
+      ]
+    }
+  ]
+}

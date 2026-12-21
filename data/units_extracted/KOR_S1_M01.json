@@ -1,0 +1,91 @@
+{
+  "id": "KOR_S1_M01",
+  "subject": "국어",
+  "semester": 1,
+  "unitNumber": 0,
+  "title": "매체 단원: 서로 배려하며 소통해요",
+  "defaultWeekStart": 9,
+  "defaultWeekEnd": 9,
+  "plannedWeekStart": 9,
+  "plannedWeekEnd": 9,
+  "totalHours": 6,
+  "standardIds": [
+    "[4국06-03]",
+    "[4국02-05]"
+  ],
+  "unitSummary": "책·신문·휴대 전화·컴퓨터 등 다양한 매체 사용 경험을 나누고, 온라인 댓글·대화 예절과 저작권의 뜻·출처 밝히기 등 보호 방법을 익혀 생활 속에서 바르게 소통하는 2022 개정 3-1나 매체 단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "depth": "core",
+      "lessonRange": "1~6차시",
+      "pages": [
+        148,
+        173
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "depth": "supporting",
+      "lessonRange": "3~5차시",
+      "pages": [
+        160,
+        171
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "매체 소통 예절",
+    "댓글 예절",
+    "저작권",
+    "출처 밝히기"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "다가가기: 매체를 사용한 경험 이야기하기",
+      "hours": 1,
+      "pages": [
+        148,
+        153
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "이해하기 1: 매체를 활용하여 소통할 때 지켜야 할 예절 알기",
+      "hours": 1,
+      "pages": [
+        154,
+        159
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "이해하기 2: 저작권의 뜻과 필요성 알기",
+      "hours": 1,
+      "pages": [
+        160,
+        165
+      ]
+    },
+    {
+      "lessonNo": "4~5",
+      "title": "실천하기: 생활 속에서 매체를 활용하여 바르게 소통하기",
+      "hours": 2,
+      "pages": [
+        166,
+        171
+      ]
+    },
+    {
+      "lessonNo": "6~6",
+      "title": "돌아보기: 배운 내용 적용하고 다짐 카드 쓰기",
+      "hours": 1,
+      "pages": [
+        172,
+        173
+      ]
+    }
+  ]
+}

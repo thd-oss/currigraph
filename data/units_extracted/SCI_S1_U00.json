@@ -1,0 +1,78 @@
+{
+  "id": "SCI_S1_U00",
+  "subject": "과학",
+  "semester": 1,
+  "unitNumber": 0,
+  "title": "안전하게 탐구하기",
+  "defaultWeekStart": 1,
+  "defaultWeekEnd": 1,
+  "plannedWeekStart": 1,
+  "plannedWeekEnd": 1,
+  "totalHours": 2,
+  "standardIds": [],
+  "unitSummary": "과학 수업을 시작하기 전 실험실 안전 수칙·안전 설비(소화기 등)·응급 대처 방법, 야외 활동 안전 수칙, 디지털 활동 수칙(정보 신뢰성·댓글 예절·저작권·개인 정보 보호)을 익히고 안전한 탐구를 다짐하는 도입 단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_LAB_SAFETY",
+      "depth": "core",
+      "lessonRange": "1~2차시",
+      "pages": [
+        8,
+        13
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "critical",
+      "lessonRange": "2차시",
+      "evidencePages": [
+        12
+      ],
+      "visualType": "디지털 활동 수칙 안내문",
+      "visualDescription": "교과서 12쪽 '디지털 활동 수칙'에 '댓글을 입력할 때에는 바르고 고운 말을 사용합니다', '다른 사람이 만든 자료는 반드시 허락을 받고 이용합니다', '나와 다른 사람의 개인 정보를 함부로 올리지 않습니다'가 원리·사례 지도 없이 행동 수칙으로 제시됨",
+      "studentTask": "공유 플랫폼 댓글 작성·타인 자료 활용·개인 정보 보호 수칙을 이해하고 과학 탐구에 즉시 적용하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "helpful",
+      "lessonRange": "2차시",
+      "evidencePages": [
+        12
+      ],
+      "visualType": "디지털 활동 수칙 안내문",
+      "visualDescription": "교과서 12쪽 '자료를 찾을 때에는 믿을 만한 정보인지 확인합니다'라고만 안내하며 신뢰성 판단 기준이나 출처 확인 방법은 설명하지 않음",
+      "studentTask": "스마트 기기 조사 활동 시 믿을 만한 정보인지 스스로 확인하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "실험실 안전 수칙",
+    "야외 활동 안전",
+    "디지털 활동 수칙",
+    "응급 대처",
+    "탐구 마음가짐"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "실험실 안전 수칙·안전 설비·응급 시 대처 방법",
+      "hours": 1,
+      "pages": [
+        8,
+        10
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "야외 활동 안전 수칙·디지털 활동 수칙과 우리의 다짐",
+      "hours": 1,
+      "pages": [
+        11,
+        13
+      ]
+    }
+  ]
+}

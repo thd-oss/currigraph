@@ -1,0 +1,264 @@
+{
+  "id": "MUS_S1_U02",
+  "subject": "음악",
+  "semester": 1,
+  "unitNumber": 2,
+  "title": "2. 마음을 전해요",
+  "defaultWeekStart": 9,
+  "defaultWeekEnd": 17,
+  "plannedWeekStart": 9,
+  "plannedWeekEnd": 17,
+  "totalHours": 18,
+  "standardIds": [
+    "[4음01-01]",
+    "[4음01-02]",
+    "[4음01-03]",
+    "[4음01-04]",
+    "[4음02-01]",
+    "[4음02-02]",
+    "[4음02-04]",
+    "[4음03-02]",
+    "[4음03-03]"
+  ],
+  "unitSummary": "바른 자세로 노래 부르기와 리코더 왼손 운지·텅잉 주법을 본격적으로 익히며, 셈여림(p·mp·mf·f)·한배·ab 형식·돌림 노래·도돌이표·소박과 장단(3소박 4박)을 학습한다. 나무 보호·환경 보호 캠페인, 학급 소통방 댓글 응원, 디지털 기기 안전 노래 감상 활동이 결합된다.",
+  "curriculumEditionCheck": {
+    "edition": "2022 개정 교육과정 (국가교육위원회 고시 제2024-3호)",
+    "legacyMixDetected": false,
+    "evidence": "환경 보호 캠페인(생태전환교육), 학급 소통방 온라인 댓글 예절, 디지털 기기 탐색 활동 반영; 구 교육과정 용어 미검출"
+  },
+  "sourcePdf": "[음악]3_2_교과서.pdf",
+  "pageRange": [
+    24,
+    47
+  ],
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MUS_RECORDER",
+      "depth": "core",
+      "lessonRange": "6차시",
+      "pages": [
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_ELEMENTS_DYNAMICS",
+      "depth": "core",
+      "lessonRange": "5차시, 8차시, 10차시",
+      "pages": [
+        32,
+        33,
+        40,
+        41,
+        44,
+        45
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_JANGDAN_FOLK",
+      "depth": "core",
+      "lessonRange": "3차시, 8차시, 11차시",
+      "pages": [
+        28,
+        29,
+        40,
+        41,
+        46,
+        47
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_SOUND_INSTRUMENT",
+      "depth": "support",
+      "lessonRange": "7차시, 8차시, 10차시",
+      "pages": [
+        38,
+        39,
+        40,
+        41,
+        45
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "severity": "helpful",
+      "lessonRange": "3차시, 4차시",
+      "evidencePages": [
+        29,
+        30,
+        31
+      ],
+      "visualType": "환경 보호 구호·캠페인 계획서",
+      "visualDescription": "p.29 '아껴 주고 보호하자! 꺾지 말자, 나뭇가지!' 나무 보호 구호와 p.30~31 '지구와 함께' 환경 보호 캠페인 계획서('페트병은 안 돼요│텀블러를 쓰세요│멈춰! 멈춰! 플라스틱')",
+      "studentTask": "랩과 전래동요 노랫말을 환경·나무 보호 메시지로 바꾸어 캠페인 계획서를 작성하고 실천하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "helpful",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        36
+      ],
+      "visualType": "학급 소통방 게시글·댓글 화면 일러스트",
+      "visualDescription": "p.36 하단 학급 소통방 화면에 '바르고 고운 말을 사용하여 친구에게 응원의 댓글을 달아 주세요.' 안내와 좋아요·댓글 상호작용 예시가 제시됨",
+      "studentTask": "리코더 연습 영상과 소감을 올리고 친구 게시글에 바르고 고운 말로 응원 댓글 달기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "2차시, 6차시, 9차시",
+      "evidencePages": [
+        27,
+        36,
+        43
+      ],
+      "visualType": "음원 검색 화면·영상 업로드·디지털 기기 활용 지시",
+      "visualDescription": "p.27 '뭉게구름' 검색 결과 듣기 UI, p.36 스마트폰 삼각대 촬영 및 PC 업로드, p.43 '디지털 기기를 활용해 안전과 관련된 노래를 찾아 감상해 봅시다'",
+      "studentTask": "가족 선호 음악과 안전 노래를 디지털 기기로 검색해 감상·소개하고 리코더 연주 영상을 촬영·게시하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "helpful",
+      "lessonRange": "2차시",
+      "evidencePages": [
+        27
+      ],
+      "visualType": "조사·소개 활동 지시문",
+      "visualDescription": "p.27 활동 4에서 '가족이 좋아하는 음악을 조사하여 소개해 봅시다.' 제시",
+      "studentTask": "가족이 좋아하는 음악을 조사·정리하여 친구들에게 소개하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SOUND_PROP",
+      "severity": "helpful",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        38,
+        39
+      ],
+      "visualType": "타악기 사진과 음색 표현 말풍선",
+      "visualDescription": "p.38 큰북·팀파니·심벌즈·작은북 사진 옆에 '깊은 울림이 느껴져요', '소리가 튕기듯이 경쾌해요' 음색 특징 제시 및 p.47 마무리 악기-소리 연결",
+      "studentTask": "타악기의 울림과 음색 특징을 듣고 비교하여 말로 표현하고 해당 악기와 연결하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "바른 자세",
+    "말붙임새",
+    "환경 보호 캠페인",
+    "셈여림",
+    "리코더(왼손)",
+    "타악기 음색",
+    "한배",
+    "돌림 노래",
+    "3소박 4박 장단"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 및 감상: 더 휘슬러스 송 (스티브 바라캇)",
+      "hours": 1,
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "어머님 은혜 (윤춘병 작사·박재훈 작곡, 바른 자세·가족 음악 조사)",
+      "hours": 2,
+      "pages": [
+        26,
+        27
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "나무노래 (전래동요, 자진모리장단·말붙임새·나무 보호 구호)",
+      "hours": 2,
+      "pages": [
+        28,
+        29
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "지구와 함께 (김명진 작사·작곡, 4분쉼표·랩·환경 보호 캠페인)",
+      "hours": 2,
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "솜사탕 (강신욱 작사·이수인 작곡, 셈여림 p·mp·mf·f)",
+      "hours": 2,
+      "pages": [
+        32,
+        33
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "두근두근 리코더 (에이크 감상, 자세·텅잉·시라솔높은도레, 비행기·소년 한스)",
+      "hours": 3,
+      "pages": [
+        34,
+        37
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "감상: 천둥과 번개 (슈트라우스 2세, 타악기 음색 탐색·도돌이표)",
+      "hours": 1,
+      "pages": [
+        38,
+        39
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "청청 맑아라 (전래동요, 한배·자진모리장단 소고 연주·소고춤)",
+      "hours": 2,
+      "pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "안전한 물놀이 (오남훈 작사·작곡, 신체 표현·디지털 안전 노래 감상)",
+      "hours": 1,
+      "pages": [
+        42,
+        43
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "여름이 온다 (브레스겐, 독일어 원어·ab 형식·돌림 노래·음판 악기)",
+      "hours": 1,
+      "pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "lessonNo": "11",
+      "title": "창작·마무리: 장단으로 놀아요 (3소박 4박 장단꼴·박 카드·마무리 1~3)",
+      "hours": 1,
+      "pages": [
+        46,
+        47
+      ]
+    }
+  ]
+}

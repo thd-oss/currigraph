@@ -1,0 +1,178 @@
+{
+  "id": "SCI_S1_U04",
+  "subject": "과학",
+  "semester": 1,
+  "unitNumber": 4,
+  "title": "4. 생물의 한살이",
+  "defaultWeekStart": 14,
+  "defaultWeekEnd": 17,
+  "plannedWeekStart": 14,
+  "plannedWeekEnd": 17,
+  "totalHours": 13,
+  "standardIds": [
+    "[4과04-01]",
+    "[4과04-02]",
+    "[4과04-03]"
+  ],
+  "unitSummary": "배추흰나비의 사육 환경을 꾸며 알-애벌레-번데기-어른벌레 한살이를 글과 그림(포트폴리오)으로 관찰 기록하고, 씨의 발아와 식물 생장 조건 실험을 설계·수행하며, 다양한 동물·식물의 한살이 유형 소개 자료를 만들어 공유한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_EXPERIMENT_DESIGN",
+      "depth": "core",
+      "lessonRange": "5~6차시",
+      "pages": [
+        96,
+        99
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_LIFE_CYCLE",
+      "depth": "core",
+      "lessonRange": "1~8차시",
+      "pages": [
+        88,
+        107
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_LENGTH_MM_KM",
+      "severity": "critical",
+      "lessonRange": "3차시",
+      "evidencePages": [
+        90,
+        91,
+        "실험관찰 54"
+      ],
+      "visualType": "과학-수학 연계 박스 및 실제 크기 사진",
+      "visualDescription": "교과서 90쪽에 '과학🔗수학' 박스로 '1 mm: 1 cm를 똑같이 10칸으로 나누었을 때 작은 눈금 한 칸의 길이'가 1개 그림으로만 짧게 제시되고, 곧바로 '실제 크기 약 1 mm', '약 2 mm~4 mm', '약 4 mm~8 mm' 사진과 함께 준비물 '자'로 애벌레 길이를 측정하도록 요구함(수학 mm 단위 지도는 12~14주와 근접/중첩)",
+      "studentTask": "자를 이용해 배추흰나비알과 애벌레의 길이를 mm 단위로 재고 관찰 일지에 기록하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_ESTIMATION",
+      "severity": "helpful",
+      "lessonRange": "3차시",
+      "evidencePages": [
+        90,
+        91
+      ],
+      "visualType": "크기 어림 사진 캡션",
+      "visualDescription": "배추흰나비알·애벌레 크기를 '약 1 mm', '약 2 mm~4 mm', '약 4 mm~8 mm'처럼 어림 수치로 제시함",
+      "studentTask": "관찰 대상의 크기를 약 몇 mm 범위로 어림하여 이해·기록하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "severity": "helpful",
+      "lessonRange": "2~6차시",
+      "evidencePages": [
+        "실험관찰 54",
+        "실험관찰 55",
+        "실험관찰 56",
+        "실험관찰 63"
+      ],
+      "visualType": "관찰 일지 및 변인 비교 기록표",
+      "visualDescription": "알→애벌레→번데기→어른벌레 시간 순서 관찰 일지와, 물/햇빛 조건 유무에 따른 예상 결과-실제 결과 비교표(실험관찰 63쪽)가 제시됨",
+      "studentTask": "생물 성장 변화를 시간 순서로 기록하고 조건과 생장 결과의 인과관계 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "7~8차시",
+      "evidencePages": [
+        100,
+        102,
+        106,
+        "실험관찰 69"
+      ],
+      "visualType": "조사 및 소개 자료 공유 활동",
+      "visualDescription": "스마트 기기·도감으로 다양한 동식물의 한살이를 조사해 소개 자료를 만들고 공유 플랫폼에 공유함",
+      "studentTask": "한살이 유형별 생물을 조사해 소개 자료를 제작하고 공유하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "배추흰나비 한살이",
+    "관찰 일지·mm 측정",
+    "발아·생장 실험 설계",
+    "한살이 유형",
+    "생명 존중"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 및 배추흰나비 이야기",
+      "hours": 1,
+      "pages": [
+        84,
+        87
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "나는야 배추흰나비 사육사! (사육 환경 꾸미기)",
+      "hours": 1,
+      "pages": [
+        88,
+        89
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "배추흰나비알과 애벌레 관찰하기 (mm 측정)",
+      "hours": 2,
+      "pages": [
+        90,
+        91
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "배추흰나비 번데기와 어른벌레 관찰 및 포트폴리오",
+      "hours": 2,
+      "pages": [
+        92,
+        95
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "씨가 싹 트려면 어떤 조건이 필요할까?",
+      "hours": 1,
+      "pages": [
+        96,
+        97
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "식물이 쑥쑥 잘 자라게 하려면? (실험 설계)",
+      "hours": 2,
+      "pages": [
+        98,
+        99
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "다양한 동물·식물의 한살이 조사하기",
+      "hours": 2,
+      "pages": [
+        100,
+        105
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "생물의 한살이 소개 자료 만들기 및 단원 정리",
+      "hours": 2,
+      "pages": [
+        106,
+        111
+      ]
+    }
+  ]
+}

@@ -43,7 +43,10 @@ export default function SwimlaneTimeline({
     const unitRects = new Map();
     let currentTop = 0;
 
-    for (const subject of SUBJECTS) {
+    const activeSubjects = SUBJECTS.filter((s) => units.some((u) => u.subject === s));
+    const displaySubjects = activeSubjects.length ? activeSubjects : SUBJECTS.slice(0, 6);
+
+    for (const subject of displaySubjects) {
       const subjectUnits = units.filter((u) => u.subject === subject);
       const { laneCount, subLaneByUnitId } = assignSubLanes(subjectUnits);
       const rowHeight = LANE_PAD_Y * 2 + laneCount * CARD_H + (laneCount - 1) * SUBLANE_GAP;

@@ -1,0 +1,82 @@
+{
+  "id": "KOR_S1_U05",
+  "subject": "국어",
+  "semester": 1,
+  "unitNumber": 5,
+  "title": "5. 인물에게 마음을 전해요",
+  "defaultWeekStart": 12,
+  "defaultWeekEnd": 14,
+  "plannedWeekStart": 12,
+  "plannedWeekEnd": 14,
+  "totalHours": 15,
+  "standardIds": [
+    "[4국03-04]",
+    "[4국05-01]"
+  ],
+  "unitSummary": "「까망이와 까미」, 「까먹어도 될까요」, 「혹부리 할아버지」에서 인물의 말과 행동을 단서로 성격을 파악하고, 목적과 주제를 고려해 대상에게 마음을 전하는 편지·글을 쓴다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "depth": "core",
+      "lessonRange": "3~8차시",
+      "pages": [
+        214,
+        235
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "depth": "supporting",
+      "lessonRange": "9~12차시",
+      "pages": [
+        236,
+        247
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "인물의 성격",
+    "마음을 전하는 글",
+    "편지 쓰기",
+    "이야기 감상"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 인물의 성격을 떠올리며 생각 나누기",
+      "hours": 2,
+      "pages": [
+        210,
+        213
+      ]
+    },
+    {
+      "lessonNo": "3~8",
+      "title": "인물의 성격을 파악하며 이야기 읽기",
+      "hours": 6,
+      "pages": [
+        214,
+        235
+      ]
+    },
+    {
+      "lessonNo": "9~12",
+      "title": "마음을 전하는 글 쓰기",
+      "hours": 4,
+      "pages": [
+        236,
+        247
+      ]
+    },
+    {
+      "lessonNo": "13~15",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        248,
+        253
+      ]
+    }
+  ]
+}

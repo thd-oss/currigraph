@@ -1,0 +1,74 @@
+{
+  "id": "KOR_S2_U04",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 4,
+  "title": "4. 서로 존중하며 대화해요",
+  "defaultWeekStart": 28,
+  "defaultWeekEnd": 29,
+  "plannedWeekStart": 28,
+  "plannedWeekEnd": 29,
+  "totalHours": 12,
+  "standardIds": [
+    "[4국01-04]",
+    "[4국04-04]",
+    "[4국04-05]"
+  ],
+  "unitSummary": "높임 표현(‘-습니다/요’, ‘-시-’, ‘께서/께’, 높임 낱말)을 상황에 맞게 쓰는 방법을 익히고, 상대의 입장을 이해하며 대화 예절을 지켜 서로 존중하는 의사소통을 실천한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "depth": "core",
+      "lessonRange": "1~12차시",
+      "pages": [
+        176,
+        215
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "높임 표현",
+    "대화 예절",
+    "존중과 배려",
+    "의사소통"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 서로 존중하며 대화하는 까닭",
+      "hours": 2,
+      "pages": [
+        176,
+        179
+      ]
+    },
+    {
+      "lessonNo": "3~6",
+      "title": "높임 표현을 바르게 사용하기",
+      "hours": 4,
+      "pages": [
+        180,
+        197
+      ]
+    },
+    {
+      "lessonNo": "7~9",
+      "title": "대화 예절을 지키며 대화하기",
+      "hours": 3,
+      "pages": [
+        198,
+        209
+      ]
+    },
+    {
+      "lessonNo": "10~12",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        210,
+        215
+      ]
+    }
+  ]
+}

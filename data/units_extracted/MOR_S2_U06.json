@@ -1,0 +1,153 @@
+{
+  "id": "MOR_S2_U06",
+  "subject": "도덕",
+  "semester": 2,
+  "unitNumber": 6,
+  "title": "6. 함께 가는 공정의 길",
+  "defaultWeekStart": 22,
+  "defaultWeekEnd": 25,
+  "plannedWeekStart": 22,
+  "plannedWeekEnd": 25,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도03-01]"
+  ],
+  "unitSummary": "'같은 것은 같게, 다른 것은 다르게'라는 공정의 뜻과 불공정 사례를 탐색하고, 토끼와 거북이 재해석 및 공정 심판 활동으로 공정하게 판단하며, 그네 타기·일인 일역 등 생활 속 공정한 규칙을 만들고 장애인 전용 주차 구역·임산부 배려석·공정 재판·공정 무역·이누이트 나눔으로 확장하는 2022 개정 도덕 3학년 6단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_FAIRNESS_RULES",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        86,
+        99
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "evidencePages": [
+        89,
+        90,
+        92,
+        93,
+        95
+      ],
+      "severity": "helpful",
+      "visualType": "공정·불공정 상황을 근거('같은 것은 같게/다른 것은 ",
+      "visualDescription": "공정·불공정 상황을 근거('같은 것은 같게/다른 것은 다르게')로 구별하고 가장 공정한 규칙을 판단·선택",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        93,
+        94
+      ],
+      "severity": "helpful",
+      "visualType": "공정 심판 활동에서 모둠 친구들의 의견을 경청·수렴하고",
+      "visualDescription": "공정 심판 활동에서 모둠 친구들의 의견을 경청·수렴하고 모두가 동의하는 규칙을 토의로 마련",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "evidencePages": [
+        93
+      ],
+      "severity": "helpful",
+      "visualType": "공정 심판 활동을 바탕으로 '공정 심판 보고서'를 작성",
+      "visualDescription": "공정 심판 활동을 바탕으로 '공정 심판 보고서'를 작성하고 불공정 모습을 공정하게 바꾼 내용 정리",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "evidencePages": [
+        90
+      ],
+      "severity": "helpful",
+      "visualType": "4가지 일상 상황의 공정 여부(O/X)와 지속 시 결과",
+      "visualDescription": "4가지 일상 상황의 공정 여부(O/X)와 지속 시 결과를 표로 분류·정리",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "evidencePages": [
+        90,
+        94
+      ],
+      "severity": "helpful",
+      "visualType": "불공정 상황이 계속될 때 생기는 결과 및 문제 발생 원",
+      "visualDescription": "불공정 상황이 계속될 때 생기는 결과 및 문제 발생 원인 파악",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "evidencePages": [
+        92,
+        99
+      ],
+      "severity": "helpful",
+      "visualType": "재구성된 「토끼와 거북이」와 「이누이트 마을의 나눔」 ",
+      "visualDescription": "재구성된 「토끼와 거북이」와 「이누이트 마을의 나눔」 이야기를 읽고 공정과 배려의 의미 성찰",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "공정과 불공정",
+    "공정 심판 보고서",
+    "생활 속 공정 규칙",
+    "공정 무역",
+    "사회적 약자 배려"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "공정이란 무엇일까요?",
+      "hours": 1,
+      "pages": [
+        86,
+        91
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "공정하게 판단해요",
+      "hours": 1,
+      "pages": [
+        92,
+        93
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "생활에서 공정을 실천해요",
+      "hours": 1,
+      "pages": [
+        94,
+        95
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "공정한 사회를 향해 나아가요",
+      "hours": 1,
+      "pages": [
+        96,
+        99
+      ]
+    }
+  ]
+}

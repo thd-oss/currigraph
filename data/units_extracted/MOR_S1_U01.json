@@ -1,0 +1,141 @@
+{
+  "id": "MOR_S1_U01",
+  "subject": "도덕",
+  "semester": 1,
+  "unitNumber": 1,
+  "title": "1. 나를 찾아 떠나는 여행",
+  "defaultWeekStart": 1,
+  "defaultWeekEnd": 4,
+  "plannedWeekStart": 1,
+  "plannedWeekEnd": 4,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도01-01]"
+  ],
+  "unitSummary": "세상에 하나뿐인 '나'의 특징과 가치 열매를 탐색해 친구들에게 소개하고, 일상 속 다양한 감정의 원인과 적절한 조절 방법을 찾아 감정 일기를 쓰며, 명상과 긍정 좌우명 만들기로 자신을 소중히 여기고 격려하는 2022 개정 도덕 3학년 1단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SELF_RESPECT_EMOTION",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        6,
+        21
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        9,
+        10,
+        13
+      ],
+      "severity": "helpful",
+      "visualType": "친구에게 자신을 설명하고 경청하며 칭찬·격려의 말을 주",
+      "visualDescription": "친구에게 자신을 설명하고 경청하며 칭찬·격려의 말을 주고받는 모둠 대화 활동 수행",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "evidencePages": [
+        9,
+        15,
+        17
+      ],
+      "severity": "helpful",
+      "visualType": "동작과 함께 자기소개를 말하고, 감정을 표정 그림과 색",
+      "visualDescription": "동작과 함께 자기소개를 말하고, 감정을 표정 그림과 색깔로 비유·표현하는 활동",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "evidencePages": [
+        14,
+        15,
+        16
+      ],
+      "severity": "helpful",
+      "visualType": "'오늘 나는 ~해. 왜냐하면 ~ 때문이야.' 형식으로 ",
+      "visualDescription": "'오늘 나는 ~해. 왜냐하면 ~ 때문이야.' 형식으로 감정의 원인과 행동을 연결해 정리",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "evidencePages": [
+        16,
+        17
+      ],
+      "severity": "helpful",
+      "visualType": "5일 동안 감정 일기 작성 및 자기 경험·행동 서술 글",
+      "visualDescription": "5일 동안 감정 일기 작성 및 자기 경험·행동 서술 글쓰기",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "evidencePages": [
+        21
+      ],
+      "severity": "helpful",
+      "visualType": "나태주 시 「오늘의 꽃」을 읽고 느낀 점을 글이나 그림",
+      "visualDescription": "나태주 시 「오늘의 꽃」을 읽고 느낀 점을 글이나 그림으로 감상·표현",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "자아 탐구",
+    "자기소개",
+    "감정 이해와 조절",
+    "감정 일기",
+    "명상과 긍정 좌우명"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "나를 알아봐요",
+      "hours": 1,
+      "pages": [
+        6,
+        11
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "나를 소개해요",
+      "hours": 1,
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "나의 감정은 소중해요",
+      "hours": 1,
+      "pages": [
+        14,
+        17
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "나를 격려해요",
+      "hours": 1,
+      "pages": [
+        18,
+        21
+      ]
+    }
+  ]
+}

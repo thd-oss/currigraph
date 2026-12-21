@@ -1,0 +1,108 @@
+{
+  "id": "MATH_S1_U03",
+  "subject": "수학",
+  "semester": 1,
+  "unitNumber": 3,
+  "title": "나눗셈",
+  "defaultWeekStart": 7,
+  "defaultWeekEnd": 8,
+  "plannedWeekStart": 7,
+  "plannedWeekEnd": 8,
+  "totalHours": 9,
+  "standardIds": [
+    "[4수01-05]"
+  ],
+  "unitSummary": "친구 사랑의 날 상황에서 똑같이 나누기(등분제)와 같은 수씩 묶어 덜어내기(포함제)를 통해 나눗셈의 의미를 이해하고, 곱셈과 나눗셈의 관계를 바탕으로 곱셈구구로 몫을 구한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_DIVISION_BASIC",
+      "depth": "core",
+      "lessonRange": "2~5차시",
+      "pages": [
+        62,
+        69
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "똑같이 나누기",
+    "등분제·포함제",
+    "곱셈과 나눗셈의 관계",
+    "몫"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (오늘은 친구 사랑의 날!)",
+      "hours": 1,
+      "pages": [
+        60,
+        61
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "어떻게 똑같이 나눌까요 (1)",
+      "hours": 1,
+      "pages": [
+        62,
+        63
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "어떻게 똑같이 나눌까요 (2)",
+      "hours": 1,
+      "pages": [
+        64,
+        65
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "곱셈과 나눗셈은 어떤 관계일까요",
+      "hours": 1,
+      "pages": [
+        66,
+        67
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "나눗셈의 몫을 곱셈식으로 어떻게 구할까요",
+      "hours": 1,
+      "pages": [
+        68,
+        69
+      ]
+    },
+    {
+      "lessonNo": "6~7",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        70,
+        73
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "놀이 및 게임",
+      "hours": 1,
+      "pages": [
+        74,
+        75
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "상황에 맞는 문제를 만들고 해결하기",
+      "hours": 1,
+      "pages": [
+        76,
+        77
+      ]
+    }
+  ]
+}

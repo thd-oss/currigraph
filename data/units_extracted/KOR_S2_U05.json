@@ -1,0 +1,73 @@
+{
+  "id": "KOR_S2_U05",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 5,
+  "title": "5. 사전으로 여는 세상",
+  "defaultWeekStart": 30,
+  "defaultWeekEnd": 32,
+  "plannedWeekStart": 30,
+  "plannedWeekEnd": 32,
+  "totalHours": 14,
+  "standardIds": [
+    "[4국04-01]",
+    "[4국04-02]"
+  ],
+  "unitSummary": "낱말을 이름·움직임·성질이나 상태 등의 기준에 따라 분류하고 기본형을 파악한 뒤, 「아직도 미지의 세계는 남아 있다」 등을 읽으며 문맥으로 낱말 뜻을 짐작하고 국어사전을 활용하는 방법을 익힌다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_DICTIONARY_USE",
+      "depth": "core",
+      "lessonRange": "1~14차시",
+      "pages": [
+        216,
+        253
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "낱말 분류",
+    "기본형",
+    "국어사전",
+    "문맥 뜻 짐작"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 낱말과 국어사전의 쓸모",
+      "hours": 2,
+      "pages": [
+        216,
+        219
+      ]
+    },
+    {
+      "lessonNo": "3~6",
+      "title": "기준에 따라 낱말 분류하기",
+      "hours": 4,
+      "pages": [
+        220,
+        237
+      ]
+    },
+    {
+      "lessonNo": "7~11",
+      "title": "국어사전 활용하기(낱말 뜻 짐작·찾기)",
+      "hours": 5,
+      "pages": [
+        238,
+        247
+      ]
+    },
+    {
+      "lessonNo": "12~14",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        248,
+        253
+      ]
+    }
+  ]
+}

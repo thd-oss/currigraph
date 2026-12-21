@@ -1,0 +1,144 @@
+{
+  "id": "SOC_S2_U01_2",
+  "subject": "사회",
+  "semester": 2,
+  "unitNumber": "1-2",
+  "title": "다양한 문화에 대한 이해와 존중",
+  "defaultWeekStart": 21,
+  "defaultWeekEnd": 24,
+  "plannedWeekStart": 21,
+  "plannedWeekEnd": 24,
+  "totalHours": 11,
+  "standardIds": [
+    "[4사03-02]"
+  ],
+  "unitSummary": "세계 여러 나라의 의식주와 학교 문화, 외국인 이주민·1인 가구·반려동물 문화 등 다양한 문화 확산의 긍정적 영향과 편견·차별 문제를 살펴보고 서로 존중하는 태도를 기른다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_MULTICULTURE",
+      "depth": "core",
+      "lessonRange": "1~11차시",
+      "pages": [
+        34,
+        59
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "recommended",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        44
+      ],
+      "visualType": "신문 기사 자료(출처 표기)",
+      "visualDescription": "'1인 가구 증가로 생활 모습이 달라진다'(「우먼 타임스」, 2022. 11. 28.) 신문 기사 및 출처 표기",
+      "studentTask": "신문 기사를 읽고 1인 가구 증가로 나타난 생활 모습과 제품을 찾아 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_LARGE_NUM_PERCENT",
+      "severity": "recommended",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        44
+      ],
+      "visualType": "신문 기사 내 상품 가격 삽화",
+      "visualDescription": "1인용 밥솥 '40,000원', 소형 식기세척기 '200,000원' 등 다섯~여섯 자리 수가 설명 없이 노출됨",
+      "studentTask": "소형 가전제품 삽화 속 큰 수 가격표를 읽으며 1인 가구 소비 변화 이해하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "severity": "recommended",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        46
+      ],
+      "visualType": "편견·차별 상황 3컷 삽화",
+      "visualDescription": "종교적 음식·서툰 언어·다른 피부색을 이유로 비난·무시·거리두기 하는 상황의 까닭 분석",
+      "studentTask": "그림과 같은 편견·차별 상황이 생기는 까닭을 생각하여 써 보기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "severity": "recommended",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        46
+      ],
+      "visualType": "개념 정의 및 상황 판별",
+      "visualDescription": "편견(공정하지 못하고 한쪽으로 치우친 생각)과 객관적 차이의 구분 요구",
+      "studentTask": "나와 다른 문화를 틀린 것으로 단정하는 편견적 표현을 찾아 까닭 설명하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "recommended",
+      "lessonRange": "8~9차시",
+      "evidencePages": [
+        51
+      ],
+      "visualType": "다양한 문화 존중 실천 장면",
+      "visualDescription": "서로 다름을 인정하고 존중하며 어울려 살아가기 위한 실천 방안 말풍선 채우기",
+      "studentTask": "다문화·1인 가구·반려동물 이웃을 존중하고 배려하는 실천 다짐과 시를 표현하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "문화 다양성",
+    "의식주 문화",
+    "외국인 이주민",
+    "1인 가구",
+    "편견과 차별",
+    "유니버설 디자인"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "문화가 무엇인지 알아볼까요(세계 의식주·학교 문화 비교)",
+      "hours": 2,
+      "pages": [
+        34,
+        37
+      ]
+    },
+    {
+      "lessonNo": "3~5",
+      "title": "우리 사회의 다양한 문화와 확산의 긍정적 영향(외국인 이주민·1인 가구)",
+      "hours": 3,
+      "pages": [
+        38,
+        44
+      ]
+    },
+    {
+      "lessonNo": "6~7",
+      "title": "다양한 문화 확산으로 나타난 문제(편견과 차별)",
+      "hours": 2,
+      "pages": [
+        45,
+        47
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "다양한 문화를 존중하는 태도와 노력(제도·유니버설 디자인)",
+      "hours": 2,
+      "pages": [
+        48,
+        52
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "주제 마무리(존중 시·그림) 및 대단원 마무리(생각 그물·카드 놀이)",
+      "hours": 2,
+      "pages": [
+        53,
+        59
+      ]
+    }
+  ]
+}

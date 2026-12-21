@@ -1,0 +1,82 @@
+{
+  "id": "KOR_S1_U06",
+  "subject": "국어",
+  "semester": 1,
+  "unitNumber": 6,
+  "title": "6. 자신 있게 읽고 써요",
+  "defaultWeekStart": 15,
+  "defaultWeekEnd": 17,
+  "plannedWeekStart": 15,
+  "plannedWeekEnd": 17,
+  "totalHours": 14,
+  "standardIds": [
+    "[4국02-04]",
+    "[4국03-05]"
+  ],
+  "unitSummary": "「소금 이야기」, 「로봇과 함께하는 미래」를 읽으며 사실과 의견을 구분하고 글쓴이와 자신의 의견을 비교하며, 자신의 쓰기 과정을 되돌아보고 쓰기를 계획해 자신감을 기른다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "depth": "core",
+      "lessonRange": "3~7차시",
+      "pages": [
+        258,
+        269
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "depth": "supporting",
+      "lessonRange": "8~11차시",
+      "pages": [
+        270,
+        279
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "사실과 의견",
+    "비판적 읽기",
+    "쓰기 계획",
+    "쓰기 과정 점검"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 사실과 의견 구분하기의 필요성",
+      "hours": 2,
+      "pages": [
+        254,
+        257
+      ]
+    },
+    {
+      "lessonNo": "3~7",
+      "title": "사실과 의견 구분하기",
+      "hours": 5,
+      "pages": [
+        258,
+        269
+      ]
+    },
+    {
+      "lessonNo": "8~11",
+      "title": "쓰기 과정을 되돌아보고 쓰기를 계획하기",
+      "hours": 4,
+      "pages": [
+        270,
+        279
+      ]
+    },
+    {
+      "lessonNo": "12~14",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        280,
+        285
+      ]
+    }
+  ]
+}

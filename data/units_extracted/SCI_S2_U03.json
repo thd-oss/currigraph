@@ -1,0 +1,161 @@
+{
+  "id": "SCI_S2_U03",
+  "subject": "과학",
+  "semester": 2,
+  "unitNumber": 3,
+  "title": "3. 소리의 성질",
+  "defaultWeekStart": 27,
+  "defaultWeekEnd": 30,
+  "plannedWeekStart": 27,
+  "plannedWeekEnd": 30,
+  "totalHours": 12,
+  "standardIds": [
+    "[4과07-01]",
+    "[4과07-02]",
+    "[4과07-03]"
+  ],
+  "unitSummary": "소리가 나는 물체의 떨림을 관찰하고, 글로켄슈필·칼림바·소리 측정기·소리 높이 측정 앱으로 큰/작은 소리와 높은/낮은 소리를 구분하며, 기체·액체·고체를 통한 소리 전달과 생활 속 소음 줄이기를 탐구·실천한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_SOUND_PROP",
+      "depth": "core",
+      "lessonRange": "2~8차시",
+      "pages": [
+        66,
+        83
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_LENGTH_MM_KM",
+      "severity": "helpful",
+      "lessonRange": "3~4차시",
+      "evidencePages": [
+        "실험관찰 40",
+        "실험관찰 42"
+      ],
+      "visualType": "디지털 소리 측정기/앱 사용법 거리 조건",
+      "visualDescription": "실험관찰 40쪽 '소리 측정기 사용법'과 42쪽 '소리 높이 측정 애플리케이션 사용법' 모두 '악기와 5 cm 거리에 두고 화면에 나타나는 숫자를 기록해요'라고 요구함(cm/mm 단위는 1학기 수학 5단원에서 기학습)",
+      "studentTask": "악기와 측정기/스마트 기기 사이를 5 cm 거리로 맞추어 소리 크기·높이 수치 측정하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "helpful",
+      "lessonRange": "3~4, 7차시",
+      "evidencePages": [
+        "실험관찰 40",
+        "실험관찰 42",
+        "실험관찰 49"
+      ],
+      "visualType": "소리 측정 비교 칸 및 소음 줄이기 실천표",
+      "visualDescription": "세게/약하게 칠 때와 짧은/긴 건반을 튕길 때의 측정 숫자를 비교 기록하고, 교과서 80쪽·실험관찰 49쪽 소음 줄이기 실천표(실험관찰 81쪽)를 활용함",
+      "studentTask": "측정 숫자와 떨림을 비교 기록하고 소음 줄이기 실천표 작성하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "helpful",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        79,
+        80
+      ],
+      "visualType": "출처 표기 및 스마트 기기 조사",
+      "visualDescription": "소음 줄이기 방법 조사 및 읽기 자료 출처 확인이 수반됨",
+      "studentTask": "조사 자료의 출처와 신뢰성을 확인하며 소음 줄이기 방법 탐색하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "소리와 떨림",
+    "큰·작은/높은·낮은 소리",
+    "글로켄슈필·칼림바·소리 측정기",
+    "고체·액체·기체 소리 전달",
+    "생활 소음 줄이기"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 (소리로 알아차린 집 안 풍경)",
+      "hours": 1,
+      "pages": [
+        62,
+        65
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "소리는 어떻게 날까? (소리굽쇠·고무줄 떨림)",
+      "hours": 1,
+      "pages": [
+        66,
+        67
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "큰 소리와 작은 소리는 어떻게 다를까? (글로켄슈필·소리 측정기)",
+      "hours": 1,
+      "pages": [
+        68,
+        69
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "높은 소리와 낮은 소리는 어떻게 다를까? (칼림바·우쿨렐레)",
+      "hours": 1,
+      "pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "세기와 높낮이가 다른 소리를 내 보자!",
+      "hours": 1,
+      "pages": [
+        72,
+        73
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "소리는 무엇을 통해 전달될까? (기체·액체·고체)",
+      "hours": 2,
+      "pages": [
+        74,
+        77
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "소음을 줄이려면 어떻게 해야 할까? (실천표)",
+      "hours": 2,
+      "pages": [
+        78,
+        81
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "소리 효과 만들기 (창의 활동)",
+      "hours": 1,
+      "pages": [
+        82,
+        83
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "단원 정리 및 스스로 확인하기",
+      "hours": 2,
+      "pages": [
+        84,
+        87
+      ]
+    }
+  ]
+}

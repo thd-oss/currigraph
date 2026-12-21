@@ -3,14 +3,20 @@ export const IS_STATIC_MODE = !import.meta.env.DEV;
 const STORAGE_KEY = 'currigraph:v1:overrides';
 const EDITABLE_KEYS = new Set(['units', 'edges', 'themes', 'concepts']);
 
-function readOverrides() {
+let currentDatasetVersion = null;
+
+function readStoredEnvelope() {
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return {};
+    if (!raw) return null;
     const parsed = JSON.parse(raw);
-    return parsed && typeof parsed === 'object' ? parsed : {};
+    if (!parsed || typeof parsed !== 'object') return null;
+    if ('datasetVersion' in parsed && parsed.overrides && typeof parsed.overrides === 'object') {
+      return parsed;
+    }
+    return { datasetVersion: null, overrides: parsed };
   } catch {
-    return {};
+    return null;
   }
 }
 
@@ -19,6 +25,7 @@ export async function loadWorkspaceData() {
     const res = await fetch('/api/data');
     if (!res.ok) throw new Error(`데이터 로드 실패 (${res.status})`);
     const json = await res.json();
+    currentDatasetVersion = json.datasetVersion || null;
     return {
       data: {
         standards: json.standards || [],
@@ -35,7 +42,17 @@ export async function loadWorkspaceData() {
   const res = await fetch('./data/snapshot.json', { cache: 'no-cache' });
   if (!res.ok) throw new Error(`스냅샷 로드 실패 (${res.status})`);
   const json = await res.json();
-  const overrides = readOverrides();
+  currentDatasetVersion = json.datasetVersion || null;
+
+  const stored = readStoredEnvelope();
+  let overrides = {};
+  if (stored) {
+    if (currentDatasetVersion && stored.datasetVersion !== currentDatasetVersion) {
+      window.localStorage.removeItem(STORAGE_KEY);
+    } else {
+      overrides = stored.overrides || {};
+    }
+  }
 
   let hasLocalOverrides = false;
   const merged = {
@@ -69,8 +86,16 @@ export async function saveWorkspaceFile(fileName, payload) {
   }
 
   if (!EDITABLE_KEYS.has(fileName)) return;
-  const next = { ...readOverrides(), [fileName]: payload };
-  window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+  const stored = readStoredEnvelope();
+  const prevOverrides =
+    stored && (!currentDatasetVersion || stored.datasetVersion === currentDatasetVersion)
+      ? stored.overrides || {}
+      : {};
+  const envelope = {
+    datasetVersion: currentDatasetVersion,
+    overrides: { ...prevOverrides, [fileName]: payload },
+  };
+  window.localStorage.setItem(STORAGE_KEY, JSON.stringify(envelope));
 }
 
 export async function clearStaticOverrides() {

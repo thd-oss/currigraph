@@ -1,0 +1,146 @@
+{
+  "id": "SOC_S1_U01_2",
+  "subject": "사회",
+  "semester": 1,
+  "unitNumber": "1-2",
+  "title": "우리 생활에 도움을 주는 장소",
+  "defaultWeekStart": 5,
+  "defaultWeekEnd": 7,
+  "plannedWeekStart": 5,
+  "plannedWeekEnd": 7,
+  "totalHours": 9,
+  "standardIds": [
+    "[4사01-02]"
+  ],
+  "unitSummary": "안전·건강·교육·문화·놀이·여가 등 우리 생활에 도움을 주는 장소를 디지털 영상 지도로 찾고, 불편한 점을 살펴 더 살기 좋은 곳으로 만드는 방안을 토의·표현한다. (시흥 지역화 연계: 시흥 지역 도서관의 책 대출 및 문화 프로그램 활용, 아동 안전 지킴이집 등 생활 도움 장소 확인)",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_PUBLIC_PLACE",
+      "depth": "core",
+      "lessonRange": "1~9차시",
+      "pages": [
+        36,
+        65
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_DIGITAL_MAP_NAV",
+      "depth": "core",
+      "lessonRange": "4~5차시",
+      "pages": [
+        44,
+        47
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_RIGHT_ANGLE_DIR",
+      "severity": "recommended",
+      "lessonRange": "4~5차시",
+      "evidencePages": [
+        44,
+        46
+      ],
+      "visualType": "디지털 영상 지도(국토 정보 플랫폼) 화면",
+      "visualDescription": "항공·위성 사진 위에 도로·지명·경계선이 겹쳐진 디지털 영상 지도에서 마우스 이동과 확대·축소(+,-)로 위치를 탐색하는 UI",
+      "studentTask": "디지털 영상 지도에서 우리 동네 이름을 검색하고 화면을 이동·확대하여 생활 도움 장소를 찾기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "must",
+      "lessonRange": "5~7차시",
+      "evidencePages": [
+        47,
+        52
+      ],
+      "visualType": "영역별 장소 조사 표 및 토의 정리 표",
+      "visualDescription": "안전·건강·교육/문화·놀이/여가 4가지 구분으로 장소를 분류하는 표(47쪽)와 불편한 점 해결 방안·까닭 표(52쪽)",
+      "studentTask": "조사한 장소를 기능별 4가지 영역 표에 정리하고, 해결 방안과 그렇게 생각한 까닭을 2열 표에 기록하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "recommended",
+      "lessonRange": "6~8차시",
+      "evidencePages": [
+        50,
+        52,
+        59
+      ],
+      "visualType": "모둠 토의 말풍선 및 감사 편지 예시",
+      "visualDescription": "모둠원끼리 살기 좋은 곳의 조건을 토의·발표(50, 52쪽)하고, 교통경찰관님께 높임 표현으로 감사 편지 쓰기(59쪽)",
+      "studentTask": "친구들과 토의해 살기 좋은 곳의 조건 3가지를 정하고, 지역에서 일하는 분들께 높임말을 사용해 감사 편지 쓰기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PERSUASIVE_DATA",
+      "severity": "recommended",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        50,
+        52
+      ],
+      "visualType": "의견과 까닭 말하기·흐름도",
+      "visualDescription": "'누구나 안전하게 생활할 수 있는 곳이 살기 좋은 곳입니다. 왜냐하면~' 문장 틀과 조건→불편한 점→해결 방안 3단계 구조도",
+      "studentTask": "조사한 불편한 점을 근거로 살기 좋은 곳의 조건과 해결 방안을 까닭과 함께 발표하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "도서관",
+    "디지털 영상 지도",
+    "국토 정보 플랫폼",
+    "살기 좋은 곳",
+    "아동 안전 지킴이집",
+    "토의와 해결 방안"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생활에 도움을 주는 장소 알아보기(안전·건강·교육·문화·놀이·여가)",
+      "hours": 2,
+      "pages": [
+        36,
+        41
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "디지털+ 영상 지도로 생활에 도움을 주는 장소 찾기",
+      "hours": 2,
+      "pages": [
+        42,
+        47
+      ]
+    },
+    {
+      "lessonNo": "5~6",
+      "title": "우리가 생각하는 살기 좋은 곳의 조건과 해결 방안 토의하기",
+      "hours": 2,
+      "pages": [
+        48,
+        53
+      ]
+    },
+    {
+      "lessonNo": "7~8",
+      "title": "우리가 생각한 살기 좋은 곳 표현하기(계획서·작품·서로 감상)",
+      "hours": 2,
+      "pages": [
+        54,
+        58
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "주제 마무리(감사 편지) 및 대단원 마무리(생각 그물·장소 카드 놀이)",
+      "hours": 1,
+      "pages": [
+        59,
+        65
+      ]
+    }
+  ]
+}

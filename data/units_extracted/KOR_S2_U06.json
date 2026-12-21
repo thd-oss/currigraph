@@ -1,0 +1,91 @@
+{
+  "id": "KOR_S2_U06",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 6,
+  "title": "6. 감상과 표현의 즐거움",
+  "defaultWeekStart": 33,
+  "defaultWeekEnd": 34,
+  "plannedWeekStart": 33,
+  "plannedWeekEnd": 34,
+  "totalHours": 12,
+  "standardIds": [
+    "[4국03-03]",
+    "[4국05-05]"
+  ],
+  "unitSummary": "「건전지 엄마」, 「신통방통 니 맘 내 맘 계산기」에서 재미나 감동을 느끼며 감상하고, 「건강하고 행복한 급식 시간」·「체력을 기르기 위해 달리기를 하자」를 바탕으로 의견과 적절한 이유를 들어 고쳐 쓰는 글을 완성한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_PERSUASIVE_DATA",
+      "depth": "core",
+      "lessonRange": "6~9차시",
+      "pages": [
+        268,
+        279
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "depth": "core",
+      "lessonRange": "3~5차시",
+      "pages": [
+        258,
+        267
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "depth": "supporting",
+      "lessonRange": "8~9차시",
+      "pages": [
+        274,
+        279
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "의견과 이유",
+    "의견 제시 글",
+    "고쳐쓰기",
+    "작품 감상"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 작품 감상과 의견 표현",
+      "hours": 2,
+      "pages": [
+        254,
+        257
+      ]
+    },
+    {
+      "lessonNo": "3~5",
+      "title": "재미나 감동을 느끼며 작품 감상하기",
+      "hours": 3,
+      "pages": [
+        258,
+        267
+      ]
+    },
+    {
+      "lessonNo": "6~9",
+      "title": "의견을 제시하는 글 쓰기와 고쳐쓰기",
+      "hours": 4,
+      "pages": [
+        268,
+        279
+      ]
+    },
+    {
+      "lessonNo": "10~12",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        280,
+        285
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "MATH_S2_U01",
+  "subject": "수학",
+  "semester": 2,
+  "unitNumber": 1,
+  "title": "곱셈",
+  "defaultWeekStart": 18,
+  "defaultWeekEnd": 20,
+  "plannedWeekStart": 18,
+  "plannedWeekEnd": 20,
+  "totalHours": 13,
+  "standardIds": [
+    "[4수01-04]",
+    "[4수01-08]"
+  ],
+  "unitSummary": "수 카드와 세로셈을 활용하여 (세 자리 수)×(한 자리 수), (한 자리 수)×(두 자리 수), (두 자리 수)×(두 자리 수)의 계산 원리를 익히고, 실생활 곱셈의 어림셈을 학습한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MULT_MULTI_DIGIT",
+      "depth": "core",
+      "lessonRange": "2~8차시",
+      "pages": [
+        10,
+        23
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_ESTIMATION",
+      "depth": "reinforce",
+      "lessonRange": "3차시, 9차시",
+      "pages": [
+        12,
+        24,
+        25
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_MULT_2X1",
+      "severity": "critical",
+      "lessonRange": "1~8차시",
+      "evidencePages": [
+        8,
+        21
+      ],
+      "visualType": "선수학습 확인 및 세로셈",
+      "visualDescription": "단원 도입 떠올려 보기(30×2, 14×5, 62×3, 49×7)와 p.21 배웠어요(27×2를 어떻게 계산했는지 떠올려 보세요)",
+      "studentTask": "3-1에서 배운 (두 자리 수)×(한 자리 수) 계산을 바탕으로 두 자리 수×두 자리 수의 부분곱을 계산하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "세 자리 수 곱셈",
+    "두 자리 수 곱셈",
+    "부분곱",
+    "어림셈"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (할머니, 할아버지 댁에 가요)",
+      "hours": 1,
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "올림이 없는 (세 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "일의 자리에서 올림이 있는 (세 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "올림이 여러 번 있는 (세 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "(몇십)×(몇십), (몇십몇)×(몇십)",
+      "hours": 1,
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "(한 자리 수)×(두 자리 수)",
+      "hours": 1,
+      "pages": [
+        18,
+        19
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "올림이 한 번 있는 (두 자리 수)×(두 자리 수)",
+      "hours": 1,
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "올림이 여러 번 있는 (두 자리 수)×(두 자리 수)",
+      "hours": 1,
+      "pages": [
+        22,
+        23
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "곱셈의 어림셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "lessonNo": "12",
+      "title": "놀이 및 게임",
+      "hours": 1,
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "lessonNo": "13",
+      "title": "조건에 맞는 곱셈식 만들기",
+      "hours": 1,
+      "pages": [
+        32,
+        33
+      ]
+    }
+  ]
+}

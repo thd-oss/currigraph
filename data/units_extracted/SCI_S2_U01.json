@@ -1,0 +1,189 @@
+{
+  "id": "SCI_S2_U01",
+  "subject": "과학",
+  "semester": 2,
+  "unitNumber": 1,
+  "title": "1. 물체와 물질",
+  "defaultWeekStart": 18,
+  "defaultWeekEnd": 21,
+  "plannedWeekStart": 18,
+  "plannedWeekEnd": 21,
+  "totalHours": 11,
+  "standardIds": [
+    "[4과05-01]",
+    "[4과05-02]",
+    "[4과05-03]"
+  ],
+  "unitSummary": "나무·철·유리·플라스틱 등 물질의 성질을 비교해 물질의 종류별로 물체를 분류하고, 고체·액체·기체의 모양과 부피 성질을 관찰·비교하여 사진 자료를 공유하며, 물질의 성질을 이용해 쓰임새 있는 물체를 설계한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_MATTER_STATES",
+      "depth": "core",
+      "lessonRange": "2~7차시",
+      "pages": [
+        18,
+        33
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_CLASSIFY_CRITERIA",
+      "depth": "supporting",
+      "lessonRange": "3~4차시",
+      "pages": [
+        22,
+        25
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "helpful",
+      "lessonRange": "2, 4차시",
+      "evidencePages": [
+        "실험관찰 6",
+        "실험관찰 7",
+        "실험관찰 10"
+      ],
+      "visualType": "물질 성질 비교표 및 상태 분류표",
+      "visualDescription": "나무·철·유리·플라스틱 네 가지 막대의 투명도·긁히는 정도·물에 뜨고 가라앉는 정도 관찰표와 상태 분류표가 제시됨",
+      "studentTask": "관찰 결과를 사실대로 표에 기록하고 분류 기준에 따라 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_VOLUME_WEIGHT",
+      "severity": "helpful",
+      "lessonRange": "5차시",
+      "evidencePages": [
+        26,
+        "실험관찰 13"
+      ],
+      "visualType": "액체 용기 옮겨 담기 및 눈높이 맞추기 도해",
+      "visualDescription": "실험관찰 13쪽에서 물과 주스를 모양이 다른 투명한 용기에 옮기며 '물의 높이와 눈높이를 같게 맞춥니다'와 함께 부피 보존을 다룸(mL 단위 눈금은 사용하지 않음; 수학 C_SKILL_VOLUME_WEIGHT는 29~31주 지도)",
+      "studentTask": "눈높이를 맞춰 액체 높이를 표시하고 용기에 따른 모양과 부피 변화 비교하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        30,
+        31,
+        "실험관찰 17"
+      ],
+      "visualType": "공유 플랫폼 게시 예시 화면",
+      "visualDescription": "교과서 30~31쪽에 스마트 기기로 고체·액체·기체 사진을 검색해 제목을 붙이고 공유 플랫폼에 올리는 활동(112쪽 사용법 참고)이 제시됨",
+      "studentTask": "물질 상태 사진을 검색·선별해 제목을 붙여 공유 플랫폼에 올리고 발표하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "critical",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        31,
+        "실험관찰 17"
+      ],
+      "visualType": "학습 지킴이 안내 문구",
+      "visualDescription": "교과서 31쪽·실험관찰 17쪽에 '공유할 자료를 만들 때 믿을 만한 정보인지 확인해요'라고 안내하나 판단 기준·검증 방법은 별도 지도하지 않음",
+      "studentTask": "인터넷 검색 사진과 정보가 믿을 만한 자료인지 스스로 판단해 공유하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "helpful",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        31,
+        "실험관찰 17",
+        "실험관찰 19"
+      ],
+      "visualType": "함께해요 댓글 활동 안내",
+      "visualDescription": "공유 플랫폼에 올린 친구의 자료에 칭찬 댓글을 다는 활동이 제시됨",
+      "studentTask": "친구 자료를 감상하고 배려하는 태도로 칭찬 댓글 달기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "물질의 성질 비교",
+    "고체·액체·기체",
+    "부피와 모양 변화",
+    "물체 설계",
+    "신뢰 정보 공유"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 (우리 학교 운동장)",
+      "hours": 1,
+      "pages": [
+        14,
+        17
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "여러 가지 물질의 성질 비교하기 (네 가지 막대)",
+      "hours": 1,
+      "pages": [
+        18,
+        21
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "같은 물질로 이루어진 물체를 찾아라!",
+      "hours": 1,
+      "pages": [
+        22,
+        23
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "물질의 세 가지 상태를 알아볼까?",
+      "hours": 1,
+      "pages": [
+        24,
+        25
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "고체, 액체, 기체는 어떻게 다를까?",
+      "hours": 2,
+      "pages": [
+        26,
+        29
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "물질의 상태를 나타내는 사진을 찾아라! (조사·공유)",
+      "hours": 1,
+      "pages": [
+        30,
+        31
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "물질의 성질을 이용해 물체 설계하기",
+      "hours": 2,
+      "pages": [
+        32,
+        33
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "단원 정리 및 스스로 확인하기",
+      "hours": 2,
+      "pages": [
+        34,
+        37
+      ]
+    }
+  ]
+}

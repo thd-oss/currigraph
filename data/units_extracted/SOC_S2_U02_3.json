@@ -1,0 +1,136 @@
+{
+  "id": "SOC_S2_U02_3",
+  "subject": "사회",
+  "semester": 2,
+  "unitNumber": "2-3",
+  "title": "통신수단의 변화로 달라진 생활 모습",
+  "defaultWeekStart": 32,
+  "defaultWeekEnd": 34,
+  "plannedWeekStart": 32,
+  "plannedWeekEnd": 34,
+  "totalHours": 9,
+  "standardIds": [
+    "[4사04-03]"
+  ],
+  "unitSummary": "서찰·방 등 옛날 통신수단과 휴대 전화·모바일 메신저·전자 우편 등 오늘날 통신수단을 비교하고, 정보 교류·의사소통 방식의 변화 및 올바른 이용 태도를 실천한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_COMM_MEANS",
+      "depth": "core",
+      "lessonRange": "1~9차시",
+      "pages": [
+        120,
+        145
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "severity": "optional",
+      "lessonRange": "4~5차시",
+      "evidencePages": [
+        126,
+        129
+      ],
+      "visualType": "실시간 버스 도착 안내판 삽화",
+      "visualDescription": "버스 정류장 전광판의 '1125 3분 후', '1234 7분 후', '곧 도착' 실시간 정보 안내 읽기",
+      "studentTask": "통신수단을 이용해 실시간 도착 정보를 빠르게 확인하는 생활 사례 이해하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "recommended",
+      "lessonRange": "5~6차시",
+      "evidencePages": [
+        129
+      ],
+      "visualType": "화상 토의·단체 대화방 삽화",
+      "visualDescription": "화상 회의로 친구들과 토의하고 단체 대화방에 의견을 정리해 공유하는 소통 장면",
+      "studentTask": "통신수단으로 여러 사람과 동시에 토의·연락할 때의 예절과 소통 경험 나누기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "must",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        137,
+        138
+      ],
+      "visualType": "스마트폰·컴퓨터 올바른 사용 수칙",
+      "visualDescription": "스마트폰·컴퓨터 과의존 문제와 몸·마음의 건강, 타인 존중을 위한 올바른 통신수단 이용 약속 활동",
+      "studentTask": "통신수단을 올바르게 이용하는 나만의 약속을 정해 실천 다짐 쓰기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIMELINE_READ",
+      "severity": "recommended",
+      "lessonRange": "2~5차시",
+      "evidencePages": [
+        123,
+        126,
+        129
+      ],
+      "visualType": "옛날(서찰·방)→오늘날(휴대 전화·화상 회의·전자 우편·모바일 메신저) 변화 비교",
+      "studentTask": "옛날부터 오늘날까지 통신수단의 변화 과정과 특징을 비교하여 설명하기",
+      "isExplicitlyTaughtHere": false,
+      "visualDescription": ""
+    }
+  ],
+  "themeKeywords": [
+    "통신수단 변화",
+    "서찰과 방",
+    "모바일 메신저",
+    "전자 우편",
+    "실시간 정보 교류",
+    "스마트폰 예절"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "통신수단의 뜻과 옛날 통신수단(서찰·방)",
+      "hours": 2,
+      "pages": [
+        120,
+        125
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "오늘날의 통신수단과 이용 모습(휴대 전화·모바일 메신저·전광판)",
+      "hours": 2,
+      "pages": [
+        126,
+        127
+      ]
+    },
+    {
+      "lessonNo": "5~6",
+      "title": "통신수단의 변화로 달라진 정보 교류와 의사소통 방식",
+      "hours": 2,
+      "pages": [
+        128,
+        135
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "통신수단의 올바른 이용 방법과 약속",
+      "hours": 1,
+      "pages": [
+        136,
+        138
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "주제 마무리(미래 통신 그림일기·이모티콘) 및 대단원 마무리(생각 그물·말판 놀이)",
+      "hours": 2,
+      "pages": [
+        139,
+        145
+      ]
+    }
+  ]
+}

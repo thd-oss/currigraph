@@ -1,0 +1,117 @@
+{
+  "id": "KOR_S2_U03",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 3,
+  "title": "3. 정확하게 글을 써요",
+  "defaultWeekStart": 24,
+  "defaultWeekEnd": 26,
+  "plannedWeekStart": 24,
+  "plannedWeekEnd": 26,
+  "totalHours": 15,
+  "standardIds": [
+    "[4국02-05]",
+    "[4국03-02]"
+  ],
+  "unitSummary": "신문 기사·잡지·동영상·도표(「2023년 국내 섬 현황」, 「교육 기본 통계 조사」 등)의 출처를 확인하고 믿을 만한지 판단하며, 올바른 손 씻기·점자·사물함 정리처럼 순서나 방법을 정확하게 설명·보고하는 글을 쓴다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "depth": "core",
+      "lessonRange": "3~7차시",
+      "pages": [
+        110,
+        123
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "depth": "core",
+      "lessonRange": "8~12차시",
+      "pages": [
+        124,
+        137
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "depth": "supporting",
+      "lessonRange": "8~12차시",
+      "pages": [
+        124,
+        137
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_STAT_CHART_READ",
+      "severity": "helpful",
+      "lessonRange": "3~5차시",
+      "evidencePages": [
+        113,
+        "국어활동 42"
+      ],
+      "visualType": "도넛(원)그래프·묶음 막대그래프·통계 표",
+      "visualDescription": "교과서 113쪽 「2023년 국내 섬 현황」 도넛그래프(총 3,383개) 및 교육 기본 통계 수치, 국어활동 42쪽 「하루 물 섭취 필요량」 묶음 막대그래프를 별도 풀이 없이 인용함",
+      "studentTask": "그래프와 통계 표의 수치를 읽고 자료의 출처와 신뢰성을 확인하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_VOLUME_WEIGHT",
+      "severity": "helpful",
+      "lessonRange": "3~5차시",
+      "evidencePages": [
+        "국어활동 42"
+      ],
+      "visualType": "묶음 막대그래프(mL 단위)",
+      "visualDescription": "국어활동 3-2 3단원 42쪽 「하루 물 섭취 필요량」 묶음 막대그래프에서 밀리리터(mL) 단위를 별도 설명 없이 사용함",
+      "studentTask": "mL 단위로 표시된 연령별 물 섭취 필요량 막대그래프 수치 읽기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "자료의 출처",
+    "신뢰성 판단",
+    "순서와 방법",
+    "보고하는 글"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 출처를 확인하고 정확하게 쓰기",
+      "hours": 2,
+      "pages": [
+        106,
+        109
+      ]
+    },
+    {
+      "lessonNo": "3~7",
+      "title": "출처를 확인하며 글 읽기",
+      "hours": 5,
+      "pages": [
+        110,
+        123
+      ]
+    },
+    {
+      "lessonNo": "8~12",
+      "title": "순서나 방법을 설명하는 글 쓰기",
+      "hours": 5,
+      "pages": [
+        124,
+        137
+      ]
+    },
+    {
+      "lessonNo": "13~15",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        138,
+        143
+      ]
+    }
+  ]
+}

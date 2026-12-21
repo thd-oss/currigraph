@@ -1,0 +1,106 @@
+{
+  "id": "KOR_S1_U03",
+  "subject": "국어",
+  "semester": 1,
+  "unitNumber": 3,
+  "title": "3. 짜임새 있는 글, 재미와 감동이 있는 글",
+  "defaultWeekStart": 6,
+  "defaultWeekEnd": 8,
+  "plannedWeekStart": 6,
+  "plannedWeekEnd": 8,
+  "totalHours": 15,
+  "standardIds": [
+    "[4국02-02]",
+    "[4국03-01]",
+    "[4국05-05]"
+  ],
+  "unitSummary": "「플라스틱의 두 얼굴」 등으로 중심 문장과 뒷받침 문장을 갖추어 짜임새 있는 문단을 쓰는 방법을 배우고, 「비밀번호」·「수상한 선글라스」를 읽고 재미나 감동을 문단으로 표현한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "depth": "core",
+      "lessonRange": "3~6차시",
+      "pages": [
+        110,
+        119
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "depth": "supporting",
+      "lessonRange": "3~6차시",
+      "pages": [
+        110,
+        119
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "depth": "core",
+      "lessonRange": "7~12차시",
+      "pages": [
+        120,
+        133
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "evidencePages": [
+        110,
+        111
+      ],
+      "severity": "helpful",
+      "visualType": "문단 학습 제재 「플라스틱의 두 얼굴」에서 플라스틱과 ",
+      "visualDescription": "문단 학습 제재 「플라스틱의 두 얼굴」에서 플라스틱과 환경 오염 소재를 사전 배경지식으로 활용함",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "문단 짜임",
+    "중심 문장",
+    "뒷받침 문장",
+    "감동 표현"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 문단에서 짜임새가 중요한 까닭",
+      "hours": 2,
+      "pages": [
+        106,
+        109
+      ]
+    },
+    {
+      "lessonNo": "3~6",
+      "title": "짜임새 있는 문단 쓰기",
+      "hours": 4,
+      "pages": [
+        110,
+        119
+      ]
+    },
+    {
+      "lessonNo": "7~12",
+      "title": "작품을 읽고 재미나 감동 표현하기",
+      "hours": 6,
+      "pages": [
+        120,
+        133
+      ]
+    },
+    {
+      "lessonNo": "13~15",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        134,
+        139
+      ]
+    }
+  ]
+}

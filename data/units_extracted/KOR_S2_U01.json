@@ -1,0 +1,117 @@
+{
+  "id": "KOR_S2_U01",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 1,
+  "title": "1. 경험과 관련지으며 이해해요",
+  "defaultWeekStart": 19,
+  "defaultWeekEnd": 20,
+  "plannedWeekStart": 19,
+  "plannedWeekEnd": 20,
+  "totalHours": 12,
+  "standardIds": [
+    "[4국01-02]",
+    "[4국02-02]",
+    "[4국05-02]"
+  ],
+  "unitSummary": "「은행잎 편지」, 「벽 부수기」, 「나도 최고가 되고 싶어요」를 자신의 경험과 관련지어 감상하고, 「호랑이를 이긴 개미」·「분리배출을 잘하는 방법」 등에서 원인과 결과 및 중요한 내용을 간추린다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "depth": "core",
+      "lessonRange": "3~6차시",
+      "pages": [
+        36,
+        49
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "depth": "core",
+      "lessonRange": "7~9차시",
+      "pages": [
+        50,
+        59
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "depth": "supporting",
+      "lessonRange": "7~9차시",
+      "pages": [
+        50,
+        59
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "evidencePages": [
+        63
+      ],
+      "severity": "helpful",
+      "visualType": "간추리기 글 「분리배출을 잘하는 방법」이 재활용·분리배",
+      "visualDescription": "간추리기 글 「분리배출을 잘하는 방법」이 재활용·분리배출 실천을 배경 지식으로 활용함",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_TOPIC_LOCAL_CHANGE",
+      "evidencePages": [
+        56
+      ],
+      "severity": "helpful",
+      "visualType": "말하기·쓰기 제재 「우리 고장의 자랑거리」가 고장 탐색",
+      "visualDescription": "말하기·쓰기 제재 「우리 고장의 자랑거리」가 고장 탐색 경험을 전제로 함",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "경험 연결",
+    "중요한 내용 간추리기",
+    "원인과 결과",
+    "분리배출"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 경험과 관련지으며 이해하기",
+      "hours": 2,
+      "pages": [
+        32,
+        35
+      ]
+    },
+    {
+      "lessonNo": "3~6",
+      "title": "경험을 떠올리며 작품 감상하기",
+      "hours": 4,
+      "pages": [
+        36,
+        49
+      ]
+    },
+    {
+      "lessonNo": "7~9",
+      "title": "중요한 내용 간추리기",
+      "hours": 3,
+      "pages": [
+        50,
+        59
+      ]
+    },
+    {
+      "lessonNo": "10~12",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        60,
+        65
+      ]
+    }
+  ]
+}

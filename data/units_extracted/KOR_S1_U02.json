@@ -1,0 +1,82 @@
+{
+  "id": "KOR_S1_U02",
+  "subject": "국어",
+  "semester": 1,
+  "unitNumber": 2,
+  "title": "2. 분명하고 유창하게",
+  "defaultWeekStart": 4,
+  "defaultWeekEnd": 5,
+  "plannedWeekStart": 4,
+  "plannedWeekEnd": 5,
+  "totalHours": 12,
+  "standardIds": [
+    "[4국02-01]",
+    "[4국04-03]"
+  ],
+  "unitSummary": "‘누가/무엇이’와 ‘어찌하다/어떠하다/무엇이다’의 문장 짜임을 알고 바르게 읽고 쓰며, 「단오」, 「하나 둘 셋 찰칵! 김치, 치즈, 카프카」 등을 통해 글의 의미를 생각하며 소리 내어 유창하게 읽는 법을 기른다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "depth": "core",
+      "lessonRange": "3~5차시",
+      "pages": [
+        70,
+        81
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "depth": "supporting",
+      "lessonRange": "6~9차시",
+      "pages": [
+        82,
+        99
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "문장의 짜임",
+    "유창한 읽기",
+    "띄어 읽기",
+    "소리 내어 읽기"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "생각 열기: 두 사람은 어떤 상황에서 글을 읽고 있나요?",
+      "hours": 2,
+      "pages": [
+        66,
+        69
+      ]
+    },
+    {
+      "lessonNo": "3~5",
+      "title": "문장의 짜임에 따라 문장을 바르게 읽고 쓰기",
+      "hours": 3,
+      "pages": [
+        70,
+        81
+      ]
+    },
+    {
+      "lessonNo": "6~9",
+      "title": "글의 의미를 생각하며 소리 내어 읽기",
+      "hours": 4,
+      "pages": [
+        82,
+        99
+      ]
+    },
+    {
+      "lessonNo": "10~12",
+      "title": "배운 내용 실천·정리·다지기",
+      "hours": 3,
+      "pages": [
+        100,
+        105
+      ]
+    }
+  ]
+}

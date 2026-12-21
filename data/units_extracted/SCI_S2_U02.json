@@ -1,0 +1,242 @@
+{
+  "id": "SCI_S2_U02",
+  "subject": "과학",
+  "semester": 2,
+  "unitNumber": 2,
+  "title": "2. 지구와 바다",
+  "defaultWeekStart": 22,
+  "defaultWeekEnd": 26,
+  "plannedWeekStart": 22,
+  "plannedWeekEnd": 26,
+  "totalHours": 12,
+  "standardIds": [
+    "[4과06-01]",
+    "[4과06-02]",
+    "[4과06-03]"
+  ],
+  "unitSummary": "지구를 둘러싼 대기와 지구 표면(육지·바다)의 면적과 특징을 비교하고, 육지의 물과 바닷물을 가열 실험으로 비교하며 바닷가 지형(VR)·밀물과 썰물을 탐구한 뒤, 우리나라 갯벌 조사 보고서와 갯벌 보전 홍보 자료를 제작한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_EARTH_OCEAN",
+      "depth": "core",
+      "lessonRange": "1~6차시",
+      "pages": [
+        38,
+        53
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "depth": "core",
+      "lessonRange": "7~8차시",
+      "pages": [
+        54,
+        57
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_VOLUME_WEIGHT",
+      "severity": "critical",
+      "lessonRange": "5차시",
+      "evidencePages": [
+        48,
+        "실험관찰 26"
+      ],
+      "visualType": "실험 준비물 비커(100 mL) 표기 및 액체 사진",
+      "visualDescription": "교과서 48쪽과 실험관찰 26쪽 준비물에 '비커(100 mL) 두 개, 스포이트 두 개'로 mL 단위가 명시되고 같은 양의 육지의 물과 바닷물을 옮겨 담는 활동이 제시됨(수학 C_SKILL_VOLUME_WEIGHT mL/L 단위는 29~31주 지도)",
+      "studentTask": "100 mL 비커에 육지의 물과 바닷물을 담고 스포이트로 증발 접시에 같은 양만큼 옮겨 실험하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "helpful",
+      "lessonRange": "4차시",
+      "evidencePages": [
+        46,
+        "실험관찰 25"
+      ],
+      "visualType": "육지·바다 붙임딱지 개수 집계표",
+      "visualDescription": "지구본에 붙인 육지 붙임딱지와 바다 붙임딱지 개수를 번호 매겨 세어 '붙임딱지 수(개)' 표에 적고 넓이를 비교함",
+      "studentTask": "육지와 바다 붙임딱지 개수를 조사·집계해 표에 기록하고 면적 비교하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FRACTION_BASIC",
+      "severity": "helpful",
+      "lessonRange": "4차시",
+      "evidencePages": [
+        46,
+        "실험관찰 25"
+      ],
+      "visualType": "도우미 판정 기준 안내",
+      "visualDescription": "교과서 46쪽·실험관찰 25쪽 도우미에 '육지의 크기가 절반을 넘으면 육지로, 바다의 크기가 절반을 넘으면 바다로' 기준을 제시함",
+      "studentTask": "붙임딱지 영역의 절반(1/2) 기준을 적용해 육지·바다 구분하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "severity": "critical",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        54,
+        "실험관찰 33"
+      ],
+      "visualType": "갯벌 조사 보고서 빈칸 양식",
+      "visualDescription": "실험관찰 33쪽에 '조사 주제 / 조사 날짜 / 조사 장소 / 준비물 / 조사 방법 / 조사 결과 / 알게 된 점' 구조화된 조사 보고서 양식이 제시됨(과학 116쪽 작성법 참고)",
+      "studentTask": "모둠이 정한 우리나라 갯벌의 특징을 조사해 항목별 조사 보고서로 요약·작성하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PERSUASIVE_DATA",
+      "severity": "critical",
+      "lessonRange": "8차시",
+      "evidencePages": [
+        56,
+        57,
+        "실험관찰 34",
+        "실험관찰 35"
+      ],
+      "visualType": "갯벌 보전 홍보 자료 제작 안내",
+      "visualDescription": "갯벌의 생물 다양성·가치·관리 방법을 근거로 사람들을 설득·홍보하는 자료를 제작·전시하도록 요구함(국어 C_SKILL_PERSUASIVE_DATA는 33~34주 지도)",
+      "studentTask": "조사한 갯벌의 가치와 보전 방법을 근거로 설득력 있는 홍보 자료 만들기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "3, 6, 8차시",
+      "evidencePages": [
+        44,
+        50,
+        51,
+        57,
+        "실험관찰 24",
+        "실험관찰 28"
+      ],
+      "visualType": "위성 영상·VR 검색 및 공유 플랫폼 활동",
+      "visualDescription": "스마트 기기로 위성 영상과 사이언스올 바닷가 지형 VR 영상을 검색하고, 홍보 자료를 공유 플랫폼에 올려 온라인 공유함",
+      "studentTask": "적절한 검색어로 위성·VR 자료를 찾고 홍보 자료를 온라인에 공유하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "helpful",
+      "lessonRange": "3, 6차시",
+      "evidencePages": [
+        44,
+        51,
+        "실험관찰 24",
+        "실험관찰 29"
+      ],
+      "visualType": "공유 플랫폼 댓글 활동",
+      "visualDescription": "공유 플랫폼에 올린 친구 자료에 댓글로 의견을 주고받음",
+      "studentTask": "공유 플랫폼 댓글 예절을 지키며 친구 조사 결과에 반응하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "helpful",
+      "lessonRange": "8차시",
+      "evidencePages": [
+        56,
+        "실험관찰 34"
+      ],
+      "visualType": "모둠 역할 분담 토의",
+      "visualDescription": "교과서 56쪽에 '충분한 토의를 통해 역할을 나누고' 안내와 함께 갯벌 홍보 기획 토의가 제시됨",
+      "studentTask": "친구 의견을 존중하며 토의로 홍보 자료 내용과 역할 정하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "지구의 대기",
+    "육지와 바다 면적",
+    "바닷물 증발(100 mL 비커)",
+    "바닷가 지형(VR)·밀물썰물",
+    "갯벌 보전 홍보"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 (우주에서 본 지구)",
+      "hours": 1,
+      "pages": [
+        38,
+        41
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "지구를 둘러싼 기체, 대기",
+      "hours": 1,
+      "pages": [
+        42,
+        43
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "구석구석 지구 표면을 탐험하라! (위성 영상)",
+      "hours": 1,
+      "pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "육지와 바다 중 어디가 더 넓을까? (지구본 면적 비교)",
+      "hours": 1,
+      "pages": [
+        46,
+        47
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "바닷물은 육지의 물과 어떻게 다를까? (가열 실험)",
+      "hours": 1,
+      "pages": [
+        48,
+        49
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "바닷가에는 어떤 지형이 있을까? (VR) / 밀물과 썰물",
+      "hours": 2,
+      "pages": [
+        50,
+        53
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "살아 숨 쉬는 자연의 보물 창고, 갯벌 (조사 보고서)",
+      "hours": 1,
+      "pages": [
+        54,
+        55
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "소중한 갯벌을 지켜라! (보전 홍보 자료 제작)",
+      "hours": 2,
+      "pages": [
+        56,
+        57
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "단원 정리 및 스스로 확인하기",
+      "hours": 2,
+      "pages": [
+        58,
+        61
+      ]
+    }
+  ]
+}

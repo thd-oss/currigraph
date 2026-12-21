@@ -1,0 +1,163 @@
+{
+  "id": "MOR_S1_U04",
+  "subject": "도덕",
+  "semester": 1,
+  "unitNumber": 4,
+  "title": "4. 인공지능 로봇 연구소에 가요!",
+  "defaultWeekStart": 13,
+  "defaultWeekEnd": 16,
+  "plannedWeekStart": 13,
+  "plannedWeekEnd": 16,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도01-01]",
+    "[4도01-03]",
+    "[4도02-01]",
+    "[4도03-02]"
+  ],
+  "unitSummary": "1~3단원 핵심 주제(나·성실·가족)를 통합한 2022 개정 인공지능 윤리 융합 프로젝트 단원으로, 나와 같은 로봇과 생명 있는 '진짜 나'의 차이를 탐구하고, 숙제·운동을 대신하는 로봇에 대한 사용 원칙 수립, 가족 행복 로봇과 내가 직접 할 일 구분, AI 로봇 장단점 판단 및 돌봄 로봇 성찰을 다룬다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_AI_ETHICS",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        54,
+        69
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_SELF_RESPECT_EMOTION",
+      "depth": "supporting",
+      "lessonRange": "1차시",
+      "pages": [
+        56,
+        59
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_DILIGENCE_TIME_MGMT",
+      "depth": "supporting",
+      "lessonRange": "2차시",
+      "pages": [
+        60,
+        61
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_FAMILY_FILIAL_BOND",
+      "depth": "supporting",
+      "lessonRange": "3차시",
+      "pages": [
+        62,
+        65
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "evidencePages": [
+        56,
+        57,
+        58,
+        60,
+        61
+      ],
+      "severity": "helpful",
+      "visualType": "자신의 장점·약점·취미 등 개인 정보를 로봇에 제공하는",
+      "visualDescription": "자신의 장점·약점·취미 등 개인 정보를 로봇에 제공하는 상황과 숙제 대필·디지털 의존 윤리를 판단하는 데 필요한 선수 역량",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "evidencePages": [
+        61,
+        66,
+        67,
+        68
+      ],
+      "severity": "helpful",
+      "visualType": "인공지능 로봇에 시키고 싶은 일/시켜서는 안 되는 일과",
+      "visualDescription": "인공지능 로봇에 시키고 싶은 일/시켜서는 안 되는 일과 로봇의 장점·단점을 근거 들어 비판적으로 판단하고 사용 원칙을 정함",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "evidencePages": [
+        59,
+        60,
+        61
+      ],
+      "severity": "helpful",
+      "visualType": "로봇이 나와 똑같이 생기거나 나의 일을 대신할 때 생길",
+      "visualDescription": "로봇이 나와 똑같이 생기거나 나의 일을 대신할 때 생길 일을 두 가지 이상 예측·상상",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        61,
+        65,
+        67
+      ],
+      "severity": "helpful",
+      "visualType": "친구들과 AI 로봇 사용 원칙 및 가족 행복 로봇 아이",
+      "visualDescription": "친구들과 AI 로봇 사용 원칙 및 가족 행복 로봇 아이디어를 나누고 인상 깊은 의견 공유",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "인공지능 윤리",
+    "융합 프로젝트",
+    "인간과 로봇의 차이",
+    "AI 사용 원칙",
+    "돌봄 로봇"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "나와 같은 인공지능 로봇 연구실",
+      "hours": 1,
+      "pages": [
+        54,
+        59
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "꿈 성장 인공지능 로봇 연구실",
+      "hours": 1,
+      "pages": [
+        60,
+        61
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "가족 행복 인공지능 로봇 연구실",
+      "hours": 1,
+      "pages": [
+        62,
+        65
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "인공지능 로봇을 올바르게 사용하려는 마음",
+      "hours": 1,
+      "pages": [
+        66,
+        69
+      ]
+    }
+  ]
+}

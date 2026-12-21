@@ -1,0 +1,129 @@
+{
+  "id": "SOC_S1_U02_1",
+  "subject": "사회",
+  "semester": 1,
+  "unitNumber": "2-1",
+  "title": "생활 속에서 만나는 시간의 흐름",
+  "defaultWeekStart": 8,
+  "defaultWeekEnd": 10,
+  "plannedWeekStart": 8,
+  "plannedWeekEnd": 10,
+  "totalHours": 9,
+  "standardIds": [
+    "[4사02-01]"
+  ],
+  "unitSummary": "일상 속 달력·일기·가족과 학교의 중요한 일을 통해 과거·현재·미래의 시간 개념을 이해하고, 사건을 시간 순서에 따라 연표로 정리하여 표현한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_TIME_FLOW",
+      "depth": "core",
+      "lessonRange": "1~9차시",
+      "pages": [
+        66,
+        95
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_TIMELINE_READ",
+      "depth": "core",
+      "lessonRange": "5~7차시",
+      "pages": [
+        81,
+        91
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "severity": "recommended",
+      "lessonRange": "2~3차시",
+      "evidencePages": [
+        74
+      ],
+      "visualType": "활동자료 6 빈 달력(159쪽)",
+      "visualDescription": "월·일·요일 칸으로 구성된 빈 달력에 기억에 남는 일을 날짜와 기간 흐름에 맞게 기록하는 활동",
+      "studentTask": "시간을 나타내는 말을 찾아 달력에 기억에 남는 일을 기록하고 순서와 기간을 말하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_LARGE_NUM_PERCENT",
+      "severity": "must",
+      "lessonRange": "4~5차시",
+      "evidencePages": [
+        81
+      ],
+      "visualType": "학교 역사 연표 및 사진 자료",
+      "visualDescription": "서울 교동 초등학교 연표(1894년·1963년·1994년·2017년)에 '재학생 5,250명' 네 자리 수 인원수가 설명 없이 제시됨",
+      "studentTask": "네 자리 수 연도와 학생 수(5,250명)를 읽고 학교가 개교 후 100주년까지 겪은 변화를 파악하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "severity": "recommended",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        91
+      ],
+      "visualType": "연표 비교 및 자기 평가표",
+      "visualDescription": "시간을 나타내는 말과 사건 순서에 따라 연표를 소개하고 알게 된 점·느낀 점을 글로 쓰는 활동",
+      "studentTask": "나와 친구의 연표를 비교하며 알게 된 점과 느낀 점을 문장으로 정리하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "과거·현재·미래",
+    "연표 만들기",
+    "학교 역사",
+    "달력 기록",
+    "인생 삼각 책",
+    "오감 연표"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 및 생활 속에서 만나는 시간의 흐름 열기",
+      "hours": 1,
+      "pages": [
+        66,
+        73
+      ]
+    },
+    {
+      "lessonNo": "2~3",
+      "title": "시간을 나타내는 말 찾기(달력에 기억에 남는 일 쓰기)",
+      "hours": 2,
+      "pages": [
+        74,
+        77
+      ]
+    },
+    {
+      "lessonNo": "4~5",
+      "title": "나와 가족, 우리 학교에 있었던 중요한 일 조사하기(서울 교동초 사례)",
+      "hours": 2,
+      "pages": [
+        78,
+        84
+      ]
+    },
+    {
+      "lessonNo": "6~7",
+      "title": "연표 만들기 및 비교·소개하기(활동자료 7·8)",
+      "hours": 2,
+      "pages": [
+        85,
+        92
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "주제 마무리(인생 삼각 책·오감 연표) 및 스스로 평가",
+      "hours": 2,
+      "pages": [
+        93,
+        95
+      ]
+    }
+  ]
+}

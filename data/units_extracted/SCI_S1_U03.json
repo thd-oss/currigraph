@@ -1,0 +1,190 @@
+{
+  "id": "SCI_S1_U03",
+  "subject": "과학",
+  "semester": 1,
+  "unitNumber": 3,
+  "title": "3. 식물의 생활",
+  "defaultWeekStart": 10,
+  "defaultWeekEnd": 13,
+  "plannedWeekStart": 10,
+  "plannedWeekEnd": 13,
+  "totalHours": 11,
+  "standardIds": [
+    "[4과03-01]",
+    "[4과03-02]",
+    "[4과03-03]"
+  ],
+  "unitSummary": "식물 잎의 특징을 관찰해 분류 기준으로 나누고, 우리 주변·물·사막·높은 산의 환경과 식물의 생김새·생활 방식을 탐구하여 나만의 식물원을 꾸미며, 연잎 등 식물의 특징을 이용한 생활용품을 설계·공유한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_CLASSIFY_CRITERIA",
+      "depth": "supporting",
+      "lessonRange": "2차시",
+      "pages": [
+        64,
+        65
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_BIOMIMICRY",
+      "depth": "core",
+      "lessonRange": "7~9차시",
+      "pages": [
+        76,
+        81
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "depth": "supporting",
+      "lessonRange": "3~6차시",
+      "pages": [
+        66,
+        75
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "helpful",
+      "lessonRange": "2차시",
+      "evidencePages": [
+        "실험관찰 36",
+        "실험관찰 37"
+      ],
+      "visualType": "식물 잎 특징 분류표",
+      "visualDescription": "잎의 손바닥 모양, 가장자리 톱니, 잎자루, 잎맥 등 특징 번호를 분류 기준에 따라 정리하는 표가 제시됨",
+      "studentTask": "잎의 특징을 기준으로 식물을 조사·분류해 표에 기록하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        76,
+        "실험관찰 47"
+      ],
+      "visualType": "공유 플랫폼 화면 사진",
+      "visualDescription": "교과서 76쪽에 태블릿 공유 플랫폼 화면(우엉·부채야자·오이 사례 게시물)이 제시되며 스마트 기기로 조사한 결과를 올려 공유하도록 요구함",
+      "studentTask": "식물의 특징을 이용한 생활용품을 스마트 기기로 조사해 공유 플랫폼에 올리기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "helpful",
+      "lessonRange": "7차시",
+      "evidencePages": [
+        76,
+        "실험관찰 47"
+      ],
+      "visualType": "학습 지킴이 말풍선 안내",
+      "visualDescription": "교과서 76쪽 왼쪽에 '댓글을 작성할 때는 바르고 고운 말을 사용해요' 말풍선이 제시되고 친구 조사 결과에 댓글을 다는 활동이 있음",
+      "studentTask": "공유 플랫폼에서 친구의 조사 결과에 바르고 고운 말로 댓글 달기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FRACTION_BASIC",
+      "severity": "helpful",
+      "lessonRange": "9차시",
+      "evidencePages": [
+        81
+      ],
+      "visualType": "읽기 자료 수치 표현",
+      "visualDescription": "교과서 81쪽 '씨앗 운반 로봇' 읽기 자료에 '10개 중 8개의 씨가 땅을 파고 들어갔습니다'처럼 전체 대비 부분 비율 표현이 등장함(수학 분수 단원은 15~17주 지도)",
+      "studentTask": "전체 10개 중 8개라는 비율 의미를 이해하며 로봇의 성능 파악하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "식물 잎 분류",
+    "서식 환경과 식물",
+    "국립생태원·메타버스",
+    "연잎·생체모방",
+    "씨앗 운반 로봇"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 열기 및 잎 특징 탐색",
+      "hours": 1,
+      "pages": [
+        60,
+        63
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "식물 탐험대, 식물을 분류하라!",
+      "hours": 1,
+      "pages": [
+        64,
+        65
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "우리 주변에는 어떤 식물이 살까?",
+      "hours": 1,
+      "pages": [
+        66,
+        67
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "물에는 어떤 식물이 살까?",
+      "hours": 1,
+      "pages": [
+        68,
+        69
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "사막이나 높은 산에는 어떤 식물이 살까?",
+      "hours": 1,
+      "pages": [
+        70,
+        71
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "우리가 만든 식물원에 놀러 오세요 및 생태원(메타버스)",
+      "hours": 2,
+      "pages": [
+        72,
+        75
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "식물의 특징을 이용한 생활용품을 찾아라!",
+      "hours": 1,
+      "pages": [
+        76,
+        77
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "식물의 특징을 이용한 생활용품 설계하기",
+      "hours": 1,
+      "pages": [
+        78,
+        79
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "생각을 넓혀요 (씨앗 운반 로봇) 및 단원 정리",
+      "hours": 2,
+      "pages": [
+        80,
+        83
+      ]
+    }
+  ]
+}

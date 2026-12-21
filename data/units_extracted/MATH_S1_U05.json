@@ -1,0 +1,155 @@
+{
+  "id": "MATH_S1_U05",
+  "subject": "수학",
+  "semester": 1,
+  "unitNumber": 5,
+  "title": "길이와 시간",
+  "defaultWeekStart": 12,
+  "defaultWeekEnd": 14,
+  "plannedWeekStart": 12,
+  "plannedWeekEnd": 14,
+  "totalHours": 12,
+  "standardIds": [
+    "[4수03-13]",
+    "[4수03-14]",
+    "[4수03-15]",
+    "[4수03-16]"
+  ],
+  "unitSummary": "1 cm=10 mm, 1 km=1000 m 길이 단위와 1분=60초 시간 단위를 이해하여 길이와 시각을 어림·측정하고, 시간의 덧셈·뺄셈 및 우리 동네 안내 지도 직선거리 프로젝트를 수행한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_LENGTH_MM_KM",
+      "depth": "core",
+      "lessonRange": "2~5차시, 12차시",
+      "pages": [
+        100,
+        107,
+        120,
+        121
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "depth": "core",
+      "lessonRange": "6~8차시",
+      "pages": [
+        108,
+        113
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_ADD_SUB_3DIGIT",
+      "severity": "helpful",
+      "lessonRange": "7~8차시",
+      "evidencePages": [
+        110,
+        112
+      ],
+      "visualType": "시간의 덧셈·뺄셈 세로셈",
+      "visualDescription": "9시 10분 20초 + 2분 30초, 1시 33분 20초 - 2분 10초와 같이 단위별 자리 맞추어 세로로 더하고 빼는 계산",
+      "studentTask": "시·분·초 자리를 맞추어 받아올림·받아내림이 있는 시간의 덧셈과 뺄셈 계산하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "mm·km",
+    "거리 어림",
+    "초 단위 시각",
+    "시간의 덧셈·뺄셈",
+    "우리 동네 지도"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (어린이 공원에 가요)",
+      "hours": 1,
+      "pages": [
+        98,
+        99
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "cm보다 작은 단위를 어떻게 나타내면 좋을까요 (mm)",
+      "hours": 1,
+      "pages": [
+        100,
+        101
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "m보다 큰 단위를 어떻게 나타내면 좋을까요 (km)",
+      "hours": 1,
+      "pages": [
+        102,
+        103
+      ]
+    },
+    {
+      "lessonNo": "4~5",
+      "title": "길이를 어떻게 어림하고 잴까요",
+      "hours": 2,
+      "pages": [
+        104,
+        107
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "분보다 작은 단위는 무엇일까요 (초)",
+      "hours": 1,
+      "pages": [
+        108,
+        109
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "시간의 덧셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        110,
+        111
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "시간의 뺄셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        112,
+        113
+      ]
+    },
+    {
+      "lessonNo": "9~10",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        114,
+        117
+      ]
+    },
+    {
+      "lessonNo": "11",
+      "title": "놀이 및 게임 (놀이하며 시간 재기)",
+      "hours": 1,
+      "pages": [
+        118,
+        119
+      ]
+    },
+    {
+      "lessonNo": "12",
+      "title": "프로젝트 (우리 동네 안내 지도 만들기)",
+      "hours": 1,
+      "pages": [
+        120,
+        121
+      ]
+    }
+  ]
+}

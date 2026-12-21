@@ -1,0 +1,143 @@
+{
+  "id": "MATH_S2_U04",
+  "subject": "수학",
+  "semester": 2,
+  "unitNumber": 4,
+  "title": "분수",
+  "defaultWeekStart": 26,
+  "defaultWeekEnd": 28,
+  "plannedWeekStart": 26,
+  "plannedWeekEnd": 28,
+  "totalHours": 12,
+  "standardIds": [
+    "[4수01-09]",
+    "[4수01-10]",
+    "[4수01-11]"
+  ],
+  "unitSummary": "직업 체험 상황을 소재로 이산량과 길이에서 분수로 나타내기·분수만큼 알기를 익히고, 진분수·가분수·대분수의 뜻과 상호 변환 및 분모가 같은 분수의 크기 비교를 학습한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_FRACTION_TYPES",
+      "depth": "core",
+      "lessonRange": "2~7차시",
+      "pages": [
+        82,
+        95
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_FRACTION_BASIC",
+      "severity": "critical",
+      "lessonRange": "1~7차시",
+      "evidencePages": [
+        80,
+        92
+      ],
+      "visualType": "선수학습 확인 문제",
+      "visualDescription": "단원 도입 떠올려 보기(분자·분모, 단위분수, 3/5 그림 표현, 4/7<6/7 크기 비교)",
+      "studentTask": "3-1에서 배운 분자·분모·단위분수 개념을 바탕으로 이산량 분수 및 진분수·가분수·대분수를 이해하고 비교하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "이산량 분수",
+    "진분수",
+    "가분수",
+    "대분수",
+    "분수 크기 비교"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (직업 체험을 해요)",
+      "hours": 1,
+      "pages": [
+        80,
+        81
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "전체의 얼마인지 분수로 어떻게 나타낼까요",
+      "hours": 2,
+      "pages": [
+        82,
+        84
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "분수만큼은 얼마인지 어떻게 알까요 (1)",
+      "hours": 1,
+      "pages": [
+        85,
+        87
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "분수만큼은 얼마인지 어떻게 알까요 (2)",
+      "hours": 1,
+      "pages": [
+        88,
+        89
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "진분수와 가분수는 무엇일까요",
+      "hours": 1,
+      "pages": [
+        90,
+        91
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "대분수는 무엇일까요",
+      "hours": 1,
+      "pages": [
+        92,
+        93
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "분모가 같은 분수의 크기를 어떻게 비교할까요",
+      "hours": 1,
+      "pages": [
+        94,
+        95
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        96,
+        99
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "분수 신문 만들기",
+      "hours": 1,
+      "pages": [
+        100,
+        101
+      ]
+    },
+    {
+      "lessonNo": "11",
+      "title": "재료를 얼마나 사용했는지 알아보기",
+      "hours": 1,
+      "pages": [
+        102,
+        103
+      ]
+    }
+  ]
+}

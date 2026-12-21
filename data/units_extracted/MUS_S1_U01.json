@@ -1,0 +1,229 @@
+{
+  "id": "MUS_S1_U01",
+  "subject": "음악",
+  "semester": 1,
+  "unitNumber": 1,
+  "title": "1. 귀 기울여 들어요",
+  "defaultWeekStart": 1,
+  "defaultWeekEnd": 8,
+  "plannedWeekStart": 1,
+  "plannedWeekEnd": 8,
+  "totalHours": 16,
+  "standardIds": [
+    "[4음01-01]",
+    "[4음01-02]",
+    "[4음01-03]",
+    "[4음01-04]",
+    "[4음02-01]",
+    "[4음02-03]",
+    "[4음03-01]",
+    "[4음03-02]",
+    "[4음03-04]"
+  ],
+  "unitSummary": "새 학년 첫 만남을 주제로 박자(3/4·4/4), 음표·쉼표와 리듬꼴, 자진모리장단 기본박, 일할 때 부르는 노래의 쓰임을 익힌다. '올챙이와 개구리'로 개구리의 한살이를 악기 소리로 표현·발표하고, '바디네리' 그림 악보 감상 및 리듬 카드 창작·동영상 공유 활동을 수행한다.",
+  "curriculumEditionCheck": {
+    "edition": "2022 개정 교육과정 (국가교육위원회 고시 제2024-3호)",
+    "legacyMixDetected": false,
+    "evidence": "연주·감상·창작 3영역 배지 체계, QR 음원 연계, 디지털 촬영·공유 활동 반영; 구 교육과정 용어(문화재·생활화 등) 미검출"
+  },
+  "sourcePdf": "[음악]3_1_교과서.pdf",
+  "pageRange": [
+    6,
+    23
+  ],
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MUS_BEAT_RHYTHM",
+      "depth": "core",
+      "lessonRange": "2차시, 9차시",
+      "pages": [
+        8,
+        9,
+        22,
+        23
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_JANGDAN_FOLK",
+      "depth": "core",
+      "lessonRange": "3차시, 5차시, 7차시",
+      "pages": [
+        10,
+        11,
+        14,
+        15,
+        18,
+        19
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_MUS_SOUND_INSTRUMENT",
+      "depth": "support",
+      "lessonRange": "4차시, 6차시",
+      "pages": [
+        12,
+        13,
+        16,
+        17
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_TOPIC_LIFE_CYCLE",
+      "severity": "helpful",
+      "lessonRange": "6차시",
+      "evidencePages": [
+        16,
+        17
+      ],
+      "visualType": "순환 과정 그림과 이야기 쓰기 활동",
+      "visualDescription": "p.17에 연못 속 개구리 알 → 올챙이 → 뒷다리·앞다리 나온 올챙이 → 개구리로 이어지는 화살표 순환 그림과 악기 붙임딱지·이야기 칸이 제시됨",
+      "studentTask": "개구리의 한살이 단계를 이야기로 쓰고 알·올챙이·개구리 모습에 어울리는 악기 소리를 탐색해 연주하며 발표하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "severity": "helpful",
+      "lessonRange": "4차시, 6차시, 7차시",
+      "evidencePages": [
+        12,
+        13,
+        16,
+        17,
+        19
+      ],
+      "visualType": "흉내 내는 말(의성어·의태어) 말풍선 및 가사 표현",
+      "visualDescription": "p.17 그림 속 '다닥다닥', '꼬물꼬물', '쑥—', '팔딱팔딱' 흉내 내는 말 시각 강조 및 p.12~13 노랫말에 어울리는 소리·반주 활동",
+      "studentTask": "흉내 내는 말과 감각적 느낌을 살려 노랫말의 의미를 노래·물체·악기 소리 및 신체로 표현하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FRACTION_BASIC",
+      "severity": "helpful",
+      "lessonRange": "2차시, 9차시",
+      "evidencePages": [
+        9,
+        22,
+        23
+      ],
+      "visualType": "박자표(3/4·4/4) 및 음표·쉼표 길이 표기",
+      "visualDescription": "p.9에 3/4박자 세로 분수형 표기와 '3박씩 모여' 그림, p.22~23에 4/4박자 및 온·2분·4분·8분 음표·쉼표의 길이 분할 관계 제시",
+      "studentTask": "분수 형태 박자표의 의미를 직관적으로 읽고 음표·쉼표의 상대적 길이에 맞추어 리듬을 걷거나 배열하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "helpful",
+      "lessonRange": "9차시",
+      "evidencePages": [
+        23
+      ],
+      "visualType": "디지털 촬영·공유 지시문",
+      "visualDescription": "p.23 창작 활동 2의 4단계에 '동영상으로 촬영하고 공유해요.'가 별도 촬영·공유 절차 설명 없이 제시됨",
+      "studentTask": "직접 만든 리듬꼴에 맞추어 걸은 활동을 동영상으로 촬영하고 친구들과 공유하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "새 친구",
+    "박자(3/4·4/4)",
+    "자진모리장단",
+    "일노래",
+    "개구리의 한살이",
+    "그림 악보",
+    "리듬꼴"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 및 감상: 토토의 즐거운 하루 (시즈코 모리)",
+      "hours": 1,
+      "pages": [
+        6,
+        7
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "내 친구 이름 (이창희 작사·백창우 작곡, 3/4박자·신체 표현)",
+      "hours": 2,
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "어깨동무 (전래동요, 자진모리장단 기본박·주는소리·받는소리)",
+      "hours": 2,
+      "pages": [
+        10,
+        11
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "모두 다 꽃이야 (류형선 작사·작곡, 물체·악기 연주·목소리 반주)",
+      "hours": 2,
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "감상: 다 함께 어여차 (집터 다지는 소리·모찌는 소리·그물 당기는 소리)",
+      "hours": 1,
+      "pages": [
+        14,
+        15
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "올챙이와 개구리 (윤현진 작사·작곡, 개구리의 한살이 악기 표현)",
+      "hours": 2,
+      "pages": [
+        16,
+        17
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "나는 누구일까요 (하마 하마 춤춰라·거무야 거무야·개똥아 내려라)",
+      "hours": 2,
+      "pages": [
+        18,
+        19
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "감상: 바디네리 (바흐, 그림 악보 따라 그리기·일정한 박 신체 표현)",
+      "hours": 1,
+      "pages": [
+        20,
+        21
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "창작: 리듬으로 놀아요 (음표·쉼표, 4/4박자 리듬꼴 만들기)",
+      "hours": 2,
+      "pages": [
+        22,
+        23
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "마무리 (음 길이 표현·생활 속 노래 실천·동작 만들기)",
+      "hours": 1,
+      "pages": [
+        23,
+        23
+      ]
+    }
+  ]
+}

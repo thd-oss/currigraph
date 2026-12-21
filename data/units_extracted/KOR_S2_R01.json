@@ -1,0 +1,74 @@
+{
+  "id": "KOR_S2_R01",
+  "subject": "국어",
+  "semester": 2,
+  "unitNumber": 0,
+  "title": "독서 단원: 계획대로 차근차근 읽어요",
+  "defaultWeekStart": 18,
+  "defaultWeekEnd": 18,
+  "plannedWeekStart": 18,
+  "plannedWeekEnd": 18,
+  "totalHours": 6,
+  "standardIds": [
+    "[4국02-02]",
+    "[4국02-06]",
+    "[4국05-05]"
+  ],
+  "unitSummary": "읽을 책을 정해 독서 계획을 세우고 『도시에서 만난 야생 동물 이야기』 등 책을 계획대로 읽으며, 각 장의 중심 내용을 찾고 그에 대한 의견을 나누는 2022 개정 3-2가 독서 단원이다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_STORY_ANALYSIS",
+      "depth": "core",
+      "lessonRange": "1~6차시",
+      "pages": [
+        6,
+        31
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "depth": "supporting",
+      "lessonRange": "3~6차시",
+      "pages": [
+        16,
+        31
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "독서 계획",
+    "중심 내용",
+    "의견 말하기",
+    "독서 습관"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "독서 준비: 읽을 책을 정하고 독서 계획 세우기",
+      "hours": 2,
+      "pages": [
+        6,
+        15
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "독서: 중심 내용을 찾으며 독서 계획 실천하기",
+      "hours": 2,
+      "pages": [
+        16,
+        19
+      ]
+    },
+    {
+      "lessonNo": "5~6",
+      "title": "독서 후: 중심 내용 찾기, 선택 활동, 정리하기",
+      "hours": 2,
+      "pages": [
+        20,
+        31
+      ]
+    }
+  ]
+}

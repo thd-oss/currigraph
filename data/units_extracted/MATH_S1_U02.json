@@ -1,0 +1,138 @@
+{
+  "id": "MATH_S1_U02",
+  "subject": "수학",
+  "semester": 1,
+  "unitNumber": 2,
+  "title": "평면도형",
+  "defaultWeekStart": 4,
+  "defaultWeekEnd": 6,
+  "plannedWeekStart": 4,
+  "plannedWeekEnd": 6,
+  "totalHours": 13,
+  "standardIds": [
+    "[4수03-01]",
+    "[4수03-02]",
+    "[4수03-09]",
+    "[4수03-10]"
+  ],
+  "unitSummary": "선분·직선·반직선을 구별하고 각과 직각의 개념을 종이접기·삼각자로 익힌 뒤, 직각을 기준으로 직각삼각형·직사각형·정사각형의 성질을 탐구한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_LINE_SHAPES",
+      "depth": "core",
+      "lessonRange": "2~4차시, 6~8차시",
+      "pages": [
+        36,
+        49
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_RIGHT_ANGLE_DIR",
+      "depth": "core",
+      "lessonRange": "5~8차시",
+      "pages": [
+        42,
+        49
+      ]
+    }
+  ],
+  "requiresConcepts": [],
+  "themeKeywords": [
+    "선분·직선·반직선",
+    "직각",
+    "직각삼각형",
+    "직사각형·정사각형"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (학교에 가요)",
+      "hours": 1,
+      "pages": [
+        34,
+        35
+      ]
+    },
+    {
+      "lessonNo": "2~3",
+      "title": "선분, 직선, 반직선은 무엇일까요",
+      "hours": 2,
+      "pages": [
+        36,
+        39
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "각은 무엇일까요",
+      "hours": 1,
+      "pages": [
+        40,
+        41
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "직각은 무엇일까요",
+      "hours": 1,
+      "pages": [
+        42,
+        43
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "직각삼각형은 무엇일까요",
+      "hours": 1,
+      "pages": [
+        44,
+        45
+      ]
+    },
+    {
+      "lessonNo": "7",
+      "title": "직사각형은 무엇일까요",
+      "hours": 1,
+      "pages": [
+        46,
+        47
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "정사각형은 무엇일까요",
+      "hours": 1,
+      "pages": [
+        48,
+        49
+      ]
+    },
+    {
+      "lessonNo": "9~10",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        50,
+        53
+      ]
+    },
+    {
+      "lessonNo": "11~12",
+      "title": "놀이 및 게임 (평면도형 놀이)",
+      "hours": 2,
+      "pages": [
+        54,
+        57
+      ]
+    },
+    {
+      "lessonNo": "13",
+      "title": "크고 작은 평면도형 모두 찾기 (전통 문살)",
+      "hours": 1,
+      "pages": [
+        58,
+        59
+      ]
+    }
+  ]
+}

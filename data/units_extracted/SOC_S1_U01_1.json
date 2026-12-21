@@ -1,0 +1,156 @@
+{
+  "id": "SOC_S1_U01_1",
+  "subject": "사회",
+  "semester": 1,
+  "unitNumber": "1-1",
+  "title": "우리가 사는 곳의 여러 장소",
+  "defaultWeekStart": 1,
+  "defaultWeekEnd": 4,
+  "plannedWeekStart": 1,
+  "plannedWeekEnd": 4,
+  "totalHours": 11,
+  "standardIds": [
+    "[4사01-01]"
+  ],
+  "unitSummary": "주변 여러 장소의 의미와 이용 경험을 다양한 작품(그림·접는 책·신문·그림일기·입체 모형)으로 표현하고, 서로 다른 생각과 느낌을 존중하는 태도를 기른다. (시흥 지역화 연계: 시흥갯골생태공원·시흥갯골축제에서의 경험 나누기 및 지역 주요 지명 하우고개·은행동·연성·월곶·매화·물왕 탐색)",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_PLACE_SENSE",
+      "depth": "core",
+      "lessonRange": "1~11차시",
+      "pages": [
+        6,
+        35
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_RIGHT_ANGLE_DIR",
+      "severity": "recommended",
+      "lessonRange": "1차시",
+      "evidencePages": [
+        8,
+        9
+      ],
+      "visualType": "마을 조감도 삽화 및 단서 카드",
+      "visualDescription": "사거리·우체국 맞은편·병원 방향으로 쭉 걸어가기·횡단보도 건너기 등 공간·방향 단서가 포함된 마을 그림에서 삼백 나무 위치 찾기",
+      "studentTask": "사람들의 위치·방향 설명 카드 4장과 마을 그림을 대조하여 조건에 모두 일치하는 삼백 나무 위치를 찾아 ○표 하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "recommended",
+      "lessonRange": "3~4차시",
+      "evidencePages": [
+        16,
+        17,
+        28
+      ],
+      "visualType": "항목 분류 표",
+      "visualDescription": "장소명·좋아하는 정도·집에서 걸어가는 시간(10분 안에/넘게)·주간 이용 횟수(한두 번/세 번 넘게) 정리 표 및 모둠 작품 공통점·차이점 비교 표",
+      "studentTask": "자신이 자주 가는 장소를 떠올려 기준별 표에 체크하고, 모둠 친구가 소개한 장소 작품과의 공통점·차이점을 표에 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "severity": "optional",
+      "lessonRange": "3~4차시",
+      "evidencePages": [
+        16
+      ],
+      "visualType": "분류 표(소요 시간 기준)",
+      "visualDescription": "집에서 걸어가면 걸리는 시간을 '10분 안에', '10분 넘게' 기준으로 구분하는 활동 표",
+      "studentTask": "주변 장소까지의 도보 소요 시간을 어림하여 기준에 맞게 체크하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "must",
+      "lessonRange": "9차시",
+      "evidencePages": [
+        30
+      ],
+      "visualType": "디지털 공유 게시판(공유 애플리케이션) 화면",
+      "visualDescription": "학급 간 작품 사진을 찍어 온라인 공유 애플리케이션에 반·작품 제목·이름(가명 표기)을 입력해 게시하고 댓글로 감상을 남기는 활동",
+      "studentTask": "다른 반 친구들과 공유할 작품 사진을 올리고 예의를 지켜 댓글 감상 남기기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "recommended",
+      "lessonRange": "9차시",
+      "evidencePages": [
+        30
+      ],
+      "visualType": "디지털+ 공유 플랫폼 활동",
+      "visualDescription": "작품 사진 촬영 → 공유 누리집/앱 선택 → 제목·정보 입력 → 게시 및 댓글 소통 절차 안내",
+      "studentTask": "디지털 공유 애플리케이션을 활용해 내가 표현한 여러 장소 작품을 발표·공유하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "장소 경험",
+    "장소감 존중",
+    "시흥갯골생태공원",
+    "시흥갯골축제",
+    "공유 애플리케이션",
+    "입체 모형"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입: 삼백 나무가 있는 장소 찾기",
+      "hours": 1,
+      "pages": [
+        6,
+        11
+      ]
+    },
+    {
+      "lessonNo": "2~3",
+      "title": "장소에 대해 알아볼까요 / 우리가 사는 곳의 여러 장소 살펴보기",
+      "hours": 2,
+      "pages": [
+        12,
+        17
+      ]
+    },
+    {
+      "lessonNo": "4~5",
+      "title": "우리가 사는 곳에 있는 여러 장소에서의 경험 이야기하기(장소 카드)",
+      "hours": 2,
+      "pages": [
+        18,
+        22
+      ]
+    },
+    {
+      "lessonNo": "6~7",
+      "title": "우리가 사는 곳에 있는 여러 장소 표현하기",
+      "hours": 2,
+      "pages": [
+        23,
+        27
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "여러 장소 소개하기 / 디지털+ 공유 애플리케이션으로 알리기",
+      "hours": 2,
+      "pages": [
+        28,
+        30
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "주제 마무리: 그림일기 발표·입체 모형 만들기 및 스스로 평가",
+      "hours": 2,
+      "pages": [
+        31,
+        35
+      ]
+    }
+  ]
+}

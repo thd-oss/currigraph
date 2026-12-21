@@ -1,0 +1,122 @@
+{
+  "id": "SOC_S2_U02_1",
+  "subject": "사회",
+  "semester": 2,
+  "unitNumber": "2-1",
+  "title": "옛날과 오늘날의 풍습",
+  "defaultWeekStart": 25,
+  "defaultWeekEnd": 28,
+  "plannedWeekStart": 25,
+  "plannedWeekEnd": 28,
+  "totalHours": 11,
+  "standardIds": [
+    "[4사04-01]"
+  ],
+  "unitSummary": "결혼 풍습, 두레·품앗이 등 일상생활 속 풍습과 설날·정월 대보름·단오·추석 등 세시 풍속의 의미를 알고 오늘날과 비교하여 변화상을 파악한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_CUSTOMS",
+      "depth": "core",
+      "lessonRange": "1~11차시",
+      "pages": [
+        60,
+        93
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "must",
+      "lessonRange": "4~7차시",
+      "evidencePages": [
+        73,
+        80
+      ],
+      "visualType": "옛날·오늘날 비교 표 및 풍습·까닭 표",
+      "visualDescription": "장소·입는 옷·주고받는 물건 기준의 결혼 풍습 비교 표(73쪽)와 경험하고 싶은 추석 풍습·까닭 표(80쪽)",
+      "studentTask": "옛날과 오늘날 결혼 풍습의 다른 점·비슷한 점을 표에 정리하고 추석 풍습의 까닭을 기록하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIMELINE_READ",
+      "severity": "recommended",
+      "lessonRange": "4차시",
+      "evidencePages": [
+        73
+      ],
+      "visualType": "혼례 절차 순서도(3→4단계 화살표)",
+      "visualDescription": "옛날 혼례와 오늘날 결혼식 순서를 화살표로 이어 변화상을 비교하는 시각 자료",
+      "studentTask": "시간 순서 화살표를 따라 옛날과 오늘날 결혼 절차의 공통점과 차이점 파악하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_TIME_SEC_CALC",
+      "severity": "optional",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        77,
+        80
+      ],
+      "visualType": "음력 날짜 개념 안내",
+      "visualDescription": "설날(음력 1월 1일), 추석(음력 8월 15일) 등 달의 공전 주기에 따른 음력 날짜와 오늘날 양력 달력 비교",
+      "studentTask": "음력의 뜻을 읽고 계절과 명절 시기의 관계 이해하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "풍습",
+    "두레와 품앗이",
+    "결혼 풍습 비교",
+    "세시 풍속",
+    "설날과 추석",
+    "전통 놀이"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입: 추석맞이 행사장 이벤트 당첨 학생 찾기",
+      "hours": 1,
+      "pages": [
+        60,
+        65
+      ]
+    },
+    {
+      "lessonNo": "2~4",
+      "title": "옛날과 오늘날의 일상생활 속 풍습(두레·품앗이·결혼 풍습 비교)",
+      "hours": 3,
+      "pages": [
+        66,
+        75
+      ]
+    },
+    {
+      "lessonNo": "5~7",
+      "title": "옛날의 세시 풍속 알아보기(설날·정월 대보름·단오·추석)",
+      "hours": 3,
+      "pages": [
+        76,
+        84
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "오늘날의 세시 풍속 비교 및 복주머니·전통 놀이 체험",
+      "hours": 2,
+      "pages": [
+        85,
+        90
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "주제 마무리 및 스스로 평가",
+      "hours": 2,
+      "pages": [
+        91,
+        93
+      ]
+    }
+  ]
+}

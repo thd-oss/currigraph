@@ -1,0 +1,133 @@
+{
+  "id": "SOC_S1_U02_2",
+  "subject": "사회",
+  "semester": 1,
+  "unitNumber": "2-2",
+  "title": "주변에서 만나는 과거의 모습",
+  "defaultWeekStart": 11,
+  "defaultWeekEnd": 14,
+  "plannedWeekStart": 11,
+  "plannedWeekEnd": 14,
+  "totalHours": 11,
+  "standardIds": [
+    "[4사02-02]"
+  ],
+  "unitSummary": "오래된 물건(맷돌·타자기 등), 건축물, 과거 신문 기사, 방송 다큐멘터리 속 증언 등을 통해 과거 사람들의 생활 모습을 짐작하는 방법을 익힌다. (시흥 지역화 연계: 시흥 조상들이 자연 속에서 여유를 즐기고 바닷가에서 조개를 먹었으며 뛰어난 도자기 제작 기술과 장례 존경 문화를 지녔던 과거 흔적 탐색)",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_HISTORICAL_EVIDENCE",
+      "depth": "core",
+      "lessonRange": "1~11차시",
+      "pages": [
+        96,
+        119
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "must",
+      "lessonRange": "2~6차시",
+      "evidencePages": [
+        98,
+        107
+      ],
+      "visualType": "과거 신문 기사 및 방송 다큐멘터리 재구성 자료",
+      "visualDescription": "1983년 신문 기사(조선일보, 1983. 12. 23.)와 극장 화가 인터뷰(한국 방송 공사, 「극장 간판 나의 인생」) 하단에 매체 출처·날짜 표기",
+      "studentTask": "신문 기사가 만들어진 시기와 출처를 확인하고, 과거 어린이의 생각과 극장 화가의 증언 내용을 사실적으로 추출하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_LARGE_NUM_PERCENT",
+      "severity": "must",
+      "lessonRange": "2~3차시",
+      "evidencePages": [
+        98
+      ],
+      "visualType": "과거 신문 기사 본문",
+      "visualDescription": "'국민학교 어린이 6천5백95명을 대상으로 설문 조사'처럼 네 자리 수와 한자어 혼용 수 표기가 설명 없이 등장",
+      "studentTask": "1983년 신문 기사를 읽고 설문 대상 수와 장래 직업 순위 내용을 파악하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "recommended",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        107
+      ],
+      "visualType": "방송 인터뷰 질문·답변 만화",
+      "visualDescription": "질문자가 어른(극장 화가)에게 '~되셨나요?', '~많이 왔나요?' 높임 표현으로 묻고 증언을 듣는 면담 구성",
+      "studentTask": "증언 인터뷰에서 시간 배경과 과거 생활 모습을 찾아 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "severity": "recommended",
+      "lessonRange": "2~3차시",
+      "evidencePages": [
+        98
+      ],
+      "visualType": "신문 기사 제목 빈칸 활동",
+      "visualDescription": "본문 전체(존경하는 인물·장래 직업·가 보고 싶은 곳 설문 결과)를 요약하여 어울리는 제목을 짓는 문해 활동",
+      "studentTask": "과거 신문 기사의 핵심 내용을 파악하고 어울리는 제목을 직접 써 넣기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "오래된 물건",
+    "신문 기사",
+    "증언과 면담",
+    "출처 확인",
+    "타임캡슐",
+    "시흥 과거 흔적"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "주변의 오래된 물건·건축물과 자료 살펴보기",
+      "hours": 2,
+      "pages": [
+        96,
+        99
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "어른들의 추억 속 물건(맷돌·타자기·카세트테이프·머리 인두)과 쓰임",
+      "hours": 2,
+      "pages": [
+        100,
+        102
+      ]
+    },
+    {
+      "lessonNo": "5~6",
+      "title": "나의 애장품과 사진·신문 기사·증언으로 과거 짐작하기",
+      "hours": 2,
+      "pages": [
+        103,
+        108
+      ]
+    },
+    {
+      "lessonNo": "7~9",
+      "title": "우리 주변 과거 자료 조사·정리하기",
+      "hours": 3,
+      "pages": [
+        109,
+        114
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "주제 마무리(나만의 타임캡슐 만들기·사다리 놀이)",
+      "hours": 2,
+      "pages": [
+        115,
+        119
+      ]
+    }
+  ]
+}

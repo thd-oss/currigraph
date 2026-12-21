@@ -1,0 +1,174 @@
+{
+  "id": "MATH_S1_U06",
+  "subject": "수학",
+  "semester": 1,
+  "unitNumber": 6,
+  "title": "분수와 소수",
+  "defaultWeekStart": 15,
+  "defaultWeekEnd": 17,
+  "plannedWeekStart": 15,
+  "plannedWeekEnd": 17,
+  "totalHours": 14,
+  "standardIds": [
+    "[4수01-09]",
+    "[4수01-10]",
+    "[4수01-11]",
+    "[4수01-12]",
+    "[4수01-14]"
+  ],
+  "unitSummary": "똑같이 나누기 활동을 통해 분수와 단위분수의 개념·크기 비교를 익히고, 1 cm=10 mm와 분모가 10인 진분수를 연결하여 소수 한 자리 수의 읽고 쓰기와 크기 비교를 학습한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_FRACTION_BASIC",
+      "depth": "core",
+      "lessonRange": "2~6차시",
+      "pages": [
+        124,
+        133
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_DECIMAL_TENTH",
+      "depth": "core",
+      "lessonRange": "7~10차시",
+      "pages": [
+        134,
+        141
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_LENGTH_MM_KM",
+      "severity": "critical",
+      "lessonRange": "7~9차시, 11차시",
+      "evidencePages": [
+        122,
+        134,
+        138,
+        142
+      ],
+      "visualType": "mm 눈금 자·단위 환산",
+      "visualDescription": "단원 도입 떠올려 보기(1 cm=10 mm, 3 cm 2 mm=32 mm), p.138 나뭇잎 길이(7 cm보다 몇 mm 더 긴가), p.142 지우개 길이 52 mm를 cm 소수로 바꾸기 문제",
+      "studentTask": "1 cm=10 mm 관계를 활용해 자로 잰 길이(mm)를 소수 한 자리 수(cm)로 변환하여 표현하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "분수",
+    "단위분수",
+    "소수 한 자리 수",
+    "크기 비교",
+    "국기 분수"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (체험 학습을 다녀왔어요)",
+      "hours": 1,
+      "pages": [
+        122,
+        123
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "하나를 똑같이 나누려면 어떻게 해야 할까요",
+      "hours": 1,
+      "pages": [
+        124,
+        125
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "분수를 알아볼까요 (1)",
+      "hours": 1,
+      "pages": [
+        126,
+        127
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "분수를 알아볼까요 (2)",
+      "hours": 1,
+      "pages": [
+        128,
+        129
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "단위분수의 크기를 어떻게 비교할까요",
+      "hours": 1,
+      "pages": [
+        130,
+        131
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "분모가 같은 분수의 크기를 어떻게 비교할까요",
+      "hours": 1,
+      "pages": [
+        132,
+        133
+      ]
+    },
+    {
+      "lessonNo": "7~8",
+      "title": "소수를 알아볼까요 (1)",
+      "hours": 2,
+      "pages": [
+        134,
+        137
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "소수를 알아볼까요 (2)",
+      "hours": 1,
+      "pages": [
+        138,
+        139
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "소수의 크기를 어떻게 비교할까요",
+      "hours": 1,
+      "pages": [
+        140,
+        141
+      ]
+    },
+    {
+      "lessonNo": "11~12",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        142,
+        145
+      ]
+    },
+    {
+      "lessonNo": "13",
+      "title": "놀이 및 게임 (분수와 소수 카드 맞추기)",
+      "hours": 1,
+      "pages": [
+        146,
+        147
+      ]
+    },
+    {
+      "lessonNo": "14",
+      "title": "분수로 살펴보는 국기 / 나만의 분수 깃발",
+      "hours": 1,
+      "pages": [
+        148,
+        149
+      ]
+    }
+  ]
+}

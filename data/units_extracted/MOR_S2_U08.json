@@ -1,0 +1,213 @@
+{
+  "id": "MOR_S2_U08",
+  "subject": "도덕",
+  "semester": 2,
+  "unitNumber": 8,
+  "title": "8. 더 나은 세상을 위한 탐구",
+  "defaultWeekStart": 30,
+  "defaultWeekEnd": 33,
+  "plannedWeekStart": 30,
+  "plannedWeekEnd": 33,
+  "totalHours": 4,
+  "standardIds": [
+    "[4도02-03]",
+    "[4도03-01]",
+    "[4도04-01]",
+    "[4도04-02]"
+  ],
+  "unitSummary": "공감·공정·생명 존중을 통합한 2022 개정 '함께 탐구하는 융합 프로젝트' 단원으로, 텃밭 고구마 재배를 중심으로 식물의 생명 탐구 질문 만들기, 동식물의 아픔에 공감하는 말풍선·공감 뉴스(영상 가능) 제작, 투표와 +더하기/-빼기 표로 수확물 공정 배분 방법 의논, 생명 돌봄 사람 가상 면담과 「바나나 이야기」(열대 우림 파괴·단일 재배 멸종 위기)로 인간과 자연의 공생을 탐구한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "depth": "core",
+      "lessonRange": "1~4차시",
+      "pages": [
+        116,
+        133
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_EMPATHY_COMPASSION",
+      "depth": "supporting",
+      "lessonRange": "2차시",
+      "pages": [
+        120,
+        123
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_FAIRNESS_RULES",
+      "depth": "supporting",
+      "lessonRange": "3차시",
+      "pages": [
+        124,
+        127
+      ]
+    },
+    {
+      "conceptId": "C_TOPIC_LIFE_RESPECT",
+      "depth": "supporting",
+      "lessonRange": "1, 4차시",
+      "pages": [
+        118,
+        119,
+        128,
+        131
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "evidencePages": [
+        122,
+        123
+      ],
+      "severity": "helpful",
+      "visualType": "동식물의 감정을 담은 '공감 뉴스'를 작성·발표하고 영",
+      "visualDescription": "동식물의 감정을 담은 '공감 뉴스'를 작성·발표하고 영상으로 만들어 누리집에 올리는 매체 제작 안내 활동",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "evidencePages": [
+        125,
+        129,
+        130
+      ],
+      "severity": "helpful",
+      "visualType": "고구마 배분 방법 모둠 의논 및 소방대원·수의사 등 가",
+      "visualDescription": "고구마 배분 방법 모둠 의논 및 소방대원·수의사 등 가상 면담에서 높임말('걱정을 많이 하지 않습니까?') 질문·답변 수행",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "evidencePages": [
+        125,
+        126
+      ],
+      "severity": "helpful",
+      "visualType": "학급 투표로 후보 배분 방법 2가지를 선정하고 '+더하",
+      "visualDescription": "학급 투표로 후보 배분 방법 2가지를 선정하고 '+더하기/-빼기' 장단점 비교 표 정리",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "evidencePages": [
+        126,
+        130
+      ],
+      "severity": "helpful",
+      "visualType": "선택 기준 정리표 및 생명 돌봄 인물 가상 면담 질문·",
+      "visualDescription": "선택 기준 정리표 및 생명 돌봄 인물 가상 면담 질문·답변 기록지 작성",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "evidencePages": [
+        125,
+        126
+      ],
+      "severity": "helpful",
+      "visualType": "고구마 수확물 배분의 좋은 점·문제점을 비교하고 선택 ",
+      "visualDescription": "고구마 수확물 배분의 좋은 점·문제점을 비교하고 선택 기준을 세워 가장 공정한 방법을 의사결정",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SENSORY_EXPRESSION",
+      "evidencePages": [
+        121,
+        122
+      ],
+      "severity": "helpful",
+      "visualType": "괴롭힘당하는 동식물 입장의 말풍선을 친구들 앞에서 실감",
+      "visualDescription": "괴롭힘당하는 동식물 입장의 말풍선을 친구들 앞에서 실감 나게 발표하고 기자 역할로 뉴스 전달",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PARAGRAPH_WRITING",
+      "evidencePages": [
+        122,
+        123,
+        131,
+        132
+      ],
+      "severity": "helpful",
+      "visualType": "공감 뉴스 기사 작성 및 더 나은 세상을 위한 다짐 문",
+      "visualDescription": "공감 뉴스 기사 작성 및 더 나은 세상을 위한 다짐 문장·글쓰기",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "evidencePages": [
+        133
+      ],
+      "severity": "helpful",
+      "visualType": "「바나나 이야기」에서 열대 우림 파괴 및 단일 품종 재",
+      "visualDescription": "「바나나 이야기」에서 열대 우림 파괴 및 단일 품종 재배가 서식지 상실·전염병 멸종으로 이어지는 인과 관계 이해",
+      "studentTask": "참고 자료 읽기 및 활동 수행",
+      "lessonRange": "단원 내 활동",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "융합 프로젝트",
+    "생명 탐구 질문",
+    "공감 뉴스",
+    "고구마 공정 배분",
+    "가상 면담",
+    "바나나 이야기와 공생"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~1",
+      "title": "생명에 대해 궁금한 것을 함께 탐구해 봐요",
+      "hours": 1,
+      "pages": [
+        116,
+        119
+      ]
+    },
+    {
+      "lessonNo": "2~2",
+      "title": "다른 생명의 아픔에 어떻게 공감해야 할까요?",
+      "hours": 1,
+      "pages": [
+        120,
+        123
+      ]
+    },
+    {
+      "lessonNo": "3~3",
+      "title": "모두에게 공정한 방법은 무엇일까요?",
+      "hours": 1,
+      "pages": [
+        124,
+        127
+      ]
+    },
+    {
+      "lessonNo": "4~4",
+      "title": "생명을 지키고 돌보는 사람들의 마음은 어떨까요?",
+      "hours": 1,
+      "pages": [
+        128,
+        133
+      ]
+    }
+  ]
+}

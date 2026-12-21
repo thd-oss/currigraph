@@ -1,0 +1,142 @@
+{
+  "id": "MATH_S1_U04",
+  "subject": "수학",
+  "semester": 1,
+  "unitNumber": 4,
+  "title": "곱셈",
+  "defaultWeekStart": 9,
+  "defaultWeekEnd": 11,
+  "plannedWeekStart": 9,
+  "plannedWeekEnd": 11,
+  "totalHours": 10,
+  "standardIds": [
+    "[4수01-04]",
+    "[4수01-08]"
+  ],
+  "unitSummary": "간식 만들기 상황과 수 모형을 이용하여 올림이 없거나 있는 (두 자리 수)×(한 자리 수)의 계산 원리를 익히고, 곱셈의 어림셈과 폐페트병 모으기 수학적 모델링 활동을 수행한다.",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_SKILL_MULT_2X1",
+      "depth": "core",
+      "lessonRange": "2~5차시",
+      "pages": [
+        80,
+        87
+      ]
+    },
+    {
+      "conceptId": "C_SKILL_ESTIMATION",
+      "depth": "reinforce",
+      "lessonRange": "4차시, 6차시",
+      "pages": [
+        84,
+        88,
+        89
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_TOPIC_ECO_SUSTAIN",
+      "severity": "helpful",
+      "lessonRange": "10차시",
+      "evidencePages": [
+        96,
+        97
+      ],
+      "visualType": "수학적 모델링 활동",
+      "visualDescription": "모둠 친구들과 일주일·4주 동안 모은 폐페트병 개수를 조사·계산하는 폐페트병 모으기 활동",
+      "studentTask": "일주일 동안 모은 폐페트병 수를 바탕으로 4주간 모을 수 있는 양을 곱셈으로 계산하고 해결 방안을 탐색하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "두 자리 수 곱셈",
+    "수 모형",
+    "어림셈",
+    "폐페트병 모으기"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입 (간식을 만들어요)",
+      "hours": 1,
+      "pages": [
+        78,
+        79
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "(몇십)×(한 자리 수), 올림이 없는 (두 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        80,
+        81
+      ]
+    },
+    {
+      "lessonNo": "3",
+      "title": "십의 자리에서 올림이 있는 (두 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        82,
+        83
+      ]
+    },
+    {
+      "lessonNo": "4",
+      "title": "일의 자리에서 올림이 있는 (두 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        84,
+        85
+      ]
+    },
+    {
+      "lessonNo": "5",
+      "title": "올림이 두 번 있는 (두 자리 수)×(한 자리 수)",
+      "hours": 1,
+      "pages": [
+        86,
+        87
+      ]
+    },
+    {
+      "lessonNo": "6",
+      "title": "곱셈의 어림셈을 어떻게 할까요",
+      "hours": 1,
+      "pages": [
+        88,
+        89
+      ]
+    },
+    {
+      "lessonNo": "7~8",
+      "title": "뚝딱! 해결해요 / 한눈에 보기",
+      "hours": 2,
+      "pages": [
+        90,
+        93
+      ]
+    },
+    {
+      "lessonNo": "9",
+      "title": "놀이 및 게임",
+      "hours": 1,
+      "pages": [
+        94,
+        95
+      ]
+    },
+    {
+      "lessonNo": "10",
+      "title": "수학적 모델링 (폐페트병 모으기)",
+      "hours": 1,
+      "pages": [
+        96,
+        97
+      ]
+    }
+  ]
+}

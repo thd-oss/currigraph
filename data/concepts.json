@@ -1,65 +1,935 @@
 [
   {
-    "id": "C_SKILL_PICTOGRAPH",
+    "id": "C_SKILL_ADD_SUB_3DIGIT",
     "type": "SKILL",
-    "category": "자료와 통계",
-    "canonicalName": "그림그래프 읽기와 범례 환산",
-    "aliases": ["그림그래프", "그림 통계 지도 해석", "대·소 그림 범례(1000/100단위) 계산"],
+    "category": "수와 연산",
+    "canonicalName": "세 자리 수의 덧셈과 뺄셈",
+    "aliases": [
+      "세 자리 수 덧셈",
+      "세 자리 수 뺄셈",
+      "받아올림·받아내림 계산"
+    ],
     "primaryTeachSubject": "수학",
-    "description": "그림의 크기·개수로 수량을 나타낸 그래프에서 범례 단위를 확인하고 수치를 환산·비교하는 기능"
+    "description": "받아올림과 받아내림이 있는 세 자리 수의 덧셈과 뺄셈 계산 원리를 이해하고 실생활 수량을 계산하는 기능"
   },
   {
-    "id": "C_SKILL_VOLUME_WEIGHT",
-    "type": "SKILL",
-    "category": "도형과 측정",
-    "canonicalName": "들이(mL, L)와 무게(g, kg) 측정",
-    "aliases": ["들이와 무게 단위", "눈금실린더 mL 눈금 읽기", "전자저울 g 단위 측정"],
-    "primaryTeachSubject": "수학",
-    "description": "표준 단위 mL, L와 g, kg의 크기 관계를 알고 측정 기구의 작은 눈금 단위를 정확히 읽는 기능"
-  },
-  {
-    "id": "C_SKILL_SUMMARY_REPORT",
+    "id": "C_SKILL_CAUSE_EFFECT",
     "type": "SKILL",
     "category": "문해와 표현",
-    "canonicalName": "중심 생각 요약 및 보고서 정리",
-    "aliases": ["문단 요약하기", "핵심 문장 간추리기", "탐구·조사 보고서 핵심 정리"],
+    "canonicalName": "원인과 결과·시간·절차 순서 파악과 설명 글쓰기",
+    "aliases": [
+      "원인과 결과",
+      "시간 순서 정리",
+      "절차와 방법 설명",
+      "순서대로 설명하기"
+    ],
     "primaryTeachSubject": "국어",
-    "description": "관찰하거나 조사한 자료에서 중심 내용을 간추려 구조화된 보고서 문장으로 요약하는 기능"
+    "description": "듣고 읽은 내용의 원인과 결과·시간 흐름을 예측·정리하고 절차나 방법을 순서대로 정확히 설명하는 기능"
   },
   {
-    "id": "C_SKILL_RIGHT_ANGLE_DIR",
+    "id": "C_SKILL_CIRCLE_COMPASS",
     "type": "SKILL",
-    "category": "공간과 도형",
-    "canonicalName": "직각·평면 기준 방향과 위치 파악",
-    "aliases": ["직각과 십자 기준선", "4방위 기준 방향 찾기"],
+    "category": "도형과 측정",
+    "canonicalName": "원의 구성 요소(중심·반지름·지름)와 컴퍼스 작도",
+    "aliases": [
+      "원의 중심",
+      "반지름과 지름",
+      "컴퍼스로 원 그리기"
+    ],
     "primaryTeachSubject": "수학",
-    "description": "평면 위 수직·직각 교차 기준선을 바탕으로 상하좌우 및 동서남북 방향을 혼동 없이 판별하는 기능"
+    "description": "원의 중심·반지름·지름의 뜻과 성질(지름=반지름×2)을 이해하고 컴퍼스를 사용하여 여러 크기의 원을 그리는 기능"
+  },
+  {
+    "id": "C_SKILL_CLASSIFY_CRITERIA",
+    "type": "SKILL",
+    "category": "탐구 사고 기능",
+    "canonicalName": "관찰 특징 기반 분류 기준 설정과 분류",
+    "aliases": [
+      "분류 기준 정하기",
+      "공통점·차이점 분류",
+      "동물·식물·물질 분류"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "관찰한 대상의 공통점과 차이점을 바탕으로 객관적인 분류 기준을 세워 무리를 나누는 탐구 기능"
+  },
+  {
+    "id": "C_SKILL_DATA_SURVEY",
+    "type": "SKILL",
+    "category": "자료와 통계",
+    "canonicalName": "자료 수집과 표 정리",
+    "aliases": [
+      "설문 조사 계획",
+      "자료 수집·분류",
+      "통계표 작성"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "탐구 주제를 정하고 알맞은 방법으로 자료를 수집하여 항목별 수량과 합계가 있는 표로 정리하는 기능"
+  },
+  {
+    "id": "C_SKILL_DECIMAL_TENTH",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "소수 한 자리 수 읽고 쓰기와 크기 비교",
+    "aliases": [
+      "소수",
+      "0.1 단위",
+      "mm-cm 소수 변환",
+      "소수 크기 비교"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "분모가 10인 진분수 및 mm-cm 단위와 연결하여 소수 한 자리 수를 읽고 쓰며 크기를 비교하는 기능"
+  },
+  {
+    "id": "C_SKILL_DIALOGUE_HONORIFIC",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "높임 표현과 예의를 지키는 대화·토의",
+    "aliases": [
+      "높임 표현",
+      "대화 예절",
+      "토의하기",
+      "상대 입장 존중"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "상황과 대상에 맞는 높임 표현과 대화 예절을 지키고, 주제에 맞는 의견과 이유를 나누며 토의하는 기능"
+  },
+  {
+    "id": "C_SKILL_DICTIONARY_USE",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "국어사전 활용과 낱말의 뜻 짐작·분류",
+    "aliases": [
+      "국어사전 찾기",
+      "낱말 분류",
+      "기본형 찾기",
+      "문맥으로 낱말 뜻 짐작"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "낱말을 이름·움직임·성질/상태 등으로 분류하고 기본형을 파악해 국어사전에서 뜻을 찾아 읽기에 활용하는 기능"
+  },
+  {
+    "id": "C_SKILL_DIGITAL_MAP_NAV",
+    "type": "SKILL",
+    "category": "지리와 공간 정보",
+    "canonicalName": "디지털 영상 지도 탐색(검색·확대·축소·위치 파악)",
+    "aliases": [
+      "디지털 영상 지도",
+      "국토 정보 플랫폼",
+      "위성 지도 검색"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "디지털 영상 지도(국토 정보 플랫폼 등)에서 지명 검색, 화면 이동, 확대·축소, 일반 지도·영상 지도 전환을 활용해 장소 위치를 찾는 기능"
+  },
+  {
+    "id": "C_SKILL_DIVISION_BASIC",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "나눗셈의 의미와 곱셈구구 몫 구하기",
+    "aliases": [
+      "똑같이 나누기",
+      "등분제·포함제",
+      "곱셈과 나눗셈의 관계"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "전체를 똑같이 나누거나 같은 수만큼 덜어내는 나눗셈의 의미를 알고 곱셈구구로 몫을 구하는 기능"
+  },
+  {
+    "id": "C_SKILL_DIVISION_REMAINDER",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "몫·나머지가 있는 나눗셈과 검산",
+    "aliases": [
+      "나눗셈 세로셈",
+      "몫과 나머지",
+      "나눗셈 계산 확인"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "나누는 수가 한 자리 수인 (두·세 자리 수)÷(한 자리 수)를 계산하고 몫과 나머지의 의미를 이해하며 곱셈으로 검산하는 기능"
+  },
+  {
+    "id": "C_SKILL_ESTIMATION",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "어림셈과 수량 어림하기",
+    "aliases": [
+      "덧셈·뺄셈 어림셈",
+      "곱셈·나눗셈 어림셈",
+      "약 몇 정도 어림"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "실생활 상황에서 수를 몇십·몇백 등으로 어림하여 사칙연산의 결과를 대략적으로 예측·판단하는 기능"
+  },
+  {
+    "id": "C_SKILL_EXPERIMENT_DESIGN",
+    "type": "SKILL",
+    "category": "탐구 사고 기능",
+    "canonicalName": "조건 통제 실험 설계와 관찰 기록",
+    "aliases": [
+      "다르게 할 조건·같게 할 조건",
+      "대조 실험 설계",
+      "관찰 일지·결과 비교"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "알아보려는 조건 하나만 다르게 하고 나머지는 같게 하여 실험을 설계·수행하고 예상 결과와 실제 결과를 비교·기록하는 기능"
+  },
+  {
+    "id": "C_SKILL_FACT_OPINION",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "사실과 의견 구분 및 비판적 읽기",
+    "aliases": [
+      "사실과 의견 구분",
+      "글쓴이와 내 의견 비교",
+      "주장과 이유 점검"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "글에 담긴 객관적 사실과 필자의 의견을 구분하고, 근거의 적절성과 자신의 의견을 비교·판단하는 기능"
+  },
+  {
+    "id": "C_SKILL_FRACTION_BASIC",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "분수의 기초 개념과 크기 비교",
+    "aliases": [
+      "등분할 분수",
+      "단위분수",
+      "분모·분자",
+      "분모가 같은 분수 비교"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "양을 똑같이 나누어 전체에 대한 부분을 분수로 읽고 쓰며 단위분수 및 분모가 같은 분수의 크기를 비교하는 기능"
+  },
+  {
+    "id": "C_SKILL_FRACTION_TYPES",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "이산량 분수와 진분수·가분수·대분수",
+    "aliases": [
+      "분수만큼 알기",
+      "진분수",
+      "가분수",
+      "대분수 변환·비교"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "묶음이나 길이의 분수만큼을 구하고 진분수·가분수·대분수의 관계를 이해하여 변환·크기 비교하는 기능"
+  },
+  {
+    "id": "C_SKILL_LAB_SAFETY",
+    "type": "SKILL",
+    "category": "과학 탐구와 안전",
+    "canonicalName": "실험실·야외·디지털 안전 수칙 준수",
+    "aliases": [
+      "실험 복장·보안경 착용",
+      "야외 채집 안전",
+      "소화기 사용법",
+      "응급 대처"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "실험실·야외·디지털 탐구 활동에서 안전 장비 착용, 기구 사용법, 응급 대처, 안전 다짐을 지키는 기초 탐구 기능"
+  },
+  {
+    "id": "C_SKILL_LARGE_NUM_PERCENT",
+    "type": "SKILL",
+    "category": "수와 연산·자료 해석",
+    "canonicalName": "만 이상의 큰 수와 비율(100명 기준) 읽기",
+    "aliases": [
+      "네 자리~여섯 자리 수 읽기",
+      "비율 직관",
+      "100명 기준 마을 통계"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "3학년 수학 범위를 넘는 큰 수(예: 5,250명, 6천5백95명, 40,000원, 200,000원)와 전체 대비 비율(100명 중 4명·16명·40명) 표현을 자료에서 읽고 이해하는 기능"
+  },
+  {
+    "id": "C_SKILL_LENGTH_MM_KM",
+    "type": "SKILL",
+    "category": "도형과 측정",
+    "canonicalName": "길이 단위(mm·km) 환산과 거리 어림 측정",
+    "aliases": [
+      "1cm=10mm",
+      "1km=1000m",
+      "밀리미터·킬로미터",
+      "지도 직선거리 어림"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "mm와 km 단위를 이해하여 자·지도로 길이를 어림하고 재며 cm-mm, km-m 사이의 단위를 환산하는 기능"
+  },
+  {
+    "id": "C_SKILL_LINE_SHAPES",
+    "type": "SKILL",
+    "category": "도형과 측정",
+    "canonicalName": "선분·직선·반직선과 기본 평면도형",
+    "aliases": [
+      "선분",
+      "직선과 반직선",
+      "직각삼각형",
+      "직사각형과 정사각형"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "선분·직선·반직선과 각을 구별하고 직각을 기준으로 직각삼각형·직사각형·정사각형을 분류·이해하는 기능"
+  },
+  {
+    "id": "C_SKILL_MEDIA_ETHICS",
+    "type": "SKILL",
+    "category": "디지털과 매체",
+    "canonicalName": "매체 소통 예절과 저작권·초상권·개인 정보 보호",
+    "aliases": [
+      "댓글 예절",
+      "저작권 보호",
+      "초상권과 개인 정보",
+      "온라인 소통 윤리"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "온라인 대화·댓글에서 예절을 지키고 타인의 저작권·초상권과 자신·타인의 개인 정보를 보호하며 소통하는 기능"
+  },
+  {
+    "id": "C_SKILL_MEDIA_PRESENT",
+    "type": "SKILL",
+    "category": "디지털과 매체",
+    "canonicalName": "목적에 맞는 매체 자료 탐색·발표 자료 제작",
+    "aliases": [
+      "인터넷 자료 탐색",
+      "발표 자료 만들기",
+      "문자·사진·동영상 활용",
+      "온라인 글쓰기"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "인터넷과 다양한 매체에서 목적에 맞는 자료를 찾아 문자·사진·동영상·표·그래프를 조합해 발표·온라인 자료를 만드는 기능"
+  },
+  {
+    "id": "C_SKILL_MULT_2X1",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "(두 자리 수)×(한 자리 수) 곱셈",
+    "aliases": [
+      "두 자리 수 곱셈",
+      "묶음 수 계산",
+      "올림이 있는 곱셈"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "올림이 없거나 있는 (두 자리 수)×(한 자리 수)의 계산 원리를 이해하고 실생활 수량을 계산하는 기능"
+  },
+  {
+    "id": "C_SKILL_MULT_MULTI_DIGIT",
+    "type": "SKILL",
+    "category": "수와 연산",
+    "canonicalName": "(세 자리 수)×(한 자리 수)와 (두 자리 수)×(두 자리 수) 곱셈",
+    "aliases": [
+      "큰 자리 수 곱셈",
+      "두 자리×두 자리 곱셈",
+      "몇십×몇십"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "세 자리 수에 한 자리 수를 곱하거나 두 자리 수끼리 곱하는 세로셈 계산 원리를 이해하고 수행하는 기능"
+  },
+  {
+    "id": "C_SKILL_MUS_BEAT_RHYTHM",
+    "type": "SKILL",
+    "category": "음악 요소와 리듬",
+    "canonicalName": "박자·리듬꼴과 음표·쉼표 읽기 및 만들기",
+    "aliases": [
+      "박자(2/4·3/4·4/4)",
+      "온·2분·4분·8분 음표와 쉼표",
+      "리듬꼴",
+      "코다이 리듬 음절",
+      "차례가기와 뛰어가기"
+    ],
+    "primaryTeachSubject": "음악",
+    "description": "2/4·3/4·4/4 박자의 셈여림과 음표·쉼표의 길이를 이해하고, 코다이 리듬 음절(티·타·타아·쉼) 및 리듬 카드로 리듬꼴을 읽고 바꾸어 만드는 기능"
+  },
+  {
+    "id": "C_SKILL_MUS_CONCERT_ETIQUETTE",
+    "type": "SKILL",
+    "category": "음악 생활과 소통",
+    "canonicalName": "음악회 기획·발표와 연주·관람 예절",
+    "aliases": [
+      "우리 반 음악회",
+      "연주 순서·형태 정하기",
+      "연습 계획 일지",
+      "연주자·관람자 예절"
+    ],
+    "primaryTeachSubject": "음악",
+    "description": "연주할 곡·형태·순서와 연습 계획을 세워 음악회를 준비하고, 연주자와 관람자 예절을 지키며 음악을 함께 나누는 기능"
+  },
+  {
+    "id": "C_SKILL_MUS_ELEMENTS_DYNAMICS",
+    "type": "SKILL",
+    "category": "음악 요소와 표현",
+    "canonicalName": "셈여림·연주 순서 기호·형식 등 기초 음악 요소 표현",
+    "aliases": [
+      "셈여림(p·mp·mf·f)",
+      "도돌이표",
+      "D.C.와 Fine",
+      "ab 형식",
+      "돌림 노래",
+      "트레몰로"
+    ],
+    "primaryTeachSubject": "음악",
+    "description": "셈여림 기호, 도돌이표·D.C.·Fine 연주 순서 기호, ab 형식, 돌림 노래 등 기초 음악 요소를 이해하고 노래와 연주에 살려 표현하는 기능"
+  },
+  {
+    "id": "C_SKILL_MUS_JANGDAN_FOLK",
+    "type": "SKILL",
+    "category": "국악과 전통음악",
+    "canonicalName": "국악 장단과 전통 노래(민요·전래동요·풍물) 표현",
+    "aliases": [
+      "자진모리장단",
+      "중중모리장단",
+      "단모리장단",
+      "타령장단",
+      "한배",
+      "말붙임새",
+      "시김새",
+      "메기고 받는 형식",
+      "장구 구음·부호",
+      "풍물놀이(농악)"
+    ],
+    "primaryTeachSubject": "음악",
+    "description": "자진모리·중중모리·단모리·타령 등 기본 장단의 기본박과 장단꼴, 말붙임새·시김새·메기고 받는 형식을 익혀 민요·전래동요·장구 연주·풍물놀이를 표현하고 감상하는 기능"
+  },
+  {
+    "id": "C_SKILL_MUS_RECORDER",
+    "type": "SKILL",
+    "category": "기악 연주",
+    "canonicalName": "리코더 바른 자세와 운지법·텅잉 주법",
+    "aliases": [
+      "리코더 운지법",
+      "텅잉 주법",
+      "시·라·솔·높은 도·높은 레",
+      "파·미·레·도",
+      "독일식·바로크식 리코더"
+    ],
+    "primaryTeachSubject": "음악",
+    "description": "바른 자세와 텅잉 주법으로 왼손 음(시·라·솔·높은 도·높은 레)과 오른손 낮은음(파·미·레·도)을 익혀 리코더 제재곡과 합주를 연주하는 기능"
+  },
+  {
+    "id": "C_SKILL_MUS_SOUND_INSTRUMENT",
+    "type": "SKILL",
+    "category": "소리 탐색과 악기",
+    "canonicalName": "다양한 악기 주법과 소리·음색 탐색 및 그림 악보 표현",
+    "aliases": [
+      "타악기 음색",
+      "소고·핸드벨·음판악기·카주 주법",
+      "물체·교실 소리 탐색",
+      "그림 악보",
+      "기악 합주"
+    ],
+    "primaryTeachSubject": "음악",
+    "description": "소고·장구·핸드벨·음판 악기·카주·리듬 타악기의 바른 주법과 음색을 익히고, 생활·교실 속 다양한 소리를 탐색하여 효과음이나 그림 악보로 표현·합주하는 기능"
+  },
+  {
+    "id": "C_SKILL_PARAGRAPH_WRITING",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "문장 짜임과 중심·뒷받침 문장의 문단 쓰기",
+    "aliases": [
+      "문장의 짜임",
+      "중심 문장과 뒷받침 문장",
+      "짜임새 있는 문단",
+      "고쳐쓰기"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "기본 문장 짜임을 갖추어 중심 문장과 뒷받침 문장으로 문단을 구성하고 자신의 쓰기 과정을 점검·고쳐 쓰는 기능"
   },
   {
     "id": "C_SKILL_PERSUASIVE_DATA",
     "type": "SKILL",
     "category": "문해와 표현",
     "canonicalName": "통계 자료를 근거로 의견 글쓰기",
-    "aliases": ["설득하는 글쓰기", "그래프를 근거로 주장하기"],
+    "aliases": [
+      "설득하는 글쓰기",
+      "그래프를 근거로 주장하기"
+    ],
     "primaryTeachSubject": "국어",
     "description": "주장을 뒷받침하기 위해 통계 표나 그래프 수치를 객관적 근거로 인용하여 글을 쓰는 기능"
   },
   {
-    "id": "C_TOPIC_LOCAL_CHANGE",
+    "id": "C_SKILL_PICTOGRAPH",
+    "type": "SKILL",
+    "category": "자료와 통계",
+    "canonicalName": "그림그래프 읽기와 범례 환산",
+    "aliases": [
+      "그림그래프",
+      "그림 통계 지도 해석",
+      "대·소 그림 범례(1000/100단위) 계산"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "그림의 크기·개수로 수량을 나타낸 그래프에서 범례 단위를 확인하고 수치를 환산·비교하는 기능"
+  },
+  {
+    "id": "C_SKILL_RIGHT_ANGLE_DIR",
+    "type": "SKILL",
+    "category": "공간과 도형",
+    "canonicalName": "직각·평면 기준 방향과 위치 파악",
+    "aliases": [
+      "직각과 십자 기준선",
+      "4방위 기준 방향 찾기"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "평면 위 수직·직각 교차 기준선을 바탕으로 상하좌우 및 동서남북 방향을 혼동 없이 판별하는 기능"
+  },
+  {
+    "id": "C_SKILL_SENSORY_EXPRESSION",
+    "type": "SKILL",
+    "category": "문학·감상",
+    "canonicalName": "감각적 표현과 준언어·비언어적 표현",
+    "aliases": [
+      "감각적 표현",
+      "흉내 내는 말",
+      "표정·몸짓·말투 표현",
+      "유창하게 낭송하기"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "시와 글의 감각적 표현을 느껴 장면을 상상하고, 상황에 맞는 표정·몸짓·목소리·말투로 생생하게 표현하는 기능"
+  },
+  {
+    "id": "C_SKILL_SOUND_PROP",
+    "type": "SKILL",
+    "category": "소리와 파동",
+    "canonicalName": "소리의 성질(떨림·세기·높낮이·전달)과 소음 줄이기",
+    "aliases": [
+      "소리의 떨림",
+      "큰 소리·작은 소리",
+      "높은 소리·낮은 소리",
+      "소리 측정기",
+      "소음 줄이기",
+      "소리의 성질",
+      "악기 음색 비교",
+      "물체 소리 탐색",
+      "여러 가지 소리의 성질(음색·세기·소리 내는 방법)"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "소리가 물체의 떨림으로 발생하고 매질(기체·액체·고체)로 전달됨을 이해하며 악기·측정기로 세기와 높낮이를 구분하고 소음을 줄이는 기능(음악 악기·셈여림·음높이 연계)"
+  },
+  {
+    "id": "C_SKILL_SOURCE_VERIFY",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "자료의 출처 확인과 신뢰성 판단",
+    "aliases": [
+      "출처 밝히기",
+      "자료의 출처 확인",
+      "믿을 만한 자료 판단"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "글·통계·사진·동영상 등에 제시된 출처(기관·누리집·책 등)를 확인하고 자료가 믿을 만한지 판단·표기하는 기능"
+  },
+  {
+    "id": "C_SKILL_STAT_CHART_READ",
+    "type": "SKILL",
+    "category": "자료와 통계",
+    "canonicalName": "막대·원그래프 및 통계 수치 읽기",
+    "aliases": [
+      "막대그래프 읽기",
+      "원그래프(도넛그래프) 해석",
+      "통계 조사 수치 읽기",
+      "네 자리 수 통계 비교"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "신문·잡지·학습 자료에 인용된 막대그래프·원그래프의 항목과 네 자리 통계 수치를 정확히 읽고 비교하는 기능"
+  },
+  {
+    "id": "C_SKILL_STORY_ANALYSIS",
+    "type": "SKILL",
+    "category": "문학·감상",
+    "canonicalName": "인물·사건·경험 중심 작품 감상과 책 소개",
+    "aliases": [
+      "인물 성격 파악",
+      "경험과 관련지어 읽기",
+      "독서 계획과 책 소개",
+      "작품 감상 나누기"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "인물의 성격과 사건 흐름을 자신의 경험과 연결해 작품을 감상하고, 독서 계획을 세워 읽은 책을 소개하는 기능"
+  },
+  {
+    "id": "C_SKILL_SUMMARY_REPORT",
+    "type": "SKILL",
+    "category": "문해와 표현",
+    "canonicalName": "중심 생각 요약 및 보고서 정리",
+    "aliases": [
+      "문단 요약하기",
+      "핵심 문장 간추리기",
+      "탐구·조사 보고서 핵심 정리"
+    ],
+    "primaryTeachSubject": "국어",
+    "description": "관찰하거나 조사한 자료에서 중심 내용을 간추려 구조화된 보고서 문장으로 요약하는 기능"
+  },
+  {
+    "id": "C_SKILL_TIMELINE_READ",
+    "type": "SKILL",
+    "category": "역사적 시간과 자료",
+    "canonicalName": "연표 읽기와 시간 순서 배열",
+    "aliases": [
+      "연표 만들기",
+      "연대기 읽기",
+      "시간 순서 배열"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "과거·현재·미래의 시간 흐름을 이해하고 사건을 연도·시간 순서대로 가로 화살표 연표에 배열하거나 해석하는 기능"
+  },
+  {
+    "id": "C_SKILL_TIME_SEC_CALC",
+    "type": "SKILL",
+    "category": "도형과 측정",
+    "canonicalName": "초 단위 시각 읽기와 시간의 덧셈·뺄셈",
+    "aliases": [
+      "1분=60초",
+      "초침 읽기",
+      "시각과 시간 계산"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "1분=60초 관계를 이해하여 초 단위까지 시각을 읽고 실생활에서 시간의 덧셈·뺄셈을 수행하는 기능"
+  },
+  {
+    "id": "C_SKILL_VOLUME_WEIGHT",
+    "type": "SKILL",
+    "category": "도형과 측정",
+    "canonicalName": "들이(mL, L)와 무게(g, kg) 측정",
+    "aliases": [
+      "들이와 무게 단위",
+      "눈금실린더 mL 눈금 읽기",
+      "전자저울 g 단위 측정"
+    ],
+    "primaryTeachSubject": "수학",
+    "description": "표준 단위 mL, L와 g, kg의 크기 관계를 알고 측정 기구의 작은 눈금 단위를 정확히 읽는 기능"
+  },
+  {
+    "id": "C_SKILL_WEIGHT_TOOLS",
+    "type": "SKILL",
+    "category": "물체와 힘",
+    "canonicalName": "수평 잡기·저울 측정과 도구(지레·빗면) 활용",
+    "aliases": [
+      "수평 잡기",
+      "전자저울 영점 조절",
+      "용수철저울 눈금 읽기",
+      "지레와 빗면",
+      "힘 측정기"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "수평 잡기와 전자저울·용수철저울로 무게를 정확히 비교하고 지레·빗면 등 도구가 힘의 크기에 미치는 효과를 탐구하는 기능"
+  },
+  {
+    "id": "C_TOPIC_AI_ETHICS",
     "type": "TOPIC",
-    "category": "지역과 공동체",
-    "canonicalName": "우리 고장의 인구와 생활 변화",
-    "aliases": ["고장 통계 탐구", "살기 좋은 우리 고장 제안"],
-    "primaryTeachSubject": null,
-    "description": "우리 고장·학교의 실제 데이터를 조사해 변화 모습을 읽고 개선 방안을 제안하는 통합 주제"
+    "category": "사회·공동체와의 관계",
+    "canonicalName": "인공지능 로봇의 올바른 활용과 인간 존엄·AI 윤리",
+    "aliases": [
+      "인공지능 윤리 융합 프로젝트",
+      "인공지능 로봇 연구소",
+      "로봇과 인간의 차이",
+      "AI 사용 원칙",
+      "돌봄 로봇 성찰"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "인공지능 로봇의 기능과 장단점을 파악하여 생명 있는 인간과 로봇의 차이를 구별하고, 나 자신의 성실성과 가족의 행복을 지키는 올바른 인공지능 활용 원칙을 세우는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_BIOMIMICRY",
+    "type": "TOPIC",
+    "category": "생명과 기술",
+    "canonicalName": "동식물 특징을 활용한 생활용품·로봇 설계(생체모방)",
+    "aliases": [
+      "자연 모방 설계",
+      "물갈퀴·찍찍이·연잎 활용",
+      "씨앗 운반 로봇"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "동식물의 생김새와 특징에서 아이디어를 얻어 일상생활에 유용한 생활용품과 발명품을 설계·공유하는 통합 주제"
+  },
+  {
+    "id": "C_TOPIC_DILIGENCE_TIME_MGMT",
+    "type": "TOPIC",
+    "category": "자신과의 관계",
+    "canonicalName": "성실의 의미와 자기 주도 시간 관리·실천 계획",
+    "aliases": [
+      "성실하게 사는 삶",
+      "정성 다하기",
+      "참된 마음·노력하는 마음·참고 이겨 내는 마음",
+      "실천 계획과 시간 관리"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "참된 마음·노력하는 마음·참고 이겨 내는 마음의 성실 의미를 이해하고, 구체적 수치와 시간 관리가 담긴 실천 계획을 세워 꾸준히 실행하는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_EARTH_OCEAN",
+    "type": "TOPIC",
+    "category": "지구와 바다",
+    "canonicalName": "지구 대기·육지·바다·바닷가 지형과 갯벌",
+    "aliases": [
+      "지구의 대기",
+      "바닷물의 특징",
+      "밀물과 썰물",
+      "갯벌 보전"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "지구의 대기와 육지·바다 면적, 바닷물 성분, 바닷가 지형(VR), 밀물과 썰물, 갯벌의 생태적 가치를 탐구하는 주제"
   },
   {
     "id": "C_TOPIC_ECO_SUSTAIN",
     "type": "TOPIC",
     "category": "생태와 지속가능성",
     "canonicalName": "생태계 보전과 지속가능한 환경",
-    "aliases": ["지역 환경 문제 해결", "생명 존중과 환경 보호 캠페인"],
+    "aliases": [
+      "지역 환경 문제 해결",
+      "생명 존중과 환경 보호 캠페인"
+    ],
     "primaryTeachSubject": null,
     "description": "생태계 원리 이해부터 지역 환경 조사, 환경 윤리 성찰, 공익 시각 디자인 실천까지 아우르는 통합 주제"
+  },
+  {
+    "id": "C_TOPIC_EMPATHY_COMPASSION",
+    "type": "TOPIC",
+    "category": "타인과의 관계",
+    "canonicalName": "공감의 필요성과 대상·상황별 공감 실천",
+    "aliases": [
+      "너와 나의 공감",
+      "감정 읽기",
+      "공감 1·2·3단계",
+      "올바른 공감과 공감의 한계"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "같은 상황에서도 사람마다 감정이 다를 수 있음을 이해하고, 경청·반응·마음 언어 표현의 3단계 공감과 비도덕적 상황에 대한 분별 있는 공감을 실천하는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_FAIRNESS_RULES",
+    "type": "TOPIC",
+    "category": "사회·공동체와의 관계",
+    "canonicalName": "공정과 불공정 판단·공동체 규칙 및 공정 무역",
+    "aliases": [
+      "함께 가는 공정의 길",
+      "같은 것은 같게·다른 것은 다르게",
+      "공정한 규칙 만들기",
+      "공정 무역"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "공정('같은 것은 같게, 다른 것은 다르게')과 불공정 사례를 구별하여 모두가 동의하는 생활 규칙을 만들고, 장애인 전용 구역·임산부 배려석·공정 무역 등 공정한 사회의 노력을 이해하는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_FAMILY_FILIAL_BOND",
+    "type": "TOPIC",
+    "category": "타인과의 관계",
+    "canonicalName": "가족의 행복과 효·우애 실천",
+    "aliases": [
+      "함께하는 우리 가족",
+      "효와 우애",
+      "가족 행복 비법서",
+      "가훈 만들기"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "가족 구성원 모두의 행복이 서로의 존중과 감사로 만들어짐을 이해하고, 효와 우애의 의미 및 갈등 해결·사랑 표현 방법을 실천하는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_HEALTH_INFECT",
+    "type": "TOPIC",
+    "category": "건강과 안전",
+    "canonicalName": "감염병 예방과 건강한 공동체 생활",
+    "aliases": [
+      "감염병 예방 수칙",
+      "올바른 손 씻기",
+      "기침 예절·마스크",
+      "역학 조사관"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "생활 속 감염병 사례·감염 경로·유행 위험성을 이해하고 손 씻기 실험·다짐문·홍보 노래 등으로 공동체 건강을 실천하는 통합 주제(국어·도덕·음악 연계)"
+  },
+  {
+    "id": "C_TOPIC_LIFE_CYCLE",
+    "type": "TOPIC",
+    "category": "생명과 환경",
+    "canonicalName": "동식물의 한살이와 생명 존중",
+    "aliases": [
+      "배추흰나비 한살이",
+      "한해살이·여러해살이",
+      "한살이 유형 다양성",
+      "개구리의 한살이",
+      "알·올챙이·개구리 성장",
+      "동물의 한살이",
+      "동물의 한살이(개구리의 성장 과정)"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "배추흰나비와 다양한 동식물의 한살이를 관찰·조사하고 생명의 다양성과 생명 존중 태도를 기르는 주제"
+  },
+  {
+    "id": "C_TOPIC_LIFE_RESPECT",
+    "type": "TOPIC",
+    "category": "자연과의 관계",
+    "canonicalName": "생명 존중과 생명 보호 실천",
+    "aliases": [
+      "생명을 소중히 여기는 우리",
+      "생명 경시 사례 탐구",
+      "생명 존중 전시회",
+      "생명 돌봄 직업"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "사람·동물·식물의 생명이 한 번뿐인 소중한 가치임을 알고, 생명 경시 문제를 찾아 올바른 방식으로 생명을 보호·돌보는 활동을 계획하고 실천하는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_LOCAL_CHANGE",
+    "type": "TOPIC",
+    "category": "지역과 공동체",
+    "canonicalName": "우리 고장의 인구와 생활 변화",
+    "aliases": [
+      "고장 통계 탐구",
+      "살기 좋은 우리 고장 제안"
+    ],
+    "primaryTeachSubject": null,
+    "description": "우리 고장·학교의 실제 데이터를 조사해 변화 모습을 읽고 개선 방안을 제안하는 통합 주제"
+  },
+  {
+    "id": "C_TOPIC_LOCAL_HERITAGE",
+    "type": "TOPIC",
+    "category": "지역과 국가유산",
+    "canonicalName": "우리 지역의 국가유산과 전통문화(풍물놀이·농악)",
+    "aliases": [
+      "우리 지역 국가유산",
+      "국가유산 포털",
+      "풍물놀이·농악",
+      "지역 전통문화"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "교차교과 연계 주제: 음악 3단원 '웃다리풍물'(p.64~65)에서 국가유산 포털의 '우리지역 국가유산' 메뉴를 활용해 지역 농악을 조사·발표하고 '발자랑 손자랑'(p.80)에서 설날 풍습을 떠올림",
+    "crossSubjectStatus": "external_reference_from_music_for_merger"
+  },
+  {
+    "id": "C_TOPIC_MATTER_STATES",
+    "type": "TOPIC",
+    "category": "물질의 성질",
+    "canonicalName": "물질의 성질과 고체·액체·기체 상태",
+    "aliases": [
+      "나무·철·유리·플라스틱",
+      "물질의 세 가지 상태",
+      "모양과 부피 성질"
+    ],
+    "primaryTeachSubject": "과학",
+    "description": "물체를 이루는 물질의 고유한 성질과 고체·액체·기체의 모양·부피 특성을 비교해 실생활 물체 설계에 활용하는 주제"
+  },
+  {
+    "id": "C_TOPIC_SELF_RESPECT_EMOTION",
+    "type": "TOPIC",
+    "category": "자신과의 관계",
+    "canonicalName": "자아 존중과 자기 감정 이해·조절",
+    "aliases": [
+      "나를 찾아 떠나는 여행",
+      "자아 탐구",
+      "자기 감정 소중히 여기기",
+      "감정 조절",
+      "긍정 좌우명"
+    ],
+    "primaryTeachSubject": "도덕",
+    "description": "자신이 세상에 하나뿐인 소중한 존재임을 알고 장점과 부족한 점, 다양한 감정을 탐구·표현·조절하며 스스로를 격려하는 도덕 주제"
+  },
+  {
+    "id": "C_TOPIC_SOC_COMM_MEANS",
+    "type": "TOPIC",
+    "category": "옛날과 오늘날의 생활 모습",
+    "canonicalName": "통신수단의 변화와 정보 교류·소통 예절",
+    "aliases": [
+      "통신수단 발달",
+      "서찰과 방",
+      "스마트폰 올바른 사용"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "서찰·방 등 옛 통신수단과 오늘날 휴대 전화·모바일 메신저·전자 우편 등 통신수단 변화에 따른 정보 교류 및 올바른 이용 태도"
+  },
+  {
+    "id": "C_TOPIC_SOC_CUSTOMS",
+    "type": "TOPIC",
+    "category": "옛날과 오늘날의 생활 모습",
+    "canonicalName": "옛날과 오늘날의 일상 풍습과 세시 풍속",
+    "aliases": [
+      "세시 풍속",
+      "두레와 품앗이",
+      "전통 놀이"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "결혼 풍습, 두레·품앗이, 설날·추석 등 옛날 풍습과 세시 풍속을 오늘날과 비교하며 변화상을 파악하는 내용"
+  },
+  {
+    "id": "C_TOPIC_SOC_HISTORICAL_EVIDENCE",
+    "type": "TOPIC",
+    "category": "일상에서 만나는 과거",
+    "canonicalName": "오래된 물건·건축물·증언·기록 자료 탐색",
+    "aliases": [
+      "역사 자료",
+      "구술 증언",
+      "오래된 물건"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "오래된 물건, 건축물, 신문 기사, 사진, 영상, 증언 등을 통해 과거 사람들의 생활 모습을 짐작하는 내용"
+  },
+  {
+    "id": "C_TOPIC_SOC_MULTICULTURE",
+    "type": "TOPIC",
+    "category": "사회 변화와 다양한 문화",
+    "canonicalName": "다양한 문화 이해와 편견·차별 해소",
+    "aliases": [
+      "문화의 다양성",
+      "다문화 존중",
+      "편견과 차별"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "한 사회의 공통 생활 양식인 문화의 다양성을 이해하고 외국인 이주민·1인 가구 등 다양한 문화에 대한 편견과 차별을 줄이는 태도"
+  },
+  {
+    "id": "C_TOPIC_SOC_PLACE_SENSE",
+    "type": "TOPIC",
+    "category": "우리가 사는 곳",
+    "canonicalName": "장소 경험·느낌과 장소 존중",
+    "aliases": [
+      "장소감",
+      "주변의 여러 장소"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "주변 여러 장소에서의 경험과 느낌을 다양하게 표현하고 사람마다 다른 장소감을 존중하는 태도"
+  },
+  {
+    "id": "C_TOPIC_SOC_PUBLIC_PLACE",
+    "type": "TOPIC",
+    "category": "우리가 사는 곳",
+    "canonicalName": "생활에 도움을 주는 장소와 살기 좋은 곳",
+    "aliases": [
+      "공공 장소",
+      "살기 좋은 곳의 조건"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "안전·건강·교육·문화·놀이·여가 등 생활에 도움을 주는 장소를 조사하고 살기 좋은 곳을 만드는 방안을 탐색하는 내용"
+  },
+  {
+    "id": "C_TOPIC_SOC_SOCIAL_CHANGE",
+    "type": "TOPIC",
+    "category": "사회 변화와 다양한 문화",
+    "canonicalName": "저출산·고령화·지능정보화·세계화와 생활 변화",
+    "aliases": [
+      "사회 변화 양상",
+      "1인 가구 증가",
+      "인공지능과 정보화"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "최근 우리 사회의 인구·기술·세계화 변화 양상과 생활 모습의 변화 및 대응 방안을 탐구하는 내용"
+  },
+  {
+    "id": "C_TOPIC_SOC_TIME_FLOW",
+    "type": "TOPIC",
+    "category": "일상에서 만나는 과거",
+    "canonicalName": "과거·현재·미래와 역사의 시간 흐름",
+    "aliases": [
+      "시간을 나타내는 말",
+      "생활 속 시간의 흐름"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "달력·일기·가족 및 학교의 중요한 일 등을 통해 과거·현재·미래와 역사의 시간 개념을 이해하는 내용"
+  },
+  {
+    "id": "C_TOPIC_SOC_TRANSPORT",
+    "type": "TOPIC",
+    "category": "옛날과 오늘날의 생활 모습",
+    "canonicalName": "교통수단·교통 시설의 변화와 생활 모습",
+    "aliases": [
+      "교통 발달",
+      "교통 문제와 미래 교통"
+    ],
+    "primaryTeachSubject": "사회",
+    "description": "자연·동물·사람의 힘에서 기계의 힘으로 변화한 교통수단과 교통 시설, 생활 변화, 문제점 및 미래 교통을 탐구하는 내용"
   }
 ]

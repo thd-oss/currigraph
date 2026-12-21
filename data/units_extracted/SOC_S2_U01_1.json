@@ -1,0 +1,206 @@
+{
+  "id": "SOC_S2_U01_1",
+  "subject": "사회",
+  "semester": 2,
+  "unitNumber": "1-1",
+  "title": "사회 변화로 달라진 생활 모습",
+  "defaultWeekStart": 18,
+  "defaultWeekEnd": 20,
+  "plannedWeekStart": 18,
+  "plannedWeekEnd": 20,
+  "totalHours": 10,
+  "standardIds": [
+    "[4사03-01]"
+  ],
+  "unitSummary": "저출산·고령화·지능정보화·세계화 등 오늘날 사회 변화 양상과 그로 인한 생활 모습의 변화 및 문제를 통계·신문 기사로 분석하고 카드 뉴스·포스터로 대응 방안을 표현한다. (시흥 지역화 연계: 갯벌을 땅으로 바꾸어 건물을 짓는 도시·환경 변화와 생활 모습 연결)",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_SOC_SOCIAL_CHANGE",
+      "depth": "core",
+      "lessonRange": "1~10차시",
+      "pages": [
+        8,
+        33
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_STAT_CHART_READ",
+      "severity": "must",
+      "lessonRange": "3~4차시",
+      "evidencePages": [
+        15,
+        18
+      ],
+      "visualType": "출생아 수 변화 그래프 및 고령화 통계 인포그래픽",
+      "visualDescription": "태어나는 아이의 수 변화 그래프 읽기(15쪽) 및 1980·2020·2050년(예상) 노인 비율 통계(18쪽, 국가 데이터처, 2021.)",
+      "studentTask": "그래프와 통계 자료를 읽고 출산율 감소 및 노인 비율 증가 추세 파악하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_PICTOGRAPH",
+      "severity": "must",
+      "lessonRange": "4차시",
+      "evidencePages": [
+        18
+      ],
+      "visualType": "사람 아이콘 100개 그림그래프('우리나라가 100명이 사는 마을이라면')",
+      "visualDescription": "전체 100명 중 65세 이상 노인(빨간색 사람 아이콘)이 4명→16명→40명으로 늘어나는 시각 자료 (수학 MATH_S2_U06 그림그래프 32~34주차보다 14주 선행!)",
+      "studentTask": "색칠된 사람 아이콘 수를 비교해 1980년과 2020년, 2050년 노인 비율의 변화 판단하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_LARGE_NUM_PERCENT",
+      "severity": "must",
+      "lessonRange": "2~4차시",
+      "evidencePages": [
+        13,
+        18
+      ],
+      "visualType": "신문 기사 수치 및 비율 정의",
+      "visualDescription": "'전교생이 9천 명이 넘는다'(13쪽) 큰 수와 '비율: 일정한 양을 기준으로 어떤 양이 차지하는 정도'(18쪽) 초6 비율 직관 선행 요구",
+      "studentTask": "옛날 국민학교 전교생 수와 오늘날을 비교하고 전체 사람 수 중 노인 비율의 변화를 설명하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_ESTIMATION",
+      "severity": "optional",
+      "lessonRange": "4차시",
+      "evidencePages": [
+        18
+      ],
+      "visualType": "어림 수치 인포그래픽",
+      "visualDescription": "'4명 정도', '16명 정도', '40명 정도' 어림 표현을 활용한 인구 변화 통계",
+      "studentTask": "2050년 예상 노인 비율이 어느 정도인지 어림하여 서술하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_ETHICS",
+      "severity": "must",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        24
+      ],
+      "visualType": "신문 기사 2편(개인 정보 노출·AI 거짓 정보)",
+      "visualDescription": "개인 정보 노출 문제(「연합 뉴스」, 2023. 6. 15.)와 인공지능 가짜 뉴스·가짜 상품 후기 문제(「한국 일보」, 2023. 5. 23.) — 국어 KOR_S2_M01(27주차)보다 7주 선행!",
+      "studentTask": "각 기사에서 지능정보화로 발생한 문제를 찾고 예상되는 피해를 써 보기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "must",
+      "lessonRange": "2~7차시",
+      "evidencePages": [
+        13,
+        18,
+        24
+      ],
+      "visualType": "신문 기사 및 통계 출처 표기",
+      "visualDescription": "동아일보(1980), 국가 데이터처(2021), 연합뉴스·한국일보(2023) 출처 확인 및 거짓 정보 판별",
+      "studentTask": "인공지능 거짓 정보·가짜 뉴스의 문제점과 기사 출처를 확인하며 비판적으로 읽기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_FACT_OPINION",
+      "severity": "recommended",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        24
+      ],
+      "visualType": "거짓 정보·가짜 후기 기사 분석",
+      "visualDescription": "그럴듯한 가짜 뉴스와 인기 있는 물건처럼 꾸민 가짜 상품 후기의 진위 판별 요구",
+      "studentTask": "인공지능이 만든 거짓 정보와 사실 정보의 차이 및 피해 예상하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "must",
+      "lessonRange": "9차시",
+      "evidencePages": [
+        31
+      ],
+      "visualType": "카드 뉴스 제작 활동(활동자료 1, 151쪽)",
+      "visualDescription": "저출산·고령화·지능정보화·세계화 중 하나를 골라 핵심 내용과 그림·사진으로 4컷 카드 뉴스 제작 (국어 KOR_S2_M01보다 7주 선행!)",
+      "studentTask": "사회 변화 주제에 맞는 정보를 조사·요약하여 카드 뉴스로 제작하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "recommended",
+      "lessonRange": "2차시",
+      "evidencePages": [
+        13
+      ],
+      "visualType": "옛날·오늘날 비교 표",
+      "visualDescription": "옛날 학교(국민학교·오전반/오후반·도시락)와 오늘날 학교 모습 2열 비교 표",
+      "studentTask": "1980년 신문 기사에서 단서를 찾아 옛날과 오늘날 학교 모습을 표로 비교하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "저출산",
+    "고령화",
+    "그림그래프 선행",
+    "지능정보화",
+    "AI 가짜 뉴스",
+    "세계화",
+    "카드 뉴스"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1",
+      "title": "단원 도입: 가방 주인을 찾아 ○표 하기(다양한 가족·이주민·반려동물)",
+      "hours": 1,
+      "pages": [
+        8,
+        11
+      ]
+    },
+    {
+      "lessonNo": "2",
+      "title": "우리 사회의 변화 모습 살펴보기(1980년 국민학교 신문 기사)",
+      "hours": 1,
+      "pages": [
+        12,
+        13
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "저출산·고령화로 달라진 생활 모습(출생아 그래프·100명 마을 그림그래프)",
+      "hours": 2,
+      "pages": [
+        14,
+        21
+      ]
+    },
+    {
+      "lessonNo": "5~7",
+      "title": "지능정보화와 생활 변화(개인 정보·AI 거짓 정보 신문 기사 분석)",
+      "hours": 3,
+      "pages": [
+        22,
+        26
+      ]
+    },
+    {
+      "lessonNo": "8",
+      "title": "세계화로 달라진 생활 모습과 대응 태도(광고 문구 만들기)",
+      "hours": 1,
+      "pages": [
+        27,
+        29
+      ]
+    },
+    {
+      "lessonNo": "9~10",
+      "title": "주제 마무리(카드 뉴스·포스터 만들기 및 스스로 평가)",
+      "hours": 2,
+      "pages": [
+        30,
+        33
+      ]
+    }
+  ]
+}

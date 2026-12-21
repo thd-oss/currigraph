@@ -1,0 +1,158 @@
+{
+  "id": "SOC_S1_U02_3",
+  "subject": "사회",
+  "semester": 1,
+  "unitNumber": "2-3",
+  "title": "우리 지역 사람들의 달라진 생활 모습",
+  "defaultWeekStart": 15,
+  "defaultWeekEnd": 17,
+  "plannedWeekStart": 15,
+  "plannedWeekEnd": 17,
+  "totalHours": 11,
+  "standardIds": [
+    "[4사02-03]"
+  ],
+  "unitSummary": "옛이야기·사진·신문 기사·증언 등 다양한 역사 자료를 조사해 지역 사람들의 달라진 생활 모습을 조사 보고서와 영상으로 표현한다. (시흥 지역화 연계: 바다·갯벌에서 조개를 캐고 물고기를 잡던 옛 생활 모습에서 갯벌 매립과 건물 증가로 변화한 시흥의 지역 변화 및 지명 유래 탐구)",
+  "teachesConcepts": [
+    {
+      "conceptId": "C_TOPIC_LOCAL_CHANGE",
+      "depth": "core",
+      "lessonRange": "1~11차시",
+      "pages": [
+        120,
+        143
+      ]
+    }
+  ],
+  "requiresConcepts": [
+    {
+      "conceptId": "C_SKILL_SOURCE_VERIFY",
+      "severity": "must",
+      "lessonRange": "3~4차시",
+      "evidencePages": [
+        127
+      ],
+      "visualType": "신문 기사 및 사진 자료(출처 표기)",
+      "visualDescription": "강원특별자치도 삼척시 너와집 신문 기사(「한국 일보」, 2019. 7. 9.)와 국가유산 채널 QR 영상 안내",
+      "studentTask": "신문 기사 출처를 확인하며 지역 사람들이 너와집을 지은 까닭과 옛 생활 모습 분석하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_CAUSE_EFFECT",
+      "severity": "recommended",
+      "lessonRange": "3~4차시",
+      "evidencePages": [
+        127
+      ],
+      "visualType": "신문 기사 독해 질문",
+      "visualDescription": "산이 많아 벼농사·초가집이 어렵고 외부 재료 반입이 힘들어 나무를 쓴 자연환경→주거 양식 인과 관계",
+      "studentTask": "삼척시 사람들이 너와집을 지은 까닭을 기사에서 찾아 문장으로 설명하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_SUMMARY_REPORT",
+      "severity": "must",
+      "lessonRange": "6~7차시",
+      "evidencePages": [
+        131
+      ],
+      "visualType": "생활 모습 변화 조사 보고서 양식(활동자료 12, 169쪽)",
+      "visualDescription": "조사 목적·날짜·방법·조사한 사람·조사 내용(옛날/이어지는 모습/달라진 모습)·알게 된 점이나 느낀 점 6개 항목 보고서 표",
+      "studentTask": "수집한 지역 자료를 정리하여 조사 보고서 항목에 맞게 요약 작성하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DATA_SURVEY",
+      "severity": "must",
+      "lessonRange": "5~7차시",
+      "evidencePages": [
+        128,
+        130,
+        131
+      ],
+      "visualType": "옛날·오늘날 비교 표 및 조사 보고서",
+      "visualDescription": "인터넷 시·군·구청 누리집 검색, 지역 어른 면담, 현장 답사 등으로 수집한 내용을 옛날/이어지는 모습/달라진 모습으로 분류",
+      "studentTask": "여러 방법으로 지역 변화 자료를 수집하고 비교·분류 표로 정리하기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_DIALOGUE_HONORIFIC",
+      "severity": "recommended",
+      "lessonRange": "5차시",
+      "evidencePages": [
+        129
+      ],
+      "visualType": "지역 어른 면담 조사 안내",
+      "visualDescription": "'우리 지역에 오랫동안 사신 분께 옛날에 있었던 일과 당시 생활 모습을 여쭤봅니다' 안내 활동",
+      "studentTask": "예의를 갖추어 지역 어른께 옛 생활 모습을 면담으로 여쭤보기",
+      "isExplicitlyTaughtHere": false
+    },
+    {
+      "conceptId": "C_SKILL_MEDIA_PRESENT",
+      "severity": "must",
+      "lessonRange": "8~9차시",
+      "evidencePages": [
+        134
+      ],
+      "visualType": "디지털+ 영상 편집 도구 제작 활동",
+      "visualDescription": "도화지에 장면 그림·자막을 그려 스마트 기기로 촬영하고 영상 편집 도구로 음악·자막을 넣어 영상 제작 (국어 2학기 KOR_S2_M01보다 10주 선행!)",
+      "studentTask": "모둠 친구들과 장면별 역할을 나누어 우리 지역 생활 모습 변화 영상을 촬영·편집하기",
+      "isExplicitlyTaughtHere": false
+    }
+  ],
+  "themeKeywords": [
+    "지역 변화 조사",
+    "조사 보고서",
+    "영상 제작",
+    "시흥 갯벌 변화",
+    "시흥 지명 유래",
+    "너와집 기사"
+  ],
+  "lessons": [
+    {
+      "lessonNo": "1~2",
+      "title": "지역의 옛 모습과 오늘날 비교하기(서울역 사례·옛이야기)",
+      "hours": 2,
+      "pages": [
+        120,
+        125
+      ]
+    },
+    {
+      "lessonNo": "3~4",
+      "title": "여러 가지 자료로 지역 사람들의 옛 생활 모습 살펴보기(신문 기사)",
+      "hours": 2,
+      "pages": [
+        126,
+        127
+      ]
+    },
+    {
+      "lessonNo": "5~7",
+      "title": "우리 지역 변화 조사하기 및 조사 보고서 작성(활동자료 12)",
+      "hours": 3,
+      "pages": [
+        128,
+        132
+      ]
+    },
+    {
+      "lessonNo": "8~9",
+      "title": "달라진 생활 모습 표현하기(디지털+ 영상 편집 도구 제작)",
+      "hours": 2,
+      "pages": [
+        133,
+        136
+      ]
+    },
+    {
+      "lessonNo": "10~11",
+      "title": "주제 마무리(사칙연산 변화 표현) 및 대단원 마무리(생각 그물·낱말 카드 놀이)",
+      "hours": 2,
+      "pages": [
+        137,
+        143
+      ]
+    }
+  ]
+}
