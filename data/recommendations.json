@@ -339,5 +339,103 @@
       "EDGE_REQ_014"
     ],
     "color": "#0F766E"
+  },
+  {
+    "id": "REC_SEL_01",
+    "semester": 1,
+    "category": "사회정서·인성",
+    "title": "나를 알고 감정을 다독이는 시작 주간",
+    "drivingQuestion": "나의 고유한 강점과 감정을 발견하고, 친구와 따뜻하게 마음을 나누며 안전하게 새 학기를 시작할 수 있을까?",
+    "unitIds": [
+      "MOR_S1_U01",
+      "MOR_S1_U02",
+      "KOR_S1_R01",
+      "MUS_S1_U01"
+    ],
+    "recommendedWeekStart": 1,
+    "recommendedWeekEnd": 5,
+    "expectedSavedHours": 2,
+    "rationale": "도덕 '나를 찾아 떠나는 여행'(자아·감정 조절)·'성실하게 사는 삶'을 국어 독서 단원(마음 책 소개) 및 음악 '내 친구 이름'·'모두 다 꽃이야'와 엮어 자기인식·자기관리 기반을 다집니다.",
+    "keyStandardIds": [
+      "[4도01-01]",
+      "[4도01-02]",
+      "[4국05-03]",
+      "[4음01-01]"
+    ],
+    "resolvesEdgeIds": [],
+    "color": "#0D9488"
+  },
+  {
+    "id": "REC_SEL_02",
+    "semester": 1,
+    "category": "사회정서·인성",
+    "title": "표정과 편지로 마음을 잇는 공감 교실",
+    "drivingQuestion": "가족과 친구의 말과 행동을 단서로 마음을 헤아리고, 배려하는 표현으로 관계를 더 따뜻하게 가꿀 수 있을까?",
+    "unitIds": [
+      "MOR_S1_U03",
+      "KOR_S1_U01",
+      "KOR_S1_U05"
+    ],
+    "recommendedWeekStart": 5,
+    "recommendedWeekEnd": 13,
+    "expectedSavedHours": 3,
+    "rationale": "도덕 '함께하는 우리 가족'(효·우애)과 국어 '생생하게 표현해요'(표정·몸짓·말투)·'인물에게 마음을 전해요'(인물 추론·편지 쓰기)를 연결해 사회적 인식과 관계기술을 실제 글쓰기로 이어갑니다.",
+    "keyStandardIds": [
+      "[4도02-01]",
+      "[4국01-03]",
+      "[4국03-03]",
+      "[4국05-02]"
+    ],
+    "resolvesEdgeIds": [],
+    "color": "#2563EB"
+  },
+  {
+    "id": "REC_SEL_03",
+    "semester": 2,
+    "category": "사회정서·인성",
+    "title": "다름을 존중하고 공감하는 열린 세상",
+    "drivingQuestion": "서로 다른 감정과 문화를 편견 없이 이해하고, 존중하는 대화와 음악으로 어울려 살아갈 수 있을까?",
+    "unitIds": [
+      "MOR_S2_U05",
+      "SOC_S2_U01_2",
+      "KOR_S2_U04"
+    ],
+    "recommendedWeekStart": 19,
+    "recommendedWeekEnd": 28,
+    "expectedSavedHours": 3,
+    "rationale": "도덕 '너와 나의 공감'(공감 1·2·3단계)과 사회 '다양한 문화가 어우러지는 사회'(편견·차별 극복), 국어 '높임 표현과 존중하는 대화'를 통합해 다양성 포용 역량을 기릅니다.",
+    "keyStandardIds": [
+      "[4도02-02]",
+      "[4사03-02]",
+      "[4국01-04]",
+      "[4국04-02]"
+    ],
+    "resolvesEdgeIds": [],
+    "color": "#0369A1"
+  },
+  {
+    "id": "REC_SEL_04",
+    "semester": 2,
+    "category": "사회정서·인성",
+    "title": "공정·생명 존중으로 잇는 지구 시민 프로젝트",
+    "drivingQuestion": "공정한 규칙과 생명 존중의 태도를 바탕으로, 우리 반과 생태 공동체의 문제를 해결하는 실천을 제안할 수 있을까?",
+    "unitIds": [
+      "MOR_S2_U06",
+      "MOR_S2_U07",
+      "MOR_S2_U08",
+      "SCI_S2_U02"
+    ],
+    "recommendedWeekStart": 26,
+    "recommendedWeekEnd": 34,
+    "expectedSavedHours": 3,
+    "rationale": "도덕 '공정하게 행동해요'·'생명을 존중해요'·'더 나은 세상을 향한 탐구'와 과학 '지구와 바다'(갯벌의 가치와 보전)를 결합해 책임 있는 의사결정과 생태 공생 실천으로 마무리합니다.",
+    "keyStandardIds": [
+      "[4도03-01]",
+      "[4도04-01]",
+      "[4도04-02]",
+      "[4과11-03]"
+    ],
+    "resolvesEdgeIds": [],
+    "color": "#059669"
   }
 ]

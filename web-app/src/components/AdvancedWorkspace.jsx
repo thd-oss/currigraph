@@ -18,6 +18,7 @@ export default function AdvancedWorkspace({
   atoms = [],
   modules = [],
   templates = [],
+  presets = [],
   standardsMap,
   audit,
   bridgeConnected,
@@ -68,18 +69,20 @@ export default function AdvancedWorkspace({
     setDrawerModuleId(nextMod.id);
   };
 
-  const handleLoadTemplates = () => {
-    if (!templates.length) return;
+  const handleLoadPreset = (preset) => {
+    const sourceModules = preset?.modules || templates;
+    const label = preset?.label || '8대 주제 예시안';
+    if (!sourceModules.length) return;
     const apply = () => {
-      const cloned = cloneTemplateModules(templates);
+      const cloned = cloneTemplateModules(sourceModules);
       onUpdateModules?.(cloned);
       setActiveModuleId(cloned[0]?.id || null);
       setDrawerModuleId(null);
     };
     if (modules.length === 0) return apply();
     setConfirmState({
-      title: '예시안 불러오기',
-      message: '현재 구성을 8대 주제 예시안으로 교체할까요?',
+      title: '재구성안 불러오기',
+      message: `현재 구성을 '${label}'(으)로 교체할까요?`,
       confirmLabel: '교체하기',
       onConfirm: () => { setConfirmState(null); apply(); },
     });
@@ -144,6 +147,7 @@ export default function AdvancedWorkspace({
           />
           <ThemeAssemblerBoard
             modules={modules}
+            presets={presets}
             atomMap={atomMap}
             conflicts={audit.conflicts}
             activeModuleId={activeModuleId}
@@ -155,7 +159,7 @@ export default function AdvancedWorkspace({
               setDrawerModuleId(id);
             }}
             onCreateModule={handleCreateModule}
-            onLoadTemplates={handleLoadTemplates}
+            onLoadPreset={handleLoadPreset}
             onClearModules={handleClearModules}
             onDropAtom={handleAssignAtom}
             onUnassignAtom={handleUnassignAtom}

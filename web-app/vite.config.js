@@ -18,6 +18,7 @@ const ALLOWED_FILES = new Set([
   'content_atoms',
   'advanced_modules',
   'advanced_templates',
+  'advanced_presets',
   'sources',
 ]);
 
@@ -46,6 +47,7 @@ async function readAllDataFiles() {
     `r:${(payload.recommendations || []).length}`,
     `a:${(payload.content_atoms || []).length}`,
     `m:${(payload.advanced_modules || []).length}`,
+    `p:${(payload.advanced_presets || []).length}`,
     `c:${(payload.concepts || []).length}`,
   ].join('|');
   payload.datasetVersion = crypto.createHash('sha1').update(versionInput).digest('hex').slice(0, 10);

@@ -48,6 +48,7 @@ function normalizeDataset(json) {
     content_atoms: Array.isArray(json?.content_atoms) ? json.content_atoms : [],
     advanced_modules: Array.isArray(json?.advanced_modules) ? json.advanced_modules : [],
     advanced_templates: Array.isArray(json?.advanced_templates) ? json.advanced_templates : [],
+    advanced_presets: Array.isArray(json?.advanced_presets) ? json.advanced_presets : [],
     sources: json?.sources && typeof json.sources === 'object' ? json.sources : null,
   };
 }

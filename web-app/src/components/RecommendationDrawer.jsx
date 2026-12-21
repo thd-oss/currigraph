@@ -9,9 +9,10 @@ const SEMESTER_FILTERS = [
   { key: '2', label: '2학기' },
 ];
 
-const CATEGORY_FILTERS = ['전체', '주제융합', '역전해소', '지역화'];
+const CATEGORY_FILTERS = ['전체', '사회정서·인성', '주제융합', '역전해소', '지역화'];
 
 const CATEGORY_BADGE_STYLE = {
+  '사회정서·인성': 'bg-emerald-50 text-emerald-800 border-emerald-200',
   주제융합: 'bg-teal-50 text-teal-800 border-teal-200',
   역전해소: 'bg-red-50 text-red-700 border-red-200',
   지역화: 'bg-amber-50 text-amber-800 border-amber-200',

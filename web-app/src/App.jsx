@@ -25,7 +25,7 @@ import {
 const STD_NAV_ITEMS = [{ id: 'NETWORK', label: '3D 관계망', Icon: Network }, { id: 'BOARD', label: '학기 보드', Icon: GitBranch }, { id: 'AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '기준·원문', Icon: FolderOpen }];
 const ADV_NAV_ITEMS = [{ id: 'ADV_ASSEMBLE', label: '해체 조립', Icon: Puzzle }, { id: 'ADV_AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '기준·원문', Icon: FolderOpen }];
 const SYNC_ICON = { bridge: { Icon: Cloud, color: 'text-emerald-600' }, 'local-api': { Icon: HardDrive, color: 'text-slate-600' }, snapshot: { Icon: Database, color: 'text-amber-600' }, 'snapshot-override': { Icon: Database, color: 'text-amber-600' } };
-const EMPTY_DATA = { standards: [], concepts: [], units: [], edges: [], themes: [], recommendations: [], content_atoms: [], advanced_modules: [], advanced_templates: [], sources: null };
+const EMPTY_DATA = { standards: [], concepts: [], units: [], edges: [], themes: [], recommendations: [], content_atoms: [], advanced_modules: [], advanced_templates: [], advanced_presets: [], sources: null };
 
 function buildAdoptedTheme(rec, curUnitMap) {
   const start = rec.recommendedWeekStart ?? rec.plannedWeekStart ?? 1;
@@ -312,7 +312,7 @@ export default function App() {
           {activeView === 'RESOURCES' ? (
             <ResourcesView sources={data.sources} standards={data.standards} units={data.units} atoms={data.content_atoms} bridgeConnected={bridgeConnected} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
           ) : appMode === 'ADVANCED' ? (
-            <AdvancedWorkspace activeTab={activeView} onChangeTab={setActiveView} atoms={data.content_atoms} modules={data.advanced_modules} templates={data.advanced_templates} standardsMap={standardsMap} audit={advancedAudit} bridgeConnected={bridgeConnected} onUpdateModules={handleUpdateAdvancedModules} onUpdateAtoms={handleUpdateContentAtoms} onCreateProjectFolder={handleCreateProjectFolder} onListProjectFiles={handleListProjectFiles} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
+            <AdvancedWorkspace activeTab={activeView} onChangeTab={setActiveView} atoms={data.content_atoms} modules={data.advanced_modules} templates={data.advanced_templates} presets={data.advanced_presets} standardsMap={standardsMap} audit={advancedAudit} bridgeConnected={bridgeConnected} onUpdateModules={handleUpdateAdvancedModules} onUpdateAtoms={handleUpdateContentAtoms} onCreateProjectFolder={handleCreateProjectFolder} onListProjectFiles={handleListProjectFiles} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
           ) : activeView === 'NETWORK' ? (
             <ConceptNetworkView units={data.units} edges={data.edges} selectedUnitId={selectedUnitId} selectedEdgeId={selectedEdgeId} previewUnitIds={previewUnitIds} showRecommendations={showRecommendations} onToggleRecommendations={() => setShowRecommendations((v) => !v)} onSelectUnit={handleSelectUnit} onSelectEdge={handleSelectEdge} onBatchCheckUnits={(ids) => { setCheckedUnitIds(ids); setInspectorTab('THEME'); }} />
           ) : activeView === 'BOARD' ? (
