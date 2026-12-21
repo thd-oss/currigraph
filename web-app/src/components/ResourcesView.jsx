@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { SUBJECT_BADGE_STYLE } from '../utils/graphLogic.js';
 import { listOutputFolders } from '../utils/dataStore.js';
+import TextbookCurriculumView from './TextbookCurriculumView.jsx';
 
 const STATUS_BADGE = {
   complete: {
@@ -34,9 +35,12 @@ function formatBytes(bytes) {
 export default function ResourcesView({
   sources,
   standards,
+  units = [],
+  atoms = [],
   bridgeConnected = false,
   onOpenSyncDialog,
 }) {
+  const [subTab, setSubTab] = useState('CURRICULUM');
   const [outputData, setOutputData] = useState(null);
   const [outputsLoading, setOutputsLoading] = useState(false);
   const [outputsError, setOutputsError] = useState('');
@@ -91,7 +95,14 @@ export default function ResourcesView({
     return [];
   }, [outputData]);
 
-  if (!sources) {
+  const textbookStdCount = useMemo(() => {
+    const ids = new Set();
+    for (const u of units || []) for (const sid of u.standardIds || []) ids.add(sid);
+    for (const a of atoms || []) for (const sid of a.standardIds || []) ids.add(sid);
+    return ids.size;
+  }, [units, atoms]);
+
+  if (!sources && subTab === 'FILES') {
     return (
       <div className="h-full bg-white border border-slate-200 rounded-xl flex items-center justify-center p-6 text-sm text-slate-500">
         연결된 원문·교과서 목록이 아직 없습니다.
@@ -100,32 +111,61 @@ export default function ResourcesView({
   }
 
   return (
-    <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
-      <div className="px-5 py-3.5 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-2 text-xs tabular-nums">
-          <span className="font-bold text-slate-900 mr-1">교육과정 원문 · 3학년 교과서</span>
-          <span className="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 font-medium">
-            원문 {docs.length}종
-          </span>
-          <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200 font-medium">
-            성취기준 {standards?.length || 0}개
-          </span>
-          <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-medium">
-            교과서 {collections.length}교과
-          </span>
-          {missing.length > 0 && (
-            <span className="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 font-medium">
-              미보유 {missing.length}건
-            </span>
+    <div className="flex flex-col h-full bg-white border border-[var(--border-hairline)] rounded-xl overflow-hidden">
+      <div className="no-print px-5 py-3 bg-slate-50 border-b border-[var(--border-hairline)] flex flex-wrap items-center justify-between gap-3 shrink-0">
+        <div className="flex flex-wrap items-center gap-2.5 text-xs tabular-nums">
+          <div className="inline-flex p-0.5 bg-slate-200/75 rounded-lg text-xs font-semibold">
+            <button
+              type="button"
+              onClick={() => setSubTab('CURRICULUM')}
+              className={`px-3 py-1 rounded-md cursor-pointer whitespace-nowrap ${
+                subTab === 'CURRICULUM' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              교과서 교육과정·내용
+            </button>
+            <button
+              type="button"
+              onClick={() => setSubTab('FILES')}
+              className={`px-3 py-1 rounded-md cursor-pointer whitespace-nowrap ${
+                subTab === 'FILES' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+              }`}
+            >
+              원문 PDF · 드라이브
+            </button>
+          </div>
+          {subTab === 'CURRICULUM' ? (
+            <>
+              <span className="px-2.5 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-semibold">
+                교과서 등재 {textbookStdCount}기준
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700 border border-slate-200 font-medium">
+                교수학습내용 {atoms.length}개
+              </span>
+            </>
+          ) : (
+            <>
+              <span className="px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200 font-medium">
+                원문 {docs.length}종
+              </span>
+              <span className="px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 font-medium">
+                교과서 {collections.length}교과
+              </span>
+              {missing.length > 0 && (
+                <span className="px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 font-medium">
+                  미보유 {missing.length}건
+                </span>
+              )}
+            </>
           )}
         </div>
 
-        {rootFolder?.url && (
+        {subTab === 'FILES' && rootFolder?.url && (
           <a
             href={rootFolder.url}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-slate-900 rounded-md hover:bg-slate-800 transition-colors"
+            className="cg-press inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold text-white bg-slate-900 rounded-lg hover:bg-slate-800"
           >
             <FolderOpen className="w-3.5 h-3.5" />
             드라이브 허브 열기
@@ -134,6 +174,11 @@ export default function ResourcesView({
         )}
       </div>
 
+      {subTab === 'CURRICULUM' ? (
+        <div className="flex-1 min-h-0">
+          <TextbookCurriculumView standards={standards} units={units} atoms={atoms} />
+        </div>
+      ) : (
       <div className="scroll-pane flex-1 overflow-y-auto p-5">
         <div className="max-w-7xl mx-auto w-full space-y-6">
         {(spreadsheetMeta?.url || outputsFolder?.url) && (
@@ -494,6 +539,7 @@ export default function ResourcesView({
         )}
         </div>
       </div>
+      )}
     </div>
   );
 }

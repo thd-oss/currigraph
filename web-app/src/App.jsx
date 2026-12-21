@@ -22,8 +22,8 @@ import {
   pullAllFromSheets, syncAllToSheets, createProjectDriveFolder, listProjectDriveFiles,
 } from './utils/dataStore.js';
 
-const STD_NAV_ITEMS = [{ id: 'NETWORK', label: '3D 관계망', Icon: Network }, { id: 'BOARD', label: '학기 보드', Icon: GitBranch }, { id: 'AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '원문', Icon: FolderOpen }];
-const ADV_NAV_ITEMS = [{ id: 'ADV_ASSEMBLE', label: '해체 조립', Icon: Puzzle }, { id: 'ADV_AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '원문', Icon: FolderOpen }];
+const STD_NAV_ITEMS = [{ id: 'NETWORK', label: '3D 관계망', Icon: Network }, { id: 'BOARD', label: '학기 보드', Icon: GitBranch }, { id: 'AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '기준·원문', Icon: FolderOpen }];
+const ADV_NAV_ITEMS = [{ id: 'ADV_ASSEMBLE', label: '해체 조립', Icon: Puzzle }, { id: 'ADV_AUDIT', label: '누락 점검', Icon: ClipboardCheck }, { id: 'RESOURCES', label: '기준·원문', Icon: FolderOpen }];
 const SYNC_ICON = { bridge: { Icon: Cloud, color: 'text-emerald-600' }, 'local-api': { Icon: HardDrive, color: 'text-slate-600' }, snapshot: { Icon: Database, color: 'text-amber-600' }, 'snapshot-override': { Icon: Database, color: 'text-amber-600' } };
 const EMPTY_DATA = { standards: [], concepts: [], units: [], edges: [], themes: [], recommendations: [], content_atoms: [], advanced_modules: [], advanced_templates: [], sources: null };
 
@@ -297,7 +297,7 @@ export default function App() {
             )}
           </div>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <nav className="inline-flex p-0.5 bg-[var(--bg-subtle)] border border-[var(--border-hairline)] rounded-lg text-xs font-semibold">
             {navItems.map(({ id, label, Icon }) => (
               <button key={id} type="button" onClick={() => setActiveView(id)} className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md cursor-pointer whitespace-nowrap ${activeView === id ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}><Icon className="w-3.5 h-3.5 shrink-0" /> {label}</button>
@@ -310,7 +310,7 @@ export default function App() {
       <main className="flex-1 flex flex-col lg:flex-row gap-3 p-3 overflow-hidden">
         <div className="flex-1 min-w-0 h-full">
           {activeView === 'RESOURCES' ? (
-            <ResourcesView sources={data.sources} standards={data.standards} bridgeConnected={bridgeConnected} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
+            <ResourcesView sources={data.sources} standards={data.standards} units={data.units} atoms={data.content_atoms} bridgeConnected={bridgeConnected} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
           ) : appMode === 'ADVANCED' ? (
             <AdvancedWorkspace activeTab={activeView} onChangeTab={setActiveView} atoms={data.content_atoms} modules={data.advanced_modules} templates={data.advanced_templates} standardsMap={standardsMap} audit={advancedAudit} bridgeConnected={bridgeConnected} onUpdateModules={handleUpdateAdvancedModules} onUpdateAtoms={handleUpdateContentAtoms} onCreateProjectFolder={handleCreateProjectFolder} onListProjectFiles={handleListProjectFiles} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
           ) : activeView === 'NETWORK' ? (

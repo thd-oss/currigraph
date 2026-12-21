@@ -162,3 +162,25 @@
     transition: opacity 150ms ease !important;
   }
 }
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body,
+  #root,
+  main,
+  .h-dvh,
+  .overflow-hidden,
+  .overflow-y-auto {
+    height: auto !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+  }
+  article,
+  tr {
+    break-inside: avoid;
+  }
+}

@@ -104,10 +104,10 @@ export default function AdvancedCoverageView({
               교수 내용·범위 원자
             </button>
             <button type="button" onClick={() => switchTab('G3')} className={`px-3 py-1.5 rounded-md cursor-pointer ${activeTab === 'G3' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>
-              3학년 성취기준
+              교과서 성취기준
             </button>
             <button type="button" onClick={() => switchTab('REF')} className={`px-3 py-1.5 rounded-md tabular-nums cursor-pointer ${activeTab === 'REF' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>
-              학년군 참고 ({summary.refTotalStandards}개)
+              4학년·미보유 참고 ({summary.refTotalStandards}개)
             </button>
           </div>
           {activeTab !== 'REF' && (
