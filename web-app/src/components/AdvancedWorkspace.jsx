@@ -136,7 +136,7 @@ export default function AdvancedWorkspace({
           }}
         />
       ) : (
-        <div className="flex flex-col lg:flex-row gap-3 h-full overflow-hidden">
+        <div className="scroll-pane flex flex-col lg:flex-row gap-3 h-full overflow-y-auto lg:overflow-hidden">
           <AtomPalette
             atomRows={audit.atomRows}
             activeModule={activeModule}

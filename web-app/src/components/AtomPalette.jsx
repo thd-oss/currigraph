@@ -47,7 +47,7 @@ export default function AtomPalette({
   };
 
   return (
-    <aside className="w-full lg:w-[360px] h-full flex flex-col bg-white border border-[var(--border-hairline)] rounded-xl overflow-hidden shrink-0">
+    <aside className="w-full lg:w-[360px] h-[52dvh] lg:h-full flex flex-col bg-white border border-[var(--border-hairline)] rounded-xl overflow-hidden shrink-0">
       <div className="px-4 py-3 bg-slate-50 border-b border-slate-200 space-y-2.5 shrink-0">
         <div className="flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">

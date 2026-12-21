@@ -59,7 +59,7 @@ export default function ThemeAssemblerBoard({
   };
 
   return (
-    <section className="flex-1 min-w-0 h-full flex flex-col bg-white border border-slate-200 rounded-xl overflow-hidden">
+    <section className="flex-1 min-w-0 min-h-[420px] lg:min-h-0 lg:h-full flex flex-col bg-white border border-slate-200 rounded-xl overflow-hidden">
       <div className="px-4 py-3 bg-slate-50 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
         <div className="inline-flex p-0.5 bg-slate-200/75 rounded-lg text-xs font-semibold">
           {SEMESTER_TABS.map((key) => (
