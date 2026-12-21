@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react';
 import {
   GitBranch, Network, FolderOpen, ClipboardCheck, Cloud, HardDrive, Database,
-  CheckCircle2, AlertTriangle, RotateCcw,
+  CheckCircle2, AlertTriangle, RotateCcw, Puzzle,
 } from 'lucide-react';
 import SwimlaneTimeline from './components/SwimlaneTimeline.jsx';
 import ConceptNetworkView from './components/ConceptNetworkView.jsx';
@@ -11,29 +11,37 @@ import InspectorPanel from './components/InspectorPanel.jsx';
 import RecommendationDrawer from './components/RecommendationDrawer.jsx';
 import ProjectLessonStudio from './components/ProjectLessonStudio.jsx';
 import DriveSyncDialog from './components/DriveSyncDialog.jsx';
+import AdvancedWorkspace from './components/AdvancedWorkspace.jsx';
 import { TOTAL_WEEKS, isEdgeInConflict } from './utils/graphLogic.js';
 import { SEMESTER_SPLIT_WEEK, buildDefaultScheduleForTheme, recalculateThemeHours } from './utils/coverageEngine.js';
+import { computeAdvancedAudit } from './utils/advancedEngine.js';
 import {
   IS_STATIC_MODE, loadWorkspaceData, saveWorkspaceFile, clearStaticOverrides,
   consumeConnectHashFromUrl, setBridgeConfig, clearBridgeConfig, testBridgeConnection,
   pullAllFromSheets, syncAllToSheets, createProjectDriveFolder, listProjectDriveFiles,
 } from './utils/dataStore.js';
 
-const NAV_ITEMS = [
+const STD_NAV_ITEMS = [
   { id: 'NETWORK', label: '3D 관계망·추천', Icon: Network },
   { id: 'BOARD', label: '학기 설계 보드', Icon: GitBranch },
   { id: 'AUDIT', label: '달성·누락 점검', Icon: ClipboardCheck },
   { id: 'RESOURCES', label: '원문·교과서', Icon: FolderOpen },
 ];
-
+const ADV_NAV_ITEMS = [
+  { id: 'ADV_ASSEMBLE', label: '해체·주제 조립', Icon: Puzzle },
+  { id: 'ADV_AUDIT', label: '내용·성취기준 점검', Icon: ClipboardCheck },
+  { id: 'RESOURCES', label: '원문·교과서', Icon: FolderOpen },
+];
 const SYNC_ICON = {
   bridge: { Icon: Cloud, color: 'text-emerald-600' },
   'local-api': { Icon: HardDrive, color: 'text-slate-600' },
   snapshot: { Icon: Database, color: 'text-amber-600' },
   'snapshot-override': { Icon: Database, color: 'text-amber-600' },
 };
-
-const EMPTY_DATA = { standards: [], concepts: [], units: [], edges: [], themes: [], recommendations: [], sources: null };
+const EMPTY_DATA = {
+  standards: [], concepts: [], units: [], edges: [], themes: [],
+  recommendations: [], content_atoms: [], advanced_modules: [], advanced_templates: [], sources: null,
+};
 
 function buildAdoptedTheme(rec, curUnitMap) {
   const start = rec.recommendedWeekStart ?? rec.plannedWeekStart ?? 1;
@@ -66,6 +74,7 @@ export default function App() {
   const [syncSource, setSyncSource] = useState(IS_STATIC_MODE ? 'snapshot' : 'local-api');
   const [syncStatus, setSyncStatus] = useState(IS_STATIC_MODE ? '브라우저 저장' : '저장됨');
 
+  const [appMode, setAppMode] = useState('STANDARD');
   const [activeView, setActiveView] = useState('NETWORK');
   const [inspectorTab, setInspectorTab] = useState('CONFLICTS');
   const [semesterMode, setSemesterMode] = useState('S1');
@@ -124,6 +133,10 @@ export default function App() {
     const savedHours = data.themes.reduce((sum, t) => sum + (t.savedHours || 0), 0);
     return { conflicts, themeCount: data.themes.length, savedHours };
   }, [data.edges, data.themes, unitMap]);
+  const advancedAudit = useMemo(() => computeAdvancedAudit({ atoms: data.content_atoms, modules: data.advanced_modules, standards: data.standards }), [data.content_atoms, data.advanced_modules, data.standards]);
+  const handleSwitchMode = useCallback((nextMode) => { setAppMode(nextMode); setShowRecommendations(false); setStudioThemeId(null); setActiveView((cur) => (cur === 'RESOURCES' ? 'RESOURCES' : nextMode === 'ADVANCED' ? 'ADV_ASSEMBLE' : 'NETWORK')); }, []);
+  const handleUpdateAdvancedModules = useCallback((nextModules) => { commitData({ ...dataRef.current, advanced_modules: nextModules }); saveFile('advanced_modules', nextModules); }, [commitData, saveFile]);
+  const handleUpdateContentAtoms = useCallback((nextAtoms) => { commitData({ ...dataRef.current, content_atoms: nextAtoms }); saveFile('content_atoms', nextAtoms); }, [commitData, saveFile]);
 
   const handleSelectUnit = useCallback((uid) => { setSelectedUnitId(uid); setInspectorTab('UNIT'); }, []);
   const handleSelectEdge = useCallback((eid) => { setSelectedEdgeId(eid); setInspectorTab('CONFLICTS'); }, []);
@@ -208,9 +221,10 @@ export default function App() {
     const folderUrl = res?.folderUrl || res?.folder?.url || res?.url || null;
     if (themeId && (folderId || folderUrl)) {
       const prev = dataRef.current;
-      const nextThemes = prev.themes.map((t) => (t.id === themeId ? { ...t, driveFolderId: folderId, driveFolderUrl: folderUrl } : t));
-      commitData({ ...prev, themes: nextThemes });
-      saveFile('themes', nextThemes);
+      const key = prev.advanced_modules.some((m) => m.id === themeId) ? 'advanced_modules' : 'themes';
+      const nextArr = prev[key].map((t) => (t.id === themeId ? { ...t, driveFolderId: folderId, driveFolderUrl: folderUrl } : t));
+      commitData({ ...prev, [key]: nextArr });
+      saveFile(key, nextArr);
     }
     return res;
   }, [commitData, saveFile]);
@@ -257,66 +271,66 @@ export default function App() {
   const syncVisual = SYNC_ICON[syncSource] || SYNC_ICON.snapshot;
   const SyncIcon = syncVisual.Icon;
   const bridgeConnected = syncSource === 'bridge';
-  const showInspector = activeView === 'NETWORK' || activeView === 'BOARD';
+  const navItems = appMode === 'ADVANCED' ? ADV_NAV_ITEMS : STD_NAV_ITEMS;
+  const showInspector = appMode === 'STANDARD' && (activeView === 'NETWORK' || activeView === 'BOARD');
+  const advSum = advancedAudit.summary;
 
   return (
     <div className="h-screen flex flex-col bg-slate-50 text-slate-900 overflow-hidden">
       <header className="px-4 py-2.5 bg-white border-b border-slate-200 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
-        <div className="flex items-center gap-3">
-          <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2.5">
+          <div className="flex items-center gap-1.5">
             <h1 className="text-base font-bold tracking-tight text-slate-900">CurriGraph</h1>
-            <span className="px-2 py-0.5 text-[11px] font-medium bg-slate-100 text-slate-600 rounded-md">3학년</span>
+            <span className="px-1.5 py-0.5 text-[11px] font-medium bg-slate-100 text-slate-600 rounded-md">3학년</span>
           </div>
-          <div className="hidden xl:flex items-center gap-1.5 pl-3 border-l border-slate-200 text-xs tabular-nums">
-            {metrics.conflicts > 0 ? (
-              <button type="button" onClick={() => { if (!showInspector) setActiveView('BOARD'); setInspectorTab('CONFLICTS'); }} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-red-50 text-red-700 border border-red-200 cursor-pointer">
-                <AlertTriangle className="w-3.5 h-3.5" /> 위계 역전 {metrics.conflicts}건
-              </button>
+          <div className="inline-flex p-0.5 bg-slate-100 border border-slate-200 rounded-lg text-[11px] font-semibold">
+            <button type="button" onClick={() => handleSwitchMode('STANDARD')} className={`px-2 py-1 rounded-md cursor-pointer transition-colors whitespace-nowrap ${appMode === 'STANDARD' ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>표준</button>
+            <button type="button" onClick={() => handleSwitchMode('ADVANCED')} className={`px-2 py-1 rounded-md cursor-pointer transition-colors whitespace-nowrap ${appMode === 'ADVANCED' ? 'bg-teal-600 text-white shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>고급 · 해체 조립</button>
+          </div>
+          <div className="hidden 2xl:flex items-center gap-1.5 pl-2.5 border-l border-slate-200 text-xs tabular-nums">
+            {appMode === 'STANDARD' ? (
+              <>
+                {metrics.conflicts > 0 ? (
+                  <button type="button" onClick={() => { if (!showInspector) setActiveView('BOARD'); setInspectorTab('CONFLICTS'); }} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-red-50 text-red-700 border border-red-200 cursor-pointer"><AlertTriangle className="w-3.5 h-3.5" /> 위계 역전 {metrics.conflicts}건</button>
+                ) : (
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200"><CheckCircle2 className="w-3.5 h-3.5" /> 충돌 없음</span>
+                )}
+                <span className="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-medium">프로젝트 {metrics.themeCount}개 · -{metrics.savedHours}차시</span>
+              </>
             ) : (
-              <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
-                <CheckCircle2 className="w-3.5 h-3.5" /> 충돌 없음
-              </span>
+              <>
+                {advSum.unassignedAtoms > 0 ? (
+                  <button type="button" onClick={() => setActiveView('ADV_AUDIT')} className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-red-50 text-red-700 border border-red-200 cursor-pointer"><AlertTriangle className="w-3.5 h-3.5" /> 미배당 {advSum.unassignedAtoms}건</button>
+                ) : (
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200"><CheckCircle2 className="w-3.5 h-3.5" /> 전 내용 배당</span>
+                )}
+                <span className={`px-2 py-0.5 rounded-full border font-medium ${advSum.conflictCount > 0 ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-teal-50 text-teal-800 border-teal-200'}`}>역전 {advSum.conflictCount}건 · 주제 {advSum.moduleCount}개</span>
+              </>
             )}
-            <span className="px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-medium">
-              프로젝트 {metrics.themeCount}개 · -{metrics.savedHours}차시
-            </span>
           </div>
         </div>
-
         <div className="flex items-center gap-2">
           <nav className="inline-flex p-0.5 bg-slate-100 border border-slate-200 rounded-lg text-xs font-semibold">
-            {NAV_ITEMS.map(({ id, label, Icon }) => (
-              <button key={id} type="button" onClick={() => setActiveView(id)} className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md transition-colors cursor-pointer whitespace-nowrap ${activeView === id ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}>
-                <Icon className="w-3.5 h-3.5" /> {label}
-              </button>
+            {navItems.map(({ id, label, Icon }) => (
+              <button key={id} type="button" onClick={() => setActiveView(id)} className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-md transition-colors cursor-pointer whitespace-nowrap ${activeView === id ? 'bg-white text-slate-900 shadow-2xs' : 'text-slate-600 hover:text-slate-900'}`}><Icon className="w-3.5 h-3.5" /> {label}</button>
             ))}
           </nav>
-
-          <button type="button" onClick={() => setSyncDialogOpen(true)} className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 px-2.5 py-1.5 rounded-md cursor-pointer whitespace-nowrap">
-            <SyncIcon className={`w-3.5 h-3.5 ${syncVisual.color}`} />
-            <span>{syncStatus}</span>
-          </button>
-          {IS_STATIC_MODE && hasLocalOverrides && (
-            <button type="button" onClick={handleResetOverrides} title="브라우저 수정 내역 초기화" aria-label="브라우저 수정 내역 초기화" className="p-1.5 text-slate-500 hover:text-red-700 bg-slate-50 border border-slate-200 rounded-md cursor-pointer">
-              <RotateCcw className="w-3.5 h-3.5" />
-            </button>
-          )}
+          <button type="button" onClick={() => setSyncDialogOpen(true)} className="inline-flex items-center gap-1.5 text-[11px] font-medium text-slate-700 bg-slate-50 hover:bg-slate-100 border border-slate-200 px-2.5 py-1.5 rounded-md cursor-pointer whitespace-nowrap"><SyncIcon className={`w-3.5 h-3.5 ${syncVisual.color}`} /><span>{syncStatus}</span></button>
+          {IS_STATIC_MODE && hasLocalOverrides && (<button type="button" onClick={handleResetOverrides} title="브라우저 수정 내역 초기화" aria-label="브라우저 수정 내역 초기화" className="p-1.5 text-slate-500 hover:text-red-700 bg-slate-50 border border-slate-200 rounded-md cursor-pointer"><RotateCcw className="w-3.5 h-3.5" /></button>)}
         </div>
       </header>
-
       <main className="flex-1 flex flex-col lg:flex-row gap-3 p-3 overflow-hidden">
         <div className="flex-1 min-w-0 h-full">
-          {activeView === 'NETWORK' && (
-            <ConceptNetworkView units={data.units} edges={data.edges} selectedUnitId={selectedUnitId} selectedEdgeId={selectedEdgeId} previewUnitIds={previewUnitIds} showRecommendations={showRecommendations} onToggleRecommendations={() => setShowRecommendations((v) => !v)} onSelectUnit={handleSelectUnit} onSelectEdge={handleSelectEdge} onBatchCheckUnits={(ids) => { setCheckedUnitIds(ids); setInspectorTab('THEME'); }} />
-          )}
-          {activeView === 'BOARD' && (
-            <SwimlaneTimeline units={data.units} edges={data.edges} conceptsMap={conceptsMap} themes={data.themes} selectedUnitId={selectedUnitId} selectedEdgeId={selectedEdgeId} checkedUnitIds={checkedUnitIds} highlightedThemeId={highlightedThemeId} semesterMode={semesterMode} onChangeSemesterMode={setSemesterMode} onSelectUnit={handleSelectUnit} onSelectEdge={handleSelectEdge} onToggleCheckUnit={handleToggleCheckUnit} onPreviewUnitWeeks={handlePreviewUnitWeeks} onCommitUnitWeeks={handleCommitUnitWeeks} onOpenProjectStudio={setStudioThemeId} />
-          )}
-          {activeView === 'AUDIT' && (
-            <CoverageAuditView units={data.units} themes={data.themes} standards={data.standards} edges={data.edges} onJumpToUnit={handleJumpToUnit} onOpenProjectStudio={setStudioThemeId} />
-          )}
-          {activeView === 'RESOURCES' && (
+          {activeView === 'RESOURCES' ? (
             <ResourcesView sources={data.sources} standards={data.standards} bridgeConnected={bridgeConnected} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
+          ) : appMode === 'ADVANCED' ? (
+            <AdvancedWorkspace activeTab={activeView} onChangeTab={setActiveView} atoms={data.content_atoms} modules={data.advanced_modules} templates={data.advanced_templates} standardsMap={standardsMap} audit={advancedAudit} bridgeConnected={bridgeConnected} onUpdateModules={handleUpdateAdvancedModules} onUpdateAtoms={handleUpdateContentAtoms} onCreateProjectFolder={handleCreateProjectFolder} onListProjectFiles={handleListProjectFiles} onOpenSyncDialog={() => setSyncDialogOpen(true)} />
+          ) : activeView === 'NETWORK' ? (
+            <ConceptNetworkView units={data.units} edges={data.edges} selectedUnitId={selectedUnitId} selectedEdgeId={selectedEdgeId} previewUnitIds={previewUnitIds} showRecommendations={showRecommendations} onToggleRecommendations={() => setShowRecommendations((v) => !v)} onSelectUnit={handleSelectUnit} onSelectEdge={handleSelectEdge} onBatchCheckUnits={(ids) => { setCheckedUnitIds(ids); setInspectorTab('THEME'); }} />
+          ) : activeView === 'BOARD' ? (
+            <SwimlaneTimeline units={data.units} edges={data.edges} conceptsMap={conceptsMap} themes={data.themes} selectedUnitId={selectedUnitId} selectedEdgeId={selectedEdgeId} checkedUnitIds={checkedUnitIds} highlightedThemeId={highlightedThemeId} semesterMode={semesterMode} onChangeSemesterMode={setSemesterMode} onSelectUnit={handleSelectUnit} onSelectEdge={handleSelectEdge} onToggleCheckUnit={handleToggleCheckUnit} onPreviewUnitWeeks={handlePreviewUnitWeeks} onCommitUnitWeeks={handleCommitUnitWeeks} onOpenProjectStudio={setStudioThemeId} />
+          ) : (
+            <CoverageAuditView units={data.units} themes={data.themes} standards={data.standards} edges={data.edges} onJumpToUnit={handleJumpToUnit} onOpenProjectStudio={setStudioThemeId} />
           )}
         </div>
         {showInspector && (

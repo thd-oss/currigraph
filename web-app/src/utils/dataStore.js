@@ -2,7 +2,15 @@ export const IS_STATIC_MODE = !import.meta.env?.DEV;
 
 const STORAGE_KEY = 'currigraph:v1:overrides';
 const BRIDGE_CONFIG_KEY = 'currigraph:v1:bridge';
-const EDITABLE_KEYS = new Set(['units', 'edges', 'themes', 'concepts', 'recommendations']);
+const EDITABLE_KEYS = new Set([
+  'units',
+  'edges',
+  'themes',
+  'concepts',
+  'recommendations',
+  'content_atoms',
+  'advanced_modules',
+]);
 const BRIDGE_TIMEOUT_MS = 20000;
 const BRIDGE_POST_CONTENT_TYPE = 'text/plain;charset=utf-8';
 const CONNECT_HASH_PREFIX = 'connect=';
@@ -37,6 +45,9 @@ function normalizeDataset(json) {
     edges: Array.isArray(json?.edges) ? json.edges : [],
     themes: Array.isArray(json?.themes) ? json.themes : [],
     recommendations: Array.isArray(json?.recommendations) ? json.recommendations : [],
+    content_atoms: Array.isArray(json?.content_atoms) ? json.content_atoms : [],
+    advanced_modules: Array.isArray(json?.advanced_modules) ? json.advanced_modules : [],
+    advanced_templates: Array.isArray(json?.advanced_templates) ? json.advanced_templates : [],
     sources: json?.sources && typeof json.sources === 'object' ? json.sources : null,
   };
 }

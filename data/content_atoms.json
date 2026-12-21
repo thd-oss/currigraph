@@ -1,0 +1,4143 @@
+[
+  {
+    "id": "ATOM_KOR_01",
+    "subject": "국어",
+    "domain": "읽기",
+    "recommendedSemester": 1,
+    "title": "책의 표지 살피기와 내용 예측하며 읽기",
+    "knowledgeScope": "제목·앞뒤 표지·차례 등 책의 정보 요소, 질문과 짐작을 활용한 예측 읽기 전략",
+    "skillScope": "책 정보를 살펴 읽을 책을 고르고, 짐작한 내용을 확인·점검하며 끝까지 읽기",
+    "textbookScope": "국어 3-1 p.6~19",
+    "coreHours": 2,
+    "sourceUnitId": "KOR_S1_R01",
+    "sourceUnitTitle": "독서 단원: 읽은 책을 소개해요",
+    "sourceLessonIds": [
+      "KOR_S1_R01_L01",
+      "KOR_S1_R01_L02"
+    ],
+    "standardIds": [
+      "[4국02-03]",
+      "[4국02-06]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "독서",
+      "예측 읽기",
+      "표지 짐작",
+      "읽기 습관"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_02",
+    "subject": "국어",
+    "domain": "문학",
+    "recommendedSemester": 1,
+    "title": "다양한 방법으로 읽은 책 소개하기",
+    "knowledgeScope": "책 소개에 담을 핵심 요소(인상 깊은 장면, 추천 까닭 등)와 다양한 소개 형식",
+    "skillScope": "그림·몸짓·노랫말·소개 카드 등을 활용해 마음에 드는 책을 친구들에게 소개하기",
+    "textbookScope": "국어 3-1 p.20~31",
+    "coreHours": 2,
+    "sourceUnitId": "KOR_S1_R01",
+    "sourceUnitTitle": "독서 단원: 읽은 책을 소개해요",
+    "sourceLessonIds": [
+      "KOR_S1_R01_L03"
+    ],
+    "standardIds": [
+      "[4국05-03]",
+      "[4국05-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_01"
+    ],
+    "themeTags": [
+      "독서",
+      "책 소개",
+      "작품 감상"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_03",
+    "subject": "국어",
+    "domain": "문학",
+    "recommendedSemester": 1,
+    "title": "감각적 표현의 재미를 살린 시 감상과 낭송",
+    "knowledgeScope": "시각·청각·촉각 등 감각적 표현의 개념과 생생한 장면 형성 효과",
+    "skillScope": "시에서 감각적 표현을 찾아 장면을 상상하고, 재미나 느낌을 살려 낭송·표현하기",
+    "textbookScope": "국어 3-1 p.36~45",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S1_U01",
+    "sourceUnitTitle": "1. 생생하게 표현해요",
+    "sourceLessonIds": [
+      "KOR_S1_U01_L02"
+    ],
+    "standardIds": [
+      "[4국05-04]",
+      "[4국05-05]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "감각적 표현",
+      "시 낭송",
+      "문학 감상"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_04",
+    "subject": "국어",
+    "domain": "듣기·말하기",
+    "recommendedSemester": 1,
+    "title": "준언어·비언어적 표현을 활용한 말하기",
+    "knowledgeScope": "목소리 크기·말투·어조(준언어)와 표정·몸짓(비언어)의 의미 전달 역할",
+    "skillScope": "상황과 인물의 마음에 어울리는 표정·몸짓·목소리·말투로 생생하게 듣고 말하기",
+    "textbookScope": "국어 3-1 p.46~59",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U01",
+    "sourceUnitTitle": "1. 생생하게 표현해요",
+    "sourceLessonIds": [
+      "KOR_S1_U01_L03"
+    ],
+    "standardIds": [
+      "[4국01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_03"
+    ],
+    "themeTags": [
+      "표정과 몸짓",
+      "말투",
+      "준언어·비언어"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_05",
+    "subject": "국어",
+    "domain": "문법",
+    "recommendedSemester": 1,
+    "title": "기본적인 문장의 짜임 이해와 사용",
+    "knowledgeScope": "‘누가/무엇이’와 ‘어찌하다/어떠하다/무엇이다’로 이루어지는 기본 문장 구조",
+    "skillScope": "문장의 짜임을 구별하여 바르게 읽고, 뜻이 분명한 문장으로 구성해 쓰기",
+    "textbookScope": "국어 3-1 p.70~81",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S1_U02",
+    "sourceUnitTitle": "2. 분명하고 유창하게",
+    "sourceLessonIds": [
+      "KOR_S1_U02_L02"
+    ],
+    "standardIds": [
+      "[4국04-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "문장의 짜임",
+      "문장 구조",
+      "문법"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_06",
+    "subject": "국어",
+    "domain": "읽기",
+    "recommendedSemester": 1,
+    "title": "글의 의미를 파악하며 소리 내어 유창하게 읽기",
+    "knowledgeScope": "끊어 읽기·띄어 읽기·알맞은 속도와 억양 등 유창한 낭독의 요소",
+    "skillScope": "글의 의미를 생각하며 정확한 발음과 알맞은 호흡으로 소리 내어 읽기",
+    "textbookScope": "국어 3-1 p.82~99",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U02",
+    "sourceUnitTitle": "2. 분명하고 유창하게",
+    "sourceLessonIds": [
+      "KOR_S1_U02_L03"
+    ],
+    "standardIds": [
+      "[4국02-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_05"
+    ],
+    "themeTags": [
+      "유창한 읽기",
+      "띄어 읽기",
+      "낭독"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_07",
+    "subject": "국어",
+    "domain": "쓰기",
+    "recommendedSemester": 1,
+    "title": "중심 문장과 뒷받침 문장을 갖춘 문단 쓰기",
+    "knowledgeScope": "문단의 개념, 중심 문장과 뒷받침 문장의 역할 및 논리적 연결 관계",
+    "skillScope": "글에서 중심 문장과 뒷받침 문장을 파악하고, 짜임새 있는 문단을 작성해 고쳐 쓰기",
+    "textbookScope": "국어 3-1 p.110~119",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U03",
+    "sourceUnitTitle": "3. 짜임새 있는 글, 재미와 감동이 있는 글",
+    "sourceLessonIds": [
+      "KOR_S1_U03_L02"
+    ],
+    "standardIds": [
+      "[4국02-02]",
+      "[4국03-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_05"
+    ],
+    "themeTags": [
+      "문단 짜임",
+      "중심 문장",
+      "뒷받침 문장",
+      "고쳐쓰기"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_08",
+    "subject": "국어",
+    "domain": "문학",
+    "recommendedSemester": 1,
+    "title": "작품의 재미와 감동을 문단으로 표현하기",
+    "knowledgeScope": "이야기에서 재미나 감동이 느껴지는 까닭과 이를 문단으로 정리하는 방식",
+    "skillScope": "문학 작품을 즐겨 읽고 재미와 감동을 문단으로 구체적으로 표현하기",
+    "textbookScope": "국어 3-1 p.120~133",
+    "coreHours": 5,
+    "sourceUnitId": "KOR_S1_U03",
+    "sourceUnitTitle": "3. 짜임새 있는 글, 재미와 감동이 있는 글",
+    "sourceLessonIds": [
+      "KOR_S1_U03_L03"
+    ],
+    "standardIds": [
+      "[4국05-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_07"
+    ],
+    "themeTags": [
+      "감동 표현",
+      "작품 감상",
+      "문단 쓰기"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_09",
+    "subject": "국어",
+    "domain": "매체",
+    "recommendedSemester": 1,
+    "title": "매체 소통 예절과 바른 온라인 대화",
+    "knowledgeScope": "온라인 대화·댓글 등 매체 소통의 특성과 지켜야 할 언어·배려 예절",
+    "skillScope": "상대를 배려하는 표현을 사용하여 생활 속 매체로 바르게 소통하기",
+    "textbookScope": "국어 3-1 p.154~159, 166~171",
+    "coreHours": 2,
+    "sourceUnitId": "KOR_S1_M01",
+    "sourceUnitTitle": "매체 단원: 서로 배려하며 소통해요",
+    "sourceLessonIds": [
+      "KOR_S1_M01_L02",
+      "KOR_S1_M01_L04"
+    ],
+    "standardIds": [
+      "[4국06-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "매체 소통 예절",
+      "댓글 예절",
+      "디지털 시민성"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_10",
+    "subject": "국어",
+    "domain": "매체",
+    "recommendedSemester": 1,
+    "title": "저작권의 뜻과 출처 밝히기",
+    "knowledgeScope": "저작권의 의미와 보호 필요성, 타인의 글·사진 등 자료 활용 시 출처 표기 원칙",
+    "skillScope": "자료 이용 시 출처를 정확히 확인하고 밝히며 저작권을 지켜 매체 자료 공유하기",
+    "textbookScope": "국어 3-1 p.160~165",
+    "coreHours": 1,
+    "sourceUnitId": "KOR_S1_M01",
+    "sourceUnitTitle": "매체 단원: 서로 배려하며 소통해요",
+    "sourceLessonIds": [
+      "KOR_S1_M01_L03"
+    ],
+    "standardIds": [
+      "[4국02-05]",
+      "[4국06-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_09"
+    ],
+    "themeTags": [
+      "저작권",
+      "출처 밝히기",
+      "매체 윤리"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_11",
+    "subject": "국어",
+    "domain": "듣기·말하기",
+    "recommendedSemester": 1,
+    "title": "메모하며 중요한 내용 파악하고 요약해 듣기",
+    "knowledgeScope": "설명하는 말·영상에서 핵심 낱말과 주제를 가려내는 기준 및 메모 방법",
+    "skillScope": "중요한 내용을 메모하며 듣고, 핵심 내용을 중심으로 간결하게 요약하기",
+    "textbookScope": "국어 3-1 p.178~185",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S1_U04",
+    "sourceUnitTitle": "4. 중요한 내용을 찾아요",
+    "sourceLessonIds": [
+      "KOR_S1_U04_L02"
+    ],
+    "standardIds": [
+      "[4국01-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "메모하기",
+      "중요한 내용",
+      "듣기 요약"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_12",
+    "subject": "국어",
+    "domain": "읽기",
+    "recommendedSemester": 1,
+    "title": "시간 순서와 사건 중심의 글 내용 간추리기",
+    "knowledgeScope": "시간의 흐름·사건·인물의 마음 등 글의 구조를 파악해 중심 내용을 찾는 방법",
+    "skillScope": "글을 읽고 중요한 사건과 흐름을 정리하여 내용을 체계적으로 간추리기",
+    "textbookScope": "국어 3-1 p.186~203",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U04",
+    "sourceUnitTitle": "4. 중요한 내용을 찾아요",
+    "sourceLessonIds": [
+      "KOR_S1_U04_L03"
+    ],
+    "standardIds": [
+      "[4국02-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_11"
+    ],
+    "themeTags": [
+      "간추리기",
+      "시간 순서",
+      "중심 내용"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_13",
+    "subject": "국어",
+    "domain": "문학",
+    "recommendedSemester": 1,
+    "title": "인물의 말과 행동을 단서로 성격 파악하기",
+    "knowledgeScope": "인물의 말·행동·표정과 사건 전개로 성격을 추론하는 이야기 감상 방법",
+    "skillScope": "작품 속 인물의 말과 행동에서 근거를 찾아 성격을 파악하고 이야기의 흐름 감상하기",
+    "textbookScope": "국어 3-1 p.214~235",
+    "coreHours": 5,
+    "sourceUnitId": "KOR_S1_U05",
+    "sourceUnitTitle": "5. 인물에게 마음을 전해요",
+    "sourceLessonIds": [
+      "KOR_S1_U05_L02"
+    ],
+    "standardIds": [
+      "[4국05-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "인물의 성격",
+      "이야기 흐름",
+      "추론"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_14",
+    "subject": "국어",
+    "domain": "쓰기",
+    "recommendedSemester": 1,
+    "title": "대상에게 마음을 전하는 편지와 글 쓰기",
+    "knowledgeScope": "편지·마음을 전하는 글의 형식과 목적·주제·독자를 고려한 표현 방식",
+    "skillScope": "인물이나 독자의 처지를 떠올리며 목적과 주제에 맞게 마음을 전하는 글 쓰기",
+    "textbookScope": "국어 3-1 p.236~247",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U05",
+    "sourceUnitTitle": "5. 인물에게 마음을 전해요",
+    "sourceLessonIds": [
+      "KOR_S1_U05_L03"
+    ],
+    "standardIds": [
+      "[4국03-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_07",
+      "ATOM_KOR_13"
+    ],
+    "themeTags": [
+      "편지 쓰기",
+      "마음 전하기",
+      "독자 고려"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_15",
+    "subject": "국어",
+    "domain": "읽기",
+    "recommendedSemester": 1,
+    "title": "사실과 의견 구분 및 글쓴이와 의견 비교",
+    "knowledgeScope": "객관적 확인이 가능한 사실과 개인적 생각·판단인 의견의 구별 기준",
+    "skillScope": "글에 나타난 사실과 의견을 가려내고, 글쓴이의 의견과 자신의 의견을 비교하기",
+    "textbookScope": "국어 3-1 p.258~269",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U06",
+    "sourceUnitTitle": "6. 자신 있게 읽고 써요",
+    "sourceLessonIds": [
+      "KOR_S1_U06_L02"
+    ],
+    "standardIds": [
+      "[4국02-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_07"
+    ],
+    "themeTags": [
+      "사실과 의견",
+      "비판적 읽기",
+      "관점 비교"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_16",
+    "subject": "국어",
+    "domain": "쓰기",
+    "recommendedSemester": 1,
+    "title": "쓰기 과정 점검과 쓰기 계획 세우기",
+    "knowledgeScope": "계획·내용 생성·조직·표현·고쳐쓰기의 쓰기 과정과 자기 점검 기준",
+    "skillScope": "자신의 쓰기 습관과 과정을 되돌아보고 다음 글을 위한 쓰기 계획 세우기",
+    "textbookScope": "국어 3-1 p.270~279",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S1_U06",
+    "sourceUnitTitle": "6. 자신 있게 읽고 써요",
+    "sourceLessonIds": [
+      "KOR_S1_U06_L03"
+    ],
+    "standardIds": [
+      "[4국03-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_07"
+    ],
+    "themeTags": [
+      "쓰기 계획",
+      "쓰기 과정 점검",
+      "자기 점검"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_17",
+    "subject": "국어",
+    "domain": "읽기",
+    "recommendedSemester": 2,
+    "title": "독서 계획 수립과 장별 중심 내용 파악",
+    "knowledgeScope": "책 분량과 읽는 속도를 고려한 독서 계획 수립 방법, 장별 중심 내용 정리 원리",
+    "skillScope": "계획대로 책을 읽으며 각 장의 중심 내용을 찾고 그에 대한 자신의 의견 나누기",
+    "textbookScope": "국어 3-2 p.6~31",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_R01",
+    "sourceUnitTitle": "독서 단원: 계획대로 차근차근 읽어요",
+    "sourceLessonIds": [
+      "KOR_S2_R01_L01",
+      "KOR_S2_R01_L02",
+      "KOR_S2_R01_L03"
+    ],
+    "standardIds": [
+      "[4국02-02]",
+      "[4국02-06]",
+      "[4국05-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_01",
+      "ATOM_KOR_12"
+    ],
+    "themeTags": [
+      "독서 계획",
+      "중심 내용",
+      "독서 습관"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_18",
+    "subject": "국어",
+    "domain": "문학",
+    "recommendedSemester": 2,
+    "title": "경험과 관련지어 작품 속 세계와 현실 비교하기",
+    "knowledgeScope": "독자의 배경 경험과 작품 속 사건·인물 세계의 유사점 및 차이점 이해",
+    "skillScope": "자신의 경험을 떠올려 작품 속 세계와 현실 세계를 비교하며 감상 표현하기",
+    "textbookScope": "국어 3-2 p.36~49",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U01",
+    "sourceUnitTitle": "1. 경험과 관련지으며 이해해요",
+    "sourceLessonIds": [
+      "KOR_S2_U01_L02"
+    ],
+    "standardIds": [
+      "[4국05-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_13"
+    ],
+    "themeTags": [
+      "경험 연결",
+      "작품 비교",
+      "문학 감상"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_19",
+    "subject": "국어",
+    "domain": "듣기·말하기",
+    "recommendedSemester": 2,
+    "title": "원인과 결과를 고려한 예측과 내용 간추리기",
+    "knowledgeScope": "사건의 원인과 결과 관계, 글의 핵심 정보를 연결해 예측·요약하는 원리",
+    "skillScope": "원인과 결과를 고려해 이어질 내용을 예측하며 듣고 말하며, 중요한 내용 간추리기",
+    "textbookScope": "국어 3-2 p.50~59",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S2_U01",
+    "sourceUnitTitle": "1. 경험과 관련지으며 이해해요",
+    "sourceLessonIds": [
+      "KOR_S2_U01_L03"
+    ],
+    "standardIds": [
+      "[4국01-02]",
+      "[4국02-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_12"
+    ],
+    "themeTags": [
+      "원인과 결과",
+      "예측",
+      "간추리기"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_20",
+    "subject": "국어",
+    "domain": "듣기·말하기",
+    "recommendedSemester": 2,
+    "title": "유창한 소리 내어 읽기와 토의·자료 조사",
+    "knowledgeScope": "토의 절차(의견과 이유 제시, 경청·교환) 및 학습에 필요한 인터넷 자료 탐색 기준",
+    "skillScope": "글을 유창하게 읽고, 주제에 맞는 자료를 탐색·선택하며 근거를 들어 토의하기",
+    "textbookScope": "국어 3-2 p.70~89",
+    "coreHours": 5,
+    "sourceUnitId": "KOR_S2_U02",
+    "sourceUnitTitle": "2. 유창하게 읽고 발표해요",
+    "sourceLessonIds": [
+      "KOR_S2_U02_L02"
+    ],
+    "standardIds": [
+      "[4국01-06]",
+      "[4국02-01]",
+      "[4국06-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_06"
+    ],
+    "themeTags": [
+      "토의",
+      "자료 조사",
+      "유창한 읽기"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_21",
+    "subject": "국어",
+    "domain": "듣기·말하기",
+    "recommendedSemester": 2,
+    "title": "글·그림 매체 자료를 활용한 발표 자료 제작과 발표",
+    "knowledgeScope": "목적과 주제에 맞는 자료 조직 방법, 글·그림 등 시각 자료를 활용한 발표 구성",
+    "skillScope": "조사한 자료를 정리해 발표 자료를 만들고, 청중 앞에서 자신감 있게 발표하기",
+    "textbookScope": "국어 3-2 p.90~99",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U02",
+    "sourceUnitTitle": "2. 유창하게 읽고 발표해요",
+    "sourceLessonIds": [
+      "KOR_S2_U02_L03"
+    ],
+    "standardIds": [
+      "[4국01-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_20"
+    ],
+    "themeTags": [
+      "발표 자료",
+      "발표",
+      "매체 활용"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_22",
+    "subject": "국어",
+    "domain": "읽기",
+    "recommendedSemester": 2,
+    "title": "글과 자료의 출처 확인 및 신뢰성 판단",
+    "knowledgeScope": "신문·통계·동영상 등 정보 매체의 출처 종류와 믿을 수 있는 자료의 판단 기준",
+    "skillScope": "글과 도표·통계 자료의 출처를 확인하고 신뢰성을 비판적으로 판단하며 읽기",
+    "textbookScope": "국어 3-2 p.110~123",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U03",
+    "sourceUnitTitle": "3. 정확하게 글을 써요",
+    "sourceLessonIds": [
+      "KOR_S2_U03_L02"
+    ],
+    "standardIds": [
+      "[4국02-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_10",
+      "ATOM_KOR_15"
+    ],
+    "themeTags": [
+      "출처 확인",
+      "신뢰성 판단",
+      "통계 자료"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_23",
+    "subject": "국어",
+    "domain": "쓰기",
+    "recommendedSemester": 2,
+    "title": "순서와 방법을 정확히 설명·보고하는 글 쓰기",
+    "knowledgeScope": "절차·방법·결과가 명확히 드러나는 설명·보고문의 구조와 정확한 표현법",
+    "skillScope": "관찰·조사한 내용의 순서와 결과가 분명히 드러나도록 보고하는 글 쓰기",
+    "textbookScope": "국어 3-2 p.124~137",
+    "coreHours": 5,
+    "sourceUnitId": "KOR_S2_U03",
+    "sourceUnitTitle": "3. 정확하게 글을 써요",
+    "sourceLessonIds": [
+      "KOR_S2_U03_L03"
+    ],
+    "standardIds": [
+      "[4국03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_07",
+      "ATOM_KOR_22"
+    ],
+    "themeTags": [
+      "보고하는 글",
+      "순서와 방법",
+      "정확한 표현"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_24",
+    "subject": "국어",
+    "domain": "매체",
+    "recommendedSemester": 2,
+    "title": "온라인 초상권과 개인 정보 보호 방법",
+    "knowledgeScope": "초상권과 개인 정보의 개념, 온라인 게시·공유 시 침해 예방 원칙",
+    "skillScope": "온라인 소통 상황에서 자신과 타인의 초상권 및 개인 정보를 보호하며 공유하기",
+    "textbookScope": "국어 3-2 p.158~163",
+    "coreHours": 1,
+    "sourceUnitId": "KOR_S2_M01",
+    "sourceUnitTitle": "매체 단원: 온라인 상황에서 글을 써요",
+    "sourceLessonIds": [
+      "KOR_S2_M01_L02"
+    ],
+    "standardIds": [
+      "[4국06-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_09"
+    ],
+    "themeTags": [
+      "초상권",
+      "개인 정보 보호",
+      "매체 윤리"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_25",
+    "subject": "국어",
+    "domain": "매체",
+    "recommendedSemester": 2,
+    "title": "매체 특성을 활용한 온라인 글과 발표 자료 쓰기",
+    "knowledgeScope": "문자·사진·동영상·소리·표·그래프 등 각 매체 요소의 전달 특성과 조합 원리",
+    "skillScope": "전달 목적에 알맞은 매체 요소를 골라 온라인 게시 글과 발표 자료 작성하기",
+    "textbookScope": "국어 3-2 p.164~173",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S2_M01",
+    "sourceUnitTitle": "매체 단원: 온라인 상황에서 글을 써요",
+    "sourceLessonIds": [
+      "KOR_S2_M01_L03",
+      "KOR_S2_M01_L04"
+    ],
+    "standardIds": [
+      "[4국06-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_21",
+      "ATOM_KOR_24"
+    ],
+    "themeTags": [
+      "온라인 글쓰기",
+      "매체 특성",
+      "복합양식"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_26",
+    "subject": "국어",
+    "domain": "문법",
+    "recommendedSemester": 2,
+    "title": "상황에 맞는 높임 표현의 이해와 바른 사용",
+    "knowledgeScope": "상대와 대상을 높이는 표현(‘-습니다/요’, ‘-시-’, ‘께서/께’, 높임 낱말)의 쓰임",
+    "skillScope": "글과 담화에서 높임 표현을 찾아 이해하고, 상황과 대상에 알맞게 표현하기",
+    "textbookScope": "국어 3-2 p.180~197",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U04",
+    "sourceUnitTitle": "4. 서로 존중하며 대화해요",
+    "sourceLessonIds": [
+      "KOR_S2_U04_L02"
+    ],
+    "standardIds": [
+      "[4국04-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_05"
+    ],
+    "themeTags": [
+      "높임 표현",
+      "문법",
+      "언어 예절"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_27",
+    "subject": "국어",
+    "domain": "듣기·말하기",
+    "recommendedSemester": 2,
+    "title": "상대 입장 이해와 존중하는 대화 예절",
+    "knowledgeScope": "언어가 의사소통과 관계 형성의 수단임, 대화 상황에서 지켜야 할 예절",
+    "skillScope": "상대의 입장을 이해하고 바른 언어 표현으로 존중하며 대화하기",
+    "textbookScope": "국어 3-2 p.198~209",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S2_U04",
+    "sourceUnitTitle": "4. 서로 존중하며 대화해요",
+    "sourceLessonIds": [
+      "KOR_S2_U04_L03"
+    ],
+    "standardIds": [
+      "[4국01-04]",
+      "[4국04-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_26"
+    ],
+    "themeTags": [
+      "대화 예절",
+      "존중과 배려",
+      "의사소통"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_28",
+    "subject": "국어",
+    "domain": "문법",
+    "recommendedSemester": 2,
+    "title": "기준에 따른 낱말 분류와 의미 관계 파악",
+    "knowledgeScope": "이름·움직임·성질이나 상태를 나타내는 낱말의 분류 기준과 기본형, 단어 간 의미 관계",
+    "skillScope": "낱말을 문법적·의미적 기준에 따라 분류하고 낱말 사이의 관계 파악하기",
+    "textbookScope": "국어 3-2 p.220~237",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U05",
+    "sourceUnitTitle": "5. 사전으로 여는 세상",
+    "sourceLessonIds": [
+      "KOR_S2_U05_L02"
+    ],
+    "standardIds": [
+      "[4국04-01]",
+      "[4국04-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_05"
+    ],
+    "themeTags": [
+      "낱말 분류",
+      "기본형",
+      "의미 관계"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_29",
+    "subject": "국어",
+    "domain": "문법",
+    "recommendedSemester": 2,
+    "title": "문맥을 통한 낱말 뜻 짐작과 국어사전 활용",
+    "knowledgeScope": "국어사전에 낱말이 실리는 순서(가나다순·기본형)와 다의어·뜻풀이 읽는 법",
+    "skillScope": "문맥으로 낱말 뜻을 짐작하고 국어사전을 찾아 정확한 뜻을 확인·활용하기",
+    "textbookScope": "국어 3-2 p.238~247",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U05",
+    "sourceUnitTitle": "5. 사전으로 여는 세상",
+    "sourceLessonIds": [
+      "KOR_S2_U05_L03"
+    ],
+    "standardIds": [
+      "[4국04-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_28"
+    ],
+    "themeTags": [
+      "국어사전",
+      "문맥 뜻 짐작",
+      "어휘 학습"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_30",
+    "subject": "국어",
+    "domain": "문학",
+    "recommendedSemester": 2,
+    "title": "재미와 감동을 느끼며 이야기 작품 감상하기",
+    "knowledgeScope": "작품 속 정서와 주제를 발견하고 감동을 오래 간직하는 감상 방법",
+    "skillScope": "이야기 작품을 즐겨 읽으며 재미와 감동이 드러나는 장면을 골라 감상 나누기",
+    "textbookScope": "국어 3-2 p.258~267",
+    "coreHours": 3,
+    "sourceUnitId": "KOR_S2_U06",
+    "sourceUnitTitle": "6. 감상과 표현의 즐거움",
+    "sourceLessonIds": [
+      "KOR_S2_U06_L02"
+    ],
+    "standardIds": [
+      "[4국05-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_08"
+    ],
+    "themeTags": [
+      "작품 감상",
+      "재미와 감동",
+      "읽기 태도"
+    ]
+  },
+  {
+    "id": "ATOM_KOR_31",
+    "subject": "국어",
+    "domain": "쓰기",
+    "recommendedSemester": 2,
+    "title": "의견과 이유를 제시하는 글 쓰기와 고쳐쓰기",
+    "knowledgeScope": "주장(의견)과 적절한 까닭(이유)의 대응 구조, 문장·문단 단위 고쳐쓰기 기준",
+    "skillScope": "대상에 대한 의견과 타당한 이유를 갖추어 글을 쓰고, 스스로 점검해 고쳐 쓰기",
+    "textbookScope": "국어 3-2 p.268~279",
+    "coreHours": 4,
+    "sourceUnitId": "KOR_S2_U06",
+    "sourceUnitTitle": "6. 감상과 표현의 즐거움",
+    "sourceLessonIds": [
+      "KOR_S2_U06_L03"
+    ],
+    "standardIds": [
+      "[4국03-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_15",
+      "ATOM_KOR_16"
+    ],
+    "themeTags": [
+      "의견과 이유",
+      "의견 제시 글",
+      "고쳐쓰기"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_01",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "세 자리 수의 덧셈 원리",
+    "knowledgeScope": "받아올림이 없는·한 번·여러 번 있는 세 자리 수의 덧셈 원리와 자릿값",
+    "skillScope": "수 모형과 세로셈으로 계산 과정을 설명하며 정확히 계산하기",
+    "textbookScope": "수학 3-1 p.10~15",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S1_U01",
+    "sourceUnitTitle": "덧셈과 뺄셈",
+    "sourceLessonIds": [
+      "MATH_S1_U01_L02",
+      "MATH_S1_U01_L03",
+      "MATH_S1_U01_L04"
+    ],
+    "standardIds": [
+      "[4수01-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_02",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "세 자리 수의 뺄셈 원리",
+    "knowledgeScope": "받아내림이 없는·한 번·여러 번 있는 세 자리 수의 뺄셈 원리와 자릿값",
+    "skillScope": "수 모형과 세로셈으로 받아내림 과정을 설명하며 정확히 계산하기",
+    "textbookScope": "수학 3-1 p.18~23",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S1_U01",
+    "sourceUnitTitle": "덧셈과 뺄셈",
+    "sourceLessonIds": [
+      "MATH_S1_U01_L06",
+      "MATH_S1_U01_L07",
+      "MATH_S1_U01_L08"
+    ],
+    "standardIds": [
+      "[4수01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_03",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "덧셈과 뺄셈의 어림셈",
+    "knowledgeScope": "실생활 상황에서 세 자리 수의 덧셈과 뺄셈 결과를 어림하는 방법",
+    "skillScope": "수를 알맞게 어림하여 덧셈·뺄셈의 결과를 추측하고 판단하기",
+    "textbookScope": "수학 3-1 p.16~17, 24~25",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U01",
+    "sourceUnitTitle": "덧셈과 뺄셈",
+    "sourceLessonIds": [
+      "MATH_S1_U01_L05",
+      "MATH_S1_U01_L09"
+    ],
+    "standardIds": [
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_04",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "선분, 직선, 반직선의 구별",
+    "knowledgeScope": "선분, 직선, 반직선의 뜻과 끝점·뻗어 나가는 성질의 차이",
+    "skillScope": "주어진 선을 보고 선분·직선·반직선으로 구별하고 기호로 읽고 그리기",
+    "textbookScope": "수학 3-1 p.36~39",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L02"
+    ],
+    "standardIds": [
+      "[4수03-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "평면도형",
+      "공간지각"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_05",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "각과 직각의 이해",
+    "knowledgeScope": "한 점에서 그은 두 반직선으로 이루어진 각과 직각의 뜻",
+    "skillScope": "종이접기와 삼각자를 활용하여 각을 찾고 직각을 확인·그리기",
+    "textbookScope": "수학 3-1 p.40~43",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L03",
+      "MATH_S1_U02_L04"
+    ],
+    "standardIds": [
+      "[4수03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_04"
+    ],
+    "themeTags": [
+      "평면도형",
+      "공간지각"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_06",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "직각삼각형의 뜻과 성질",
+    "knowledgeScope": "한 각이 직각인 삼각형(직각삼각형)의 뜻과 변·각의 특징",
+    "skillScope": "삼각자로 직각을 찾아 여러 삼각형에서 직각삼각형을 분류하고 그리기",
+    "textbookScope": "수학 3-1 p.44~45",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L05"
+    ],
+    "standardIds": [
+      "[4수03-09]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_05"
+    ],
+    "themeTags": [
+      "평면도형",
+      "분류"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_07",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "직사각형과 정사각형의 뜻과 성질",
+    "knowledgeScope": "네 각이 모두 직각인 직사각형과 네 변의 길이까지 같은 정사각형의 성질",
+    "skillScope": "직각과 변의 길이를 기준으로 직사각형·정사각형을 구별하고 설명·그리기",
+    "textbookScope": "수학 3-1 p.46~49",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L06",
+      "MATH_S1_U02_L07"
+    ],
+    "standardIds": [
+      "[4수03-10]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_05"
+    ],
+    "themeTags": [
+      "평면도형",
+      "분류"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_08",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "똑같이 나누기와 나눗셈의 의미",
+    "knowledgeScope": "등분제(똑같이 나누기)와 포함제(같은 수씩 묶어 덜어내기)의 나눗셈 의미",
+    "skillScope": "실생활 나누기 상황을 나눗셈식으로 나타내고 몫의 의미 설명하기",
+    "textbookScope": "수학 3-1 p.62~65",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U03",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S1_U03_L02",
+      "MATH_S1_U03_L03"
+    ],
+    "standardIds": [
+      "[4수01-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_02"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_09",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "곱셈과 나눗셈의 관계 및 몫 구하기",
+    "knowledgeScope": "곱셈식 하나와 나눗셈식 두 개 사이의 관계 및 곱셈구구를 이용한 나눗셈",
+    "skillScope": "곱셈과 나눗셈의 관계를 설명하고 곱셈식으로 나눗셈의 몫 구하기",
+    "textbookScope": "수학 3-1 p.66~69",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U03",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S1_U03_L04",
+      "MATH_S1_U03_L05"
+    ],
+    "standardIds": [
+      "[4수01-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_08"
+    ],
+    "themeTags": [
+      "수·연산",
+      "규칙·관계"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_10",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "(두 자리 수)×(한 자리 수)의 계산 원리",
+    "knowledgeScope": "(몇십)×(한 자리 수) 및 올림이 없거나 한 번·두 번 있는 (두 자리 수)×(한 자리 수) 원리",
+    "skillScope": "수 모형과 세로셈을 활용해 올림을 처리하며 정확히 곱셈 계산하기",
+    "textbookScope": "수학 3-1 p.80~87",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S1_U04",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S1_U04_L02",
+      "MATH_S1_U04_L03",
+      "MATH_S1_U04_L04",
+      "MATH_S1_U04_L05"
+    ],
+    "standardIds": [
+      "[4수01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_11",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "곱셈의 어림셈 (두 자리 수×한 자리 수)",
+    "knowledgeScope": "실생활 상황에서 (두 자리 수)×(한 자리 수)의 결과를 어림하는 방법",
+    "skillScope": "곱하는 수를 어림하여 곱셈 결과를 추측하고 타당성 판단하기",
+    "textbookScope": "수학 3-1 p.88~89",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S1_U04",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S1_U04_L06"
+    ],
+    "standardIds": [
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_12",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "길이 단위(mm, km)의 이해와 어림·측정",
+    "knowledgeScope": "1 cm=10 mm, 1 km=1000 m의 단위 관계와 복합·단일 단위 표현",
+    "skillScope": "mm·km 단위로 길이와 거리를 어림·측정하고 단위를 바꾸어 표현하기",
+    "textbookScope": "수학 3-1 p.100~107",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S1_U05",
+    "sourceUnitTitle": "길이와 시간",
+    "sourceLessonIds": [
+      "MATH_S1_U05_L02",
+      "MATH_S1_U05_L03",
+      "MATH_S1_U05_L04"
+    ],
+    "standardIds": [
+      "[4수03-15]",
+      "[4수03-16]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "단위환산",
+      "어림"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_13",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "초 단위 시각 읽기",
+    "knowledgeScope": "1분=60초의 단위 관계와 초바늘이 포함된 아날로그·디지털 시각 표현",
+    "skillScope": "시계에서 시·분·초 단위까지 시각을 정확히 읽고 쓰기",
+    "textbookScope": "수학 3-1 p.108~109",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S1_U05",
+    "sourceUnitTitle": "길이와 시간",
+    "sourceLessonIds": [
+      "MATH_S1_U05_L05"
+    ],
+    "standardIds": [
+      "[4수03-13]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "시간"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_14",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "초 단위까지의 시간의 덧셈과 뺄셈",
+    "knowledgeScope": "60진법(1시간=60분, 1분=60초) 받아올림·받아내림이 있는 시간 계산 원리",
+    "skillScope": "실생활 문제에서 시·분·초 자리를 맞추어 시간의 덧셈과 뺄셈 수행하기",
+    "textbookScope": "수학 3-1 p.110~113",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U05",
+    "sourceUnitTitle": "길이와 시간",
+    "sourceLessonIds": [
+      "MATH_S1_U05_L06",
+      "MATH_S1_U05_L07"
+    ],
+    "standardIds": [
+      "[4수03-14]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_13"
+    ],
+    "themeTags": [
+      "측정",
+      "시간",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_15",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "등분할과 분수·단위분수의 뜻",
+    "knowledgeScope": "전체를 똑같이 나눈 것 중의 부분으로서 분수, 분모·분자, 단위분수의 개념",
+    "skillScope": "전체를 등분할하여 분수로 나타내고 읽고 쓰기",
+    "textbookScope": "수학 3-1 p.124~129",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S1_U06",
+    "sourceUnitTitle": "분수와 소수",
+    "sourceLessonIds": [
+      "MATH_S1_U06_L02",
+      "MATH_S1_U06_L03",
+      "MATH_S1_U06_L04"
+    ],
+    "standardIds": [
+      "[4수01-09]",
+      "[4수01-10]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_08"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_16",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "단위분수와 분모가 같은 분수의 크기 비교",
+    "knowledgeScope": "단위분수의 크기 관계와 분모가 같은 분수에서 분자의 크기에 따른 비교 원리",
+    "skillScope": "수직선·그림을 활용해 단위분수 및 분모가 같은 분수의 크기를 비교·설명하기",
+    "textbookScope": "수학 3-1 p.130~133",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U06",
+    "sourceUnitTitle": "분수와 소수",
+    "sourceLessonIds": [
+      "MATH_S1_U06_L05",
+      "MATH_S1_U06_L06"
+    ],
+    "standardIds": [
+      "[4수01-10]",
+      "[4수01-11]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_15"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_17",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "소수 한 자리 수의 이해와 크기 비교",
+    "knowledgeScope": "분모가 10인 진분수·mm 단위와 연결한 소수 한 자리 수의 뜻과 크기 관계",
+    "skillScope": "소수 한 자리 수를 읽고 쓰며 길이 변환 및 소수의 크기를 비교·설명하기",
+    "textbookScope": "수학 3-1 p.134~141",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S1_U06",
+    "sourceUnitTitle": "분수와 소수",
+    "sourceLessonIds": [
+      "MATH_S1_U06_L07",
+      "MATH_S1_U06_L08",
+      "MATH_S1_U06_L09"
+    ],
+    "standardIds": [
+      "[4수01-12]",
+      "[4수01-14]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_12",
+      "ATOM_MATH_15"
+    ],
+    "themeTags": [
+      "수·연산",
+      "소수",
+      "단위환산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_18",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(세 자리 수)×(한 자리 수)의 계산 원리",
+    "knowledgeScope": "올림이 없거나 한 번·여러 번 있는 (세 자리 수)×(한 자리 수)의 자릿값별 계산 원리",
+    "skillScope": "세로셈과 수 카드를 활용해 받아올림이 있는 세 자리 수 곱셈을 계산하기",
+    "textbookScope": "수학 3-2 p.10~15",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U01",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S2_U01_L02",
+      "MATH_S2_U01_L03",
+      "MATH_S2_U01_L04"
+    ],
+    "standardIds": [
+      "[4수01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_19",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(두 자리 수)×(두 자리 수)와 부분곱",
+    "knowledgeScope": "(몇십)×(몇십), (한 자리 수)×(두 자리 수), 올림이 있는 (두 자리 수)×(두 자리 수) 원리",
+    "skillScope": "부분곱을 구하고 자릿값을 맞추어 더해 두 자리 수 곱셈을 정확히 계산하기",
+    "textbookScope": "수학 3-2 p.16~23",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S2_U01",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S2_U01_L05",
+      "MATH_S2_U01_L06",
+      "MATH_S2_U01_L07",
+      "MATH_S2_U01_L08"
+    ],
+    "standardIds": [
+      "[4수01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_20",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "세 자리·두 자리 수 곱셈의 어림셈",
+    "knowledgeScope": "실생활 문제에서 큰 수의 곱셈 결과를 어림하는 전략",
+    "skillScope": "상황에 알맞게 수를 어림하여 곱셈 결과를 예측하고 설명하기",
+    "textbookScope": "수학 3-2 p.24~25",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U01",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S2_U01_L09"
+    ],
+    "standardIds": [
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_18",
+      "ATOM_MATH_19"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_21",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(두 자리 수)÷(한 자리 수)의 몫·나머지와 검산",
+    "knowledgeScope": "내림이 없는·있는 (두 자리 수)÷(한 자리 수) 세로셈, 나머지의 의미, 곱셈·덧셈을 이용한 검산",
+    "skillScope": "두 자리 수 나눗셈의 몫과 나머지를 구하고 검산식으로 계산 결과 확인하기",
+    "textbookScope": "수학 3-2 p.36~47",
+    "coreHours": 6,
+    "sourceUnitId": "MATH_S2_U02",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S2_U02_L02",
+      "MATH_S2_U02_L03",
+      "MATH_S2_U02_L04",
+      "MATH_S2_U02_L05",
+      "MATH_S2_U02_L06",
+      "MATH_S2_U02_L07"
+    ],
+    "standardIds": [
+      "[4수01-06]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_09",
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "검산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_22",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(세 자리 수)÷(한 자리 수)와 나눗셈 어림셈",
+    "knowledgeScope": "나머지가 없거나 있는 (세 자리 수)÷(한 자리 수) 세로셈 및 나눗셈 어림 전략",
+    "skillScope": "세 자리 수 나눗셈을 계산하고 실생활에서 몫을 어림하여 판단하기",
+    "textbookScope": "수학 3-2 p.48~53",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U02",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S2_U02_L08",
+      "MATH_S2_U02_L09",
+      "MATH_S2_U02_L10"
+    ],
+    "standardIds": [
+      "[4수01-06]",
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_21"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_23",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "원의 중심, 반지름, 지름과 성질",
+    "knowledgeScope": "원의 중심, 반지름, 지름의 뜻과 지름이 원에서 가장 긴 선분이며 반지름의 2배라는 성질",
+    "skillScope": "원 종이접기와 자를 활용해 중심·반지름·지름을 찾고 성질 설명하기",
+    "textbookScope": "수학 3-2 p.64~69",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U03",
+    "sourceUnitTitle": "원",
+    "sourceLessonIds": [
+      "MATH_S2_U03_L02",
+      "MATH_S2_U03_L03"
+    ],
+    "standardIds": [
+      "[4수03-06]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_04"
+    ],
+    "themeTags": [
+      "평면도형",
+      "공간지각"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_24",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "컴퍼스를 이용한 원 그리기",
+    "knowledgeScope": "반지름·지름과 컴퍼스 벌린 길이의 관계",
+    "skillScope": "컴퍼스와 자를 바르게 다루어 주어진 크기의 원을 정확히 그리기",
+    "textbookScope": "수학 3-2 p.70~71",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U03",
+    "sourceUnitTitle": "원",
+    "sourceLessonIds": [
+      "MATH_S2_U03_L04"
+    ],
+    "standardIds": [
+      "[4수03-07]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_23"
+    ],
+    "themeTags": [
+      "평면도형",
+      "도구활용"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_25",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "이산량과 전체에 대한 분수만큼 알기",
+    "knowledgeScope": "전체 묶음(이산량)과 길이를 똑같이 나누어 부분의 양을 분수로 나타내는 원리",
+    "skillScope": "주어진 전체의 분수만큼이 얼마인지 그림과 나눗셈·곱셈으로 구하기",
+    "textbookScope": "수학 3-2 p.82~89",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S2_U04",
+    "sourceUnitTitle": "분수",
+    "sourceLessonIds": [
+      "MATH_S2_U04_L02",
+      "MATH_S2_U04_L03",
+      "MATH_S2_U04_L04"
+    ],
+    "standardIds": [
+      "[4수01-09]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_08",
+      "ATOM_MATH_15"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_26",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "진분수, 가분수, 대분수와 크기 비교",
+    "knowledgeScope": "진분수·가분수·대분수의 뜻, 가분수와 대분수의 관계 및 분모가 같은 분수 비교",
+    "skillScope": "분수를 종류별로 분류·변환하고 분모가 같은 분수의 크기를 비교·설명하기",
+    "textbookScope": "수학 3-2 p.90~95",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U04",
+    "sourceUnitTitle": "분수",
+    "sourceLessonIds": [
+      "MATH_S2_U04_L05",
+      "MATH_S2_U04_L06",
+      "MATH_S2_U04_L07"
+    ],
+    "standardIds": [
+      "[4수01-10]",
+      "[4수01-11]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_16",
+      "ATOM_MATH_25"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수",
+      "분류"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_27",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "들이의 단위(L, mL)와 어림·측정",
+    "knowledgeScope": "들이의 비교 방법, 1 L=1000 mL 관계, ‘몇 L 몇 mL’와 ‘몇 mL’ 표현",
+    "skillScope": "눈금 비커로 들이를 어림·측정하고 단위를 알맞게 환산해 나타내기",
+    "textbookScope": "수학 3-2 p.106~111",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L02",
+      "MATH_S2_U05_L03",
+      "MATH_S2_U05_L04"
+    ],
+    "standardIds": [
+      "[4수03-17]",
+      "[4수03-18]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "단위환산",
+      "어림"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_28",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "들이의 덧셈과 뺄셈",
+    "knowledgeScope": "1 L=1000 mL 받아올림·받아내림을 포함한 들이의 단위별 계산 원리",
+    "skillScope": "실생활 상황에서 L와 mL 단위를 맞추어 들이의 덧셈과 뺄셈 계산하기",
+    "textbookScope": "수학 3-2 p.112~113",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L05"
+    ],
+    "standardIds": [
+      "[4수03-19]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_27"
+    ],
+    "themeTags": [
+      "측정",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_29",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "무게의 단위(g, kg, t)와 어림·측정",
+    "knowledgeScope": "무게 비교 방법, 1 kg=1000 g 및 1 t=1000 kg 관계, ‘몇 kg 몇 g’과 ‘몇 g’ 표현",
+    "skillScope": "저울로 무게를 어림·측정하고 g·kg·t 단위를 상황에 맞게 환산해 나타내기",
+    "textbookScope": "수학 3-2 p.114~121",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L06",
+      "MATH_S2_U05_L07",
+      "MATH_S2_U05_L08"
+    ],
+    "standardIds": [
+      "[4수03-20]",
+      "[4수03-21]",
+      "[4수03-22]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "단위환산",
+      "어림"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_30",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "무게의 덧셈과 뺄셈",
+    "knowledgeScope": "1 kg=1000 g 받아올림·받아내림을 포함한 무게의 단위별 계산 원리",
+    "skillScope": "실생활 상황에서 kg과 g 단위를 맞추어 무게의 덧셈과 뺄셈 계산하기",
+    "textbookScope": "수학 3-2 p.122~123",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L09"
+    ],
+    "standardIds": [
+      "[4수03-23]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_29"
+    ],
+    "themeTags": [
+      "측정",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_31",
+    "subject": "수학",
+    "domain": "자료와 가능성",
+    "recommendedSemester": 2,
+    "title": "그림그래프의 이해와 그리기·해석",
+    "knowledgeScope": "크기별 그림 범례(10·1, 100·10 등)로 수량을 나타내는 그림그래프의 구조와 해석 원리",
+    "skillScope": "자료를 그림그래프로 나타내고 범례를 환산해 특징과 사실을 해석하기",
+    "textbookScope": "수학 3-2 p.134~141",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U06",
+    "sourceUnitTitle": "그림그래프",
+    "sourceLessonIds": [
+      "MATH_S2_U06_L02",
+      "MATH_S2_U06_L03",
+      "MATH_S2_U06_L04"
+    ],
+    "standardIds": [
+      "[4수04-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "자료·통계",
+      "시각화"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_32",
+    "subject": "수학",
+    "domain": "자료와 가능성",
+    "recommendedSemester": 2,
+    "title": "자료 수집·표 정리 및 그림그래프 표현",
+    "knowledgeScope": "탐구 질문 설정부터 자료 수집, 표 정리, 그림그래프 시각화까지의 통계 탐구 절차",
+    "skillScope": "실생활 주제의 자료를 조사·분류해 표와 그림그래프로 완성하고 결과 발표하기",
+    "textbookScope": "수학 3-2 p.142~145",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S2_U06",
+    "sourceUnitTitle": "그림그래프",
+    "sourceLessonIds": [
+      "MATH_S2_U06_L05"
+    ],
+    "standardIds": [
+      "[4수04-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_31",
+      "ATOM_KOR_22"
+    ],
+    "themeTags": [
+      "자료·통계",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_01",
+    "subject": "사회",
+    "domain": "우리가 사는 곳",
+    "recommendedSemester": 1,
+    "title": "주변 여러 장소의 의미와 경험 탐색",
+    "knowledgeScope": "장소의 의미, 주변 여러 장소의 특징과 쓰임, 사람마다 다른 장소 경험과 장소감",
+    "skillScope": "주변 장소를 살펴보고 장소 카드로 자신의 경험과 느낌 이야기하기",
+    "textbookScope": "사회 3-1 p.12~22",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U01_1",
+    "sourceUnitTitle": "우리가 사는 곳의 여러 장소",
+    "sourceLessonIds": [
+      "SOC_S1_U01_1_L02",
+      "SOC_S1_U01_1_L03"
+    ],
+    "standardIds": [
+      "[4사01-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "우리 고장",
+      "장소 경험",
+      "장소감"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_02",
+    "subject": "사회",
+    "domain": "우리가 사는 곳",
+    "recommendedSemester": 1,
+    "title": "장소감 표현과 디지털 공유",
+    "knowledgeScope": "다양한 장소 표현 방식(그림·접는 책·신문 등)과 서로 다른 느낌 존중 태도",
+    "skillScope": "여러 장소에서의 경험과 느낌을 작품으로 표현하고 공유 애플리케이션으로 소개하기",
+    "textbookScope": "사회 3-1 p.23~30",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U01_1",
+    "sourceUnitTitle": "우리가 사는 곳의 여러 장소",
+    "sourceLessonIds": [
+      "SOC_S1_U01_1_L04",
+      "SOC_S1_U01_1_L05"
+    ],
+    "standardIds": [
+      "[4사01-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_01",
+      "ATOM_KOR_09"
+    ],
+    "themeTags": [
+      "우리 고장",
+      "장소 표현",
+      "디지털 공유"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_03",
+    "subject": "사회",
+    "domain": "우리가 사는 곳",
+    "recommendedSemester": 1,
+    "title": "생활 도움 장소와 디지털 영상 지도 탐색",
+    "knowledgeScope": "안전·건강·교육·문화·놀이·여가 등 생활에 도움을 주는 장소의 종류와 기능",
+    "skillScope": "디지털 영상 지도를 활용하여 생활에 도움을 주는 장소의 위치와 정보 찾기",
+    "textbookScope": "사회 3-1 p.36~47",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U01_2",
+    "sourceUnitTitle": "우리 생활에 도움을 주는 장소",
+    "sourceLessonIds": [
+      "SOC_S1_U01_2_L01",
+      "SOC_S1_U01_2_L02"
+    ],
+    "standardIds": [
+      "[4사01-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_01"
+    ],
+    "themeTags": [
+      "우리 고장",
+      "지도",
+      "디지털 영상 지도",
+      "생활 도움 장소"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_04",
+    "subject": "사회",
+    "domain": "우리가 사는 곳",
+    "recommendedSemester": 1,
+    "title": "살기 좋은 곳의 조건과 개선 방안 탐색",
+    "knowledgeScope": "살기 좋은 환경의 조건, 생활 주변 장소의 불편한 점과 개선 필요성",
+    "skillScope": "우리가 사는 곳을 더 살기 좋은 곳으로 만드는 방안을 토의하고 계획서·작품으로 표현하기",
+    "textbookScope": "사회 3-1 p.48~58",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U01_2",
+    "sourceUnitTitle": "우리 생활에 도움을 주는 장소",
+    "sourceLessonIds": [
+      "SOC_S1_U01_2_L03",
+      "SOC_S1_U01_2_L04"
+    ],
+    "standardIds": [
+      "[4사01-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_03"
+    ],
+    "themeTags": [
+      "살기 좋은 곳",
+      "문제 해결",
+      "토의"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_05",
+    "subject": "사회",
+    "domain": "일상에서 만나는 과거",
+    "recommendedSemester": 1,
+    "title": "시간 표현과 과거·현재·미래 개념",
+    "knowledgeScope": "시간의 흐름, 과거·현재·미래 개념과 일상 속 시간을 나타내는 말",
+    "skillScope": "생활 속에서 시간을 나타내는 말을 찾고 달력에 기억에 남는 일 기록하기",
+    "textbookScope": "사회 3-1 p.74~77",
+    "coreHours": 2,
+    "sourceUnitId": "SOC_S1_U02_1",
+    "sourceUnitTitle": "생활 속에서 만나는 시간의 흐름",
+    "sourceLessonIds": [
+      "SOC_S1_U02_1_L02"
+    ],
+    "standardIds": [
+      "[4사02-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "시간의 흐름",
+      "역사 개념",
+      "달력"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_06",
+    "subject": "사회",
+    "domain": "일상에서 만나는 과거",
+    "recommendedSemester": 1,
+    "title": "나·가족·학교의 주요 사건 조사와 연표 제작",
+    "knowledgeScope": "나와 가족·학교의 주요 사건 사례(서울 교동초 등)와 연표의 구성 원리",
+    "skillScope": "주요 사건을 시간 순서에 따라 조사해 연표로 만들고 비교·소개하기",
+    "textbookScope": "사회 3-1 p.78~92",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U02_1",
+    "sourceUnitTitle": "생활 속에서 만나는 시간의 흐름",
+    "sourceLessonIds": [
+      "SOC_S1_U02_1_L03",
+      "SOC_S1_U02_1_L04"
+    ],
+    "standardIds": [
+      "[4사02-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_05"
+    ],
+    "themeTags": [
+      "연표",
+      "학교 역사",
+      "시간의 흐름"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_07",
+    "subject": "사회",
+    "domain": "일상에서 만나는 과거",
+    "recommendedSemester": 1,
+    "title": "오래된 물건과 건축물로 과거 살펴보기",
+    "knowledgeScope": "주변의 오래된 물건·건축물과 어른들의 추억 속 물건(맷돌·타자기·카세트테이프·머리 인두)의 쓰임",
+    "skillScope": "오래된 물건과 건축물을 관찰하여 과거 생활 모습의 단서 찾기",
+    "textbookScope": "사회 3-1 p.96~102",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U02_2",
+    "sourceUnitTitle": "주변에서 만나는 과거의 모습",
+    "sourceLessonIds": [
+      "SOC_S1_U02_2_L01",
+      "SOC_S1_U02_2_L02"
+    ],
+    "standardIds": [
+      "[4사02-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_05"
+    ],
+    "themeTags": [
+      "과거 자료",
+      "오래된 물건",
+      "생활사"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_08",
+    "subject": "사회",
+    "domain": "일상에서 만나는 과거",
+    "recommendedSemester": 1,
+    "title": "사진·신문 기사·증언으로 과거 자료 조사하기",
+    "knowledgeScope": "사진·신문 기사·증언·면담 등 과거를 알 수 있는 다양한 자료의 특성과 출처의 중요성",
+    "skillScope": "주변의 과거 자료를 수집·분석하여 과거 사람들의 생활 모습을 짐작하고 정리하기",
+    "textbookScope": "사회 3-1 p.103~114",
+    "coreHours": 5,
+    "sourceUnitId": "SOC_S1_U02_2",
+    "sourceUnitTitle": "주변에서 만나는 과거의 모습",
+    "sourceLessonIds": [
+      "SOC_S1_U02_2_L03",
+      "SOC_S1_U02_2_L04"
+    ],
+    "standardIds": [
+      "[4사02-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_07"
+    ],
+    "themeTags": [
+      "과거 자료",
+      "신문 기사",
+      "증언"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_09",
+    "subject": "사회",
+    "domain": "일상에서 만나는 과거",
+    "recommendedSemester": 1,
+    "title": "역사 자료로 지역 옛 모습과 오늘날 비교",
+    "knowledgeScope": "옛이야기·사진·신문 기사 등 역사 자료에 나타난 지역의 옛 모습과 오늘날의 변화(서울역 사례 등)",
+    "skillScope": "여러 역사 자료를 분석해 지역 사람들의 달라진 생활 모습 비교하기",
+    "textbookScope": "사회 3-1 p.120~127",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S1_U02_3",
+    "sourceUnitTitle": "우리 지역 사람들의 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S1_U02_3_L01",
+      "SOC_S1_U02_3_L02"
+    ],
+    "standardIds": [
+      "[4사02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_06",
+      "ATOM_SOC_08"
+    ],
+    "themeTags": [
+      "지역 변화",
+      "역사 자료",
+      "우리 고장"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_10",
+    "subject": "사회",
+    "domain": "일상에서 만나는 과거",
+    "recommendedSemester": 1,
+    "title": "우리 지역 변화 조사 보고서와 영상 제작",
+    "knowledgeScope": "우리 지역의 변화 과정과 변화 결과를 전달하는 보고서·영상 표현 요소",
+    "skillScope": "지역 변화를 조사해 보고서를 작성하고 디지털 영상 편집 도구로 달라진 생활 모습 표현하기",
+    "textbookScope": "사회 3-1 p.128~136",
+    "coreHours": 5,
+    "sourceUnitId": "SOC_S1_U02_3",
+    "sourceUnitTitle": "우리 지역 사람들의 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S1_U02_3_L03",
+      "SOC_S1_U02_3_L04"
+    ],
+    "standardIds": [
+      "[4사02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_09",
+      "ATOM_KOR_12",
+      "ATOM_MATH_12"
+    ],
+    "themeTags": [
+      "지역 변화",
+      "조사 보고서",
+      "영상 제작"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_11",
+    "subject": "사회",
+    "domain": "사회 변화와 다양한 문화",
+    "recommendedSemester": 2,
+    "title": "우리 사회 변화 양상과 저출산·고령화",
+    "knowledgeScope": "과거 신문 기사로 본 사회 변화 양상, 저출산·고령화의 뜻과 그로 인한 생활 모습 변화",
+    "skillScope": "출생아 그래프·그림그래프·신문 기사를 해석해 저출산·고령화 변화 양상 파악하기",
+    "textbookScope": "사회 3-2 p.12~21",
+    "coreHours": 3,
+    "sourceUnitId": "SOC_S2_U01_1",
+    "sourceUnitTitle": "사회 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U01_1_L02",
+      "SOC_S2_U01_1_L03"
+    ],
+    "standardIds": [
+      "[4사03-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "사회 변화",
+      "저출산",
+      "고령화",
+      "그래프 해석"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_12",
+    "subject": "사회",
+    "domain": "사회 변화와 다양한 문화",
+    "recommendedSemester": 2,
+    "title": "지능정보화와 생활 모습의 변화",
+    "knowledgeScope": "지능정보화의 개념과 생활 변화, 개인 정보 보호 및 인공지능 거짓 정보의 문제점",
+    "skillScope": "신문 기사를 분석해 지능정보화 사회의 긍정적 변화와 문제점에 대한 대응 방법 찾기",
+    "textbookScope": "사회 3-2 p.22~26",
+    "coreHours": 3,
+    "sourceUnitId": "SOC_S2_U01_1",
+    "sourceUnitTitle": "사회 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U01_1_L04"
+    ],
+    "standardIds": [
+      "[4사03-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_11",
+      "ATOM_MOR_07"
+    ],
+    "themeTags": [
+      "사회 변화",
+      "지능정보화",
+      "미디어 리터러시"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_13",
+    "subject": "사회",
+    "domain": "사회 변화와 다양한 문화",
+    "recommendedSemester": 2,
+    "title": "세계화로 달라진 생활 모습과 대응 태도",
+    "knowledgeScope": "세계화의 의미와 생활 속 사례, 세계화 속에서 필요한 태도",
+    "skillScope": "세계화로 달라진 생활 사례를 탐색하고 대응 태도를 광고 문구로 표현하기",
+    "textbookScope": "사회 3-2 p.27~29",
+    "coreHours": 1,
+    "sourceUnitId": "SOC_S2_U01_1",
+    "sourceUnitTitle": "사회 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U01_1_L05"
+    ],
+    "standardIds": [
+      "[4사03-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_11"
+    ],
+    "themeTags": [
+      "사회 변화",
+      "세계화"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_14",
+    "subject": "사회",
+    "domain": "사회 변화와 다양한 문화",
+    "recommendedSemester": 2,
+    "title": "문화의 의미와 다양한 문화 확산의 긍정적 영향",
+    "knowledgeScope": "문화의 뜻, 세계 의식주·학교 문화, 외국인 이주민·1인 가구 등 다양한 문화 확산의 긍정적 영향",
+    "skillScope": "여러 나라와 우리 사회의 다양한 문화 사례를 비교하고 확산의 긍정적 영향 분석하기",
+    "textbookScope": "사회 3-2 p.34~44",
+    "coreHours": 5,
+    "sourceUnitId": "SOC_S2_U01_2",
+    "sourceUnitTitle": "다양한 문화에 대한 이해와 존중",
+    "sourceLessonIds": [
+      "SOC_S2_U01_2_L01",
+      "SOC_S2_U01_2_L02"
+    ],
+    "standardIds": [
+      "[4사03-02]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "문화 다양성",
+      "의식주 문화",
+      "다문화"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_15",
+    "subject": "사회",
+    "domain": "사회 변화와 다양한 문화",
+    "recommendedSemester": 2,
+    "title": "편견·차별 문제와 문화 존중 실천",
+    "knowledgeScope": "다양한 문화 확산 과정에서 나타나는 편견·차별 문제, 존중 제도 및 유니버설 디자인",
+    "skillScope": "편견·차별 사례를 살펴보고 서로 다른 문화를 존중하는 태도와 해결 노력 탐색하기",
+    "textbookScope": "사회 3-2 p.45~52",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S2_U01_2",
+    "sourceUnitTitle": "다양한 문화에 대한 이해와 존중",
+    "sourceLessonIds": [
+      "SOC_S2_U01_2_L03",
+      "SOC_S2_U01_2_L04"
+    ],
+    "standardIds": [
+      "[4사03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_14"
+    ],
+    "themeTags": [
+      "문화 존중",
+      "편견과 차별",
+      "유니버설 디자인"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_16",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "옛날과 오늘날의 일상생활 속 풍습 비교",
+    "knowledgeScope": "풍습의 의미와 두레·품앗이·결혼 풍습 등 옛날과 오늘날 일상 풍습의 변화상",
+    "skillScope": "옛날과 오늘날의 일상생활 속 풍습을 비교해 공통점과 달라진 점 파악하기",
+    "textbookScope": "사회 3-2 p.66~75",
+    "coreHours": 3,
+    "sourceUnitId": "SOC_S2_U02_1",
+    "sourceUnitTitle": "옛날과 오늘날의 풍습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_1_L02"
+    ],
+    "standardIds": [
+      "[4사04-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_07"
+    ],
+    "themeTags": [
+      "전통 풍습",
+      "두레와 품앗이",
+      "결혼 풍습"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_17",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "옛날과 오늘날의 세시 풍속 비교와 체험",
+    "knowledgeScope": "설날·정월 대보름·단오·추석 등 옛날과 오늘날 세시 풍속의 의미와 변화",
+    "skillScope": "옛날과 오늘날의 세시 풍속을 비교하고 복주머니·전통 놀이 체험하기",
+    "textbookScope": "사회 3-2 p.76~90",
+    "coreHours": 5,
+    "sourceUnitId": "SOC_S2_U02_1",
+    "sourceUnitTitle": "옛날과 오늘날의 풍습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_1_L03",
+      "SOC_S2_U02_1_L04"
+    ],
+    "standardIds": [
+      "[4사04-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_16"
+    ],
+    "themeTags": [
+      "세시 풍속",
+      "설날과 추석",
+      "전통 놀이"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_18",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "옛날과 오늘날의 교통수단과 시설 변화",
+    "knowledgeScope": "옛날 교통수단(말·달구지·뗏목·가마·돛단배·나룻배), 기계의 힘으로의 전환, 오늘날 육상·해상·항공 교통수단과 시설",
+    "skillScope": "옛날과 오늘날의 교통수단과 교통 시설의 특징을 분류·비교하기",
+    "textbookScope": "사회 3-2 p.94~104",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S2_U02_2",
+    "sourceUnitTitle": "교통의 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_2_L01",
+      "SOC_S2_U02_2_L02"
+    ],
+    "standardIds": [
+      "[4사04-02]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "교통수단 변화",
+      "교통 시설"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_19",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "교통 변화에 따른 생활 모습과 직업 변화",
+    "knowledgeScope": "교통 발달로 달라진 이동·생활 모습과 교통 관련 직업(도선사 등)의 역할",
+    "skillScope": "교통 변화 사례를 바탕으로 생활 모습과 직업의 변화 설명하기",
+    "textbookScope": "사회 3-2 p.105~110",
+    "coreHours": 2,
+    "sourceUnitId": "SOC_S2_U02_2",
+    "sourceUnitTitle": "교통의 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_2_L03"
+    ],
+    "standardIds": [
+      "[4사04-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_18"
+    ],
+    "themeTags": [
+      "교통 변화",
+      "생활 모습",
+      "직업"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_20",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "교통 문제 해결 노력과 미래 교통수단",
+    "knowledgeScope": "교통 발달로 인한 문제점(사고·환경 오염 등)과 해결 노력, 미래 교통수단의 모습",
+    "skillScope": "교통 문제 해결 방안을 탐색하고 미래 교통수단을 상상해 표현하기",
+    "textbookScope": "사회 3-2 p.111~115",
+    "coreHours": 2,
+    "sourceUnitId": "SOC_S2_U02_2",
+    "sourceUnitTitle": "교통의 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_2_L04"
+    ],
+    "standardIds": [
+      "[4사04-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_19"
+    ],
+    "themeTags": [
+      "교통 안전",
+      "환경 문제",
+      "미래 교통"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_21",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "옛날과 오늘날의 통신수단 변화 비교",
+    "knowledgeScope": "통신수단의 뜻, 옛날 통신수단(서찰·방)과 오늘날 통신수단(휴대 전화·모바일 메신저·전광판)",
+    "skillScope": "옛날과 오늘날의 통신수단 종류와 이용 모습을 비교·분류하기",
+    "textbookScope": "사회 3-2 p.120~127",
+    "coreHours": 4,
+    "sourceUnitId": "SOC_S2_U02_3",
+    "sourceUnitTitle": "통신수단의 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_3_L01",
+      "SOC_S2_U02_3_L02"
+    ],
+    "standardIds": [
+      "[4사04-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "통신수단 변화",
+      "서찰과 방",
+      "디지털 기기"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_22",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "통신 변화에 따른 정보 교류와 의사소통 변화",
+    "knowledgeScope": "통신수단 발달로 빨라지고 넓어진 정보 교류 및 실시간 의사소통 방식의 변화",
+    "skillScope": "옛날과 오늘날의 정보 교류·의사소통 사례를 비교하여 생활 변화 설명하기",
+    "textbookScope": "사회 3-2 p.128~135",
+    "coreHours": 2,
+    "sourceUnitId": "SOC_S2_U02_3",
+    "sourceUnitTitle": "통신수단의 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_3_L03"
+    ],
+    "standardIds": [
+      "[4사04-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_21"
+    ],
+    "themeTags": [
+      "정보 교류",
+      "의사소통",
+      "통신 변화"
+    ]
+  },
+  {
+    "id": "ATOM_SOC_23",
+    "subject": "사회",
+    "domain": "옛날과 오늘날의 생활 모습",
+    "recommendedSemester": 2,
+    "title": "통신수단의 올바른 이용 방법과 예절",
+    "knowledgeScope": "통신수단 이용 시 지켜야 할 예절과 올바른 사용 약속",
+    "skillScope": "올바른 통신수단 이용 방법을 알고 생활 속 약속을 실천하기",
+    "textbookScope": "사회 3-2 p.136~138",
+    "coreHours": 1,
+    "sourceUnitId": "SOC_S2_U02_3",
+    "sourceUnitTitle": "통신수단의 변화로 달라진 생활 모습",
+    "sourceLessonIds": [
+      "SOC_S2_U02_3_L04"
+    ],
+    "standardIds": [
+      "[4사04-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SOC_22"
+    ],
+    "themeTags": [
+      "통신 예절",
+      "디지털 시민성"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_01",
+    "subject": "과학",
+    "domain": "과학 탐구와 안전",
+    "recommendedSemester": 1,
+    "title": "실험실 안전 수칙과 응급 대처",
+    "knowledgeScope": "실험 복장·기구 사용 시 안전 수칙, 안전 설비(소화기 등) 위치, 사고 시 응급 대처 절차",
+    "skillScope": "실험 상황에 맞는 안전 수칙을 지키고 비상 시 올바른 대처 행동 말하기",
+    "textbookScope": "과학 3-1 p.8~10",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U00",
+    "sourceUnitTitle": "안전하게 탐구하기",
+    "sourceLessonIds": [
+      "SCI_S1_U00_L01"
+    ],
+    "standardIds": [],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "안전",
+      "탐구기능"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_02",
+    "subject": "과학",
+    "domain": "과학 탐구와 안전",
+    "recommendedSemester": 1,
+    "title": "야외·디지털 탐구 활동 안전 수칙",
+    "knowledgeScope": "야외 관찰 시 안전 수칙과 디지털 조사·공유 시 정보 신뢰성·저작권·개인 정보 보호·댓글 예절",
+    "skillScope": "야외 및 스마트 기기 활용 탐구 활동에서 안전·윤리 수칙을 실천하기",
+    "textbookScope": "과학 3-1 p.11~13",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U00",
+    "sourceUnitTitle": "안전하게 탐구하기",
+    "sourceLessonIds": [
+      "SCI_S1_U00_L02"
+    ],
+    "standardIds": [],
+    "prerequisiteAtomIds": [
+      "ATOM_KOR_09"
+    ],
+    "themeTags": [
+      "안전",
+      "디지털시민성",
+      "탐구기능"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_03",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "밀거나 당기는 힘의 관찰",
+    "knowledgeScope": "일상생활에서 물체를 밀거나 당길 때 작용하는 힘의 방향과 크기 감각",
+    "skillScope": "여러 물체를 밀고 당기는 현상을 관찰해 힘과 관련된 특징을 말하기",
+    "textbookScope": "과학 3-1 p.18~19",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L02"
+    ],
+    "standardIds": [
+      "[4과01-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "힘·에너지",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_04",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "수평 잡기를 통한 무게 비교",
+    "knowledgeScope": "받침점과 거리·무게의 관계 및 수평이 이루어지는 조건",
+    "skillScope": "수평 잡기 장치를 조작해 물체의 무겁고 가벼움을 상대적으로 비교하기",
+    "textbookScope": "과학 3-1 p.20~21",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L03"
+    ],
+    "standardIds": [
+      "[4과01-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_03"
+    ],
+    "themeTags": [
+      "힘·에너지",
+      "측정"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_05",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "전자저울과 용수철저울로 무게 비교",
+    "knowledgeScope": "정확한 무게 비교를 위한 저울의 필요성과 전자저울·용수철저울의 눈금 읽기 원리",
+    "skillScope": "영점과 눈높이를 맞추어 두 종류의 저울로 물체의 무게(g)를 측정·비교하기",
+    "textbookScope": "과학 3-1 p.22~25",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L04",
+      "SCI_S1_U01_L05"
+    ],
+    "standardIds": [
+      "[4과01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_04"
+    ],
+    "themeTags": [
+      "힘·에너지",
+      "측정",
+      "도구활용"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_06",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "지레·빗면의 원리와 일상 도구",
+    "knowledgeScope": "지레와 빗면을 이용할 때 드는 힘의 크기 변화와 일상생활 속 활용 사례",
+    "skillScope": "지레·빗면 실험으로 힘의 차이를 확인하고 일상 도구를 조사·공유하기",
+    "textbookScope": "과학 3-1 p.26~29",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L06",
+      "SCI_S1_U01_L07"
+    ],
+    "standardIds": [
+      "[4과01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_03",
+      "ATOM_SCI_05"
+    ],
+    "themeTags": [
+      "힘·에너지",
+      "도구활용",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_07",
+    "subject": "과학",
+    "domain": "동물의 생활",
+    "recommendedSemester": 1,
+    "title": "특징에 따른 동물 분류",
+    "knowledgeScope": "날개·다리·더듬이·지느러미 등 관찰 가능한 외형적 특징과 분류 기준의 조건",
+    "skillScope": "동물을 관찰해 분류 기준을 세우고 특징에 따라 무리 지어 정리하기",
+    "textbookScope": "과학 3-1 p.40~41",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U02",
+    "sourceUnitTitle": "2. 동물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U02_L02"
+    ],
+    "standardIds": [
+      "[4과02-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "분류",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_08",
+    "subject": "과학",
+    "domain": "동물의 생활",
+    "recommendedSemester": 1,
+    "title": "서식 환경과 동물의 생김새·생활 방식",
+    "knowledgeScope": "우리 주변·땅속·물속·극지방·사막 환경에 적응한 동물의 생김새와 생활 방식",
+    "skillScope": "다양한 환경의 동물을 조사·실험(물갈퀴 등)해 환경과의 관련성을 설명하기",
+    "textbookScope": "과학 3-1 p.42~51",
+    "coreHours": 5,
+    "sourceUnitId": "SCI_S1_U02",
+    "sourceUnitTitle": "2. 동물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U02_L03",
+      "SCI_S1_U02_L04",
+      "SCI_S1_U02_L05",
+      "SCI_S1_U02_L06"
+    ],
+    "standardIds": [
+      "[4과02-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_07"
+    ],
+    "themeTags": [
+      "생물",
+      "생태·환경"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_09",
+    "subject": "과학",
+    "domain": "동물의 생활",
+    "recommendedSemester": 1,
+    "title": "동물 특징을 활용한 생활용품 조사·설계",
+    "knowledgeScope": "동물의 신체 구조·능력을 모방해 일상 문제를 해결하는 생체모방 원리",
+    "skillScope": "동물의 특징을 이용한 사례를 조사하고 협력적 토의로 생활용품 설계·공유하기",
+    "textbookScope": "과학 3-1 p.52~55",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U02",
+    "sourceUnitTitle": "2. 동물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U02_L07",
+      "SCI_S1_U02_L08"
+    ],
+    "standardIds": [
+      "[4과02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_08"
+    ],
+    "themeTags": [
+      "생물",
+      "생체모방",
+      "설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_10",
+    "subject": "과학",
+    "domain": "식물의 생활",
+    "recommendedSemester": 1,
+    "title": "잎의 특징에 따른 식물 분류",
+    "knowledgeScope": "잎 모양·가장자리 톱니·잎맥 등 관찰 가능한 식물 잎의 특징과 분류 기준",
+    "skillScope": "여러 식물의 잎을 관찰·비교해 분류 기준을 세우고 표로 분류하기",
+    "textbookScope": "과학 3-1 p.64~65",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U03",
+    "sourceUnitTitle": "3. 식물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U03_L02"
+    ],
+    "standardIds": [
+      "[4과03-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "분류",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_11",
+    "subject": "과학",
+    "domain": "식물의 생활",
+    "recommendedSemester": 1,
+    "title": "서식 환경과 식물의 생김새·생활 방식",
+    "knowledgeScope": "우리 주변·물·사막·높은 산의 환경에 적응한 식물의 생김새와 생활 방식",
+    "skillScope": "서식지별 식물의 특징을 조사해 환경 조건과의 관련성을 설명하기",
+    "textbookScope": "과학 3-1 p.66~71",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U03",
+    "sourceUnitTitle": "3. 식물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U03_L03",
+      "SCI_S1_U03_L04",
+      "SCI_S1_U03_L05"
+    ],
+    "standardIds": [
+      "[4과03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_10"
+    ],
+    "themeTags": [
+      "생물",
+      "생태·환경"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_12",
+    "subject": "과학",
+    "domain": "식물의 생활",
+    "recommendedSemester": 1,
+    "title": "식물 특징을 활용한 생활용품 조사·설계",
+    "knowledgeScope": "연잎·우엉 열매 등 식물의 특징을 응용한 생체모방 기술 사례",
+    "skillScope": "식물 특징 활용 사례를 조사하고 생활용품을 협력적으로 설계·소통하기",
+    "textbookScope": "과학 3-1 p.76~79",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S1_U03",
+    "sourceUnitTitle": "3. 식물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U03_L07",
+      "SCI_S1_U03_L08"
+    ],
+    "standardIds": [
+      "[4과03-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_11"
+    ],
+    "themeTags": [
+      "생물",
+      "생체모방",
+      "설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_13",
+    "subject": "과학",
+    "domain": "생물의 한살이",
+    "recommendedSemester": 1,
+    "title": "배추흰나비 사육과 한살이 관찰",
+    "knowledgeScope": "배추흰나비의 알·애벌레·번데기·어른벌레 단계별 변화 특징과 사육 조건",
+    "skillScope": "사육 환경을 꾸미고 크기(mm)와 변화를 글·그림 관찰 일지로 기록하기",
+    "textbookScope": "과학 3-1 p.88~95",
+    "coreHours": 5,
+    "sourceUnitId": "SCI_S1_U04",
+    "sourceUnitTitle": "4. 생물의 한살이",
+    "sourceLessonIds": [
+      "SCI_S1_U04_L02",
+      "SCI_S1_U04_L03",
+      "SCI_S1_U04_L04"
+    ],
+    "standardIds": [
+      "[4과04-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "한살이",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_14",
+    "subject": "과학",
+    "domain": "생물의 한살이",
+    "recommendedSemester": 1,
+    "title": "씨의 발아와 식물 생장 조건 실험 설계",
+    "knowledgeScope": "씨의 싹 트기와 식물 생장에 필요한 조건(물·빛 등) 및 변인 비교 원리",
+    "skillScope": "같게 할 조건과 다르게 할 조건을 정해 발아·생장 실험을 설계·수행하기",
+    "textbookScope": "과학 3-1 p.96~99",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U04",
+    "sourceUnitTitle": "4. 생물의 한살이",
+    "sourceLessonIds": [
+      "SCI_S1_U04_L05",
+      "SCI_S1_U04_L06"
+    ],
+    "standardIds": [
+      "[4과04-02]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "한살이",
+      "실험설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_15",
+    "subject": "과학",
+    "domain": "생물의 한살이",
+    "recommendedSemester": 1,
+    "title": "다양한 생물의 한살이 유형 조사·소개",
+    "knowledgeScope": "알을 낳는·새끼를 낳는 동물과 한해살이·여러해살이 식물의 한살이 다양성",
+    "skillScope": "다양한 동식물의 한살이를 조사해 유형별 소개 자료를 제작·공유하기",
+    "textbookScope": "과학 3-1 p.100~111",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S1_U04",
+    "sourceUnitTitle": "4. 생물의 한살이",
+    "sourceLessonIds": [
+      "SCI_S1_U04_L07",
+      "SCI_S1_U04_L08"
+    ],
+    "standardIds": [
+      "[4과04-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_13",
+      "ATOM_SCI_14"
+    ],
+    "themeTags": [
+      "생물",
+      "한살이",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_16",
+    "subject": "과학",
+    "domain": "물체와 물질",
+    "recommendedSemester": 2,
+    "title": "물질의 성질 비교와 물체 분류",
+    "knowledgeScope": "나무·철·유리·플라스틱 등 물질의 성질(투명도·단단함·물에 뜨기 등)과 물체와의 관계",
+    "skillScope": "물질의 성질을 실험으로 비교해 기록하고 물질 종류별로 물체를 분류하기",
+    "textbookScope": "과학 3-2 p.18~23",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U01",
+    "sourceUnitTitle": "1. 물체와 물질",
+    "sourceLessonIds": [
+      "SCI_S2_U01_L02",
+      "SCI_S2_U01_L03"
+    ],
+    "standardIds": [
+      "[4과05-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "물질",
+      "분류",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_17",
+    "subject": "과학",
+    "domain": "물체와 물질",
+    "recommendedSemester": 2,
+    "title": "고체·액체·기체의 상태와 성질 비교",
+    "knowledgeScope": "담는 용기에 따른 모양·부피 변화로 구별되는 고체·액체·기체의 성질과 사례",
+    "skillScope": "세 가지 상태의 성질을 관찰·비교하고 신뢰할 만한 상태 사진 자료를 공유하기",
+    "textbookScope": "과학 3-2 p.24~31",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S2_U01",
+    "sourceUnitTitle": "1. 물체와 물질",
+    "sourceLessonIds": [
+      "SCI_S2_U01_L04",
+      "SCI_S2_U01_L05",
+      "SCI_S2_U01_L06"
+    ],
+    "standardIds": [
+      "[4과05-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_16"
+    ],
+    "themeTags": [
+      "물질",
+      "관찰",
+      "디지털시민성"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_18",
+    "subject": "과학",
+    "domain": "물체와 물질",
+    "recommendedSemester": 2,
+    "title": "물질의 성질을 이용한 물체 설계",
+    "knowledgeScope": "물체의 쓰임새와 그것을 이루는 물질의 성질 사이의 적합성",
+    "skillScope": "여러 물질의 성질을 선택·조합해 쓰임새 있는 물체를 설계하기",
+    "textbookScope": "과학 3-2 p.32~33",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U01",
+    "sourceUnitTitle": "1. 물체와 물질",
+    "sourceLessonIds": [
+      "SCI_S2_U01_L07"
+    ],
+    "standardIds": [
+      "[4과05-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_16",
+      "ATOM_SCI_17"
+    ],
+    "themeTags": [
+      "물질",
+      "설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_19",
+    "subject": "과학",
+    "domain": "지구와 바다",
+    "recommendedSemester": 2,
+    "title": "지구의 대기와 육지·바다의 특징 비교",
+    "knowledgeScope": "지구를 둘러싼 대기의 존재와 위성 영상·지구본으로 본 육지·바다의 면적 및 특징",
+    "skillScope": "지구본·위성 영상 자료로 육지와 바다의 넓이와 표면 특징을 조사·비교하기",
+    "textbookScope": "과학 3-2 p.42~47",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U02",
+    "sourceUnitTitle": "2. 지구와 바다",
+    "sourceLessonIds": [
+      "SCI_S2_U02_L02",
+      "SCI_S2_U02_L03",
+      "SCI_S2_U02_L04"
+    ],
+    "standardIds": [
+      "[4과06-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_17"
+    ],
+    "themeTags": [
+      "지구·바다",
+      "관찰",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_20",
+    "subject": "과학",
+    "domain": "지구와 바다",
+    "recommendedSemester": 2,
+    "title": "바닷물과 육지의 물 비교 및 바닷가 지형·밀물썰물",
+    "knowledgeScope": "증발 실험으로 확인한 바닷물의 성질, 바닷가 지형의 다양성, 밀물과 썰물의 변화",
+    "skillScope": "가열 실험으로 물을 비교하고 VR 영상·자료로 바닷가 지형과 조석을 조사하기",
+    "textbookScope": "과학 3-2 p.48~53",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U02",
+    "sourceUnitTitle": "2. 지구와 바다",
+    "sourceLessonIds": [
+      "SCI_S2_U02_L05",
+      "SCI_S2_U02_L06"
+    ],
+    "standardIds": [
+      "[4과06-02]",
+      "[4과06-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_19"
+    ],
+    "themeTags": [
+      "지구·바다",
+      "실험",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_21",
+    "subject": "과학",
+    "domain": "지구와 바다",
+    "recommendedSemester": 2,
+    "title": "갯벌의 가치 조사와 보전 홍보 자료 제작",
+    "knowledgeScope": "우리나라 갯벌의 생태적 가치, 특징, 보전의 필요성과 관리 방법",
+    "skillScope": "갯벌 조사 보고서를 작성하고 근거 기반의 보전 홍보 자료를 제작·공유하기",
+    "textbookScope": "과학 3-2 p.54~57",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U02",
+    "sourceUnitTitle": "2. 지구와 바다",
+    "sourceLessonIds": [
+      "SCI_S2_U02_L07",
+      "SCI_S2_U02_L08"
+    ],
+    "standardIds": [
+      "[4과06-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_20",
+      "ATOM_KOR_22"
+    ],
+    "themeTags": [
+      "지구·바다",
+      "생태·환경",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_22",
+    "subject": "과학",
+    "domain": "소리의 성질",
+    "recommendedSemester": 2,
+    "title": "소리의 발생과 물체의 떨림",
+    "knowledgeScope": "소리가 나는 물체는 모두 떨린다는 사실과 떨림의 멈춤·소리의 사라짐 관계",
+    "skillScope": "소리굽쇠·고무줄 등의 떨림을 관찰하여 소리의 발생 원리를 설명하기",
+    "textbookScope": "과학 3-2 p.66~67",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S2_U03",
+    "sourceUnitTitle": "3. 소리의 성질",
+    "sourceLessonIds": [
+      "SCI_S2_U03_L02"
+    ],
+    "standardIds": [
+      "[4과07-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "소리",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_23",
+    "subject": "과학",
+    "domain": "소리의 성질",
+    "recommendedSemester": 2,
+    "title": "소리의 세기와 높낮이 구분·조절",
+    "knowledgeScope": "떨림의 크기에 따른 큰·작은 소리와 길이·굵기 등에 따른 높은·낮은 소리의 차이",
+    "skillScope": "악기와 측정기·앱으로 세기와 높낮이를 구분하고 조건에 따라 다르게 소리 내기",
+    "textbookScope": "과학 3-2 p.68~73",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U03",
+    "sourceUnitTitle": "3. 소리의 성질",
+    "sourceLessonIds": [
+      "SCI_S2_U03_L03",
+      "SCI_S2_U03_L04",
+      "SCI_S2_U03_L05"
+    ],
+    "standardIds": [
+      "[4과07-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_22"
+    ],
+    "themeTags": [
+      "소리",
+      "측정",
+      "실험"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_24",
+    "subject": "과학",
+    "domain": "소리의 성질",
+    "recommendedSemester": 2,
+    "title": "매질에 따른 소리 전달과 소음 줄이기",
+    "knowledgeScope": "기체·액체·고체를 통한 소리 전달 특징과 생활 속 소음의 영향 및 저감 방법",
+    "skillScope": "물질별 소리 전달을 관찰하고 소음 줄이기 실천표를 작성해 실천하기",
+    "textbookScope": "과학 3-2 p.74~81",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S2_U03",
+    "sourceUnitTitle": "3. 소리의 성질",
+    "sourceLessonIds": [
+      "SCI_S2_U03_L06",
+      "SCI_S2_U03_L07"
+    ],
+    "standardIds": [
+      "[4과07-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_17",
+      "ATOM_SCI_22"
+    ],
+    "themeTags": [
+      "소리",
+      "실천",
+      "생태·환경"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_25",
+    "subject": "과학",
+    "domain": "감염병과 건강한 생활",
+    "recommendedSemester": 2,
+    "title": "생활 속 감염병 사례와 위험성 토의",
+    "knowledgeScope": "일상에서 접하는 다양한 감염병의 사례와 감염병 유행이 가져오는 위험성",
+    "skillScope": "감염병 사례를 분류하고 개인·사회적 위험성을 모둠별로 토의하기",
+    "textbookScope": "과학 3-2 p.92~95",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U04",
+    "sourceUnitTitle": "4. 감염병과 건강한 생활",
+    "sourceLessonIds": [
+      "SCI_S2_U04_L02",
+      "SCI_S2_U04_L03"
+    ],
+    "standardIds": [
+      "[4과08-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "건강·안전",
+      "토의"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_26",
+    "subject": "과학",
+    "domain": "감염병과 건강한 생활",
+    "recommendedSemester": 2,
+    "title": "감염 과정과 생활 습관의 연관성",
+    "knowledgeScope": "접촉·비말 등 감염병 전파 경로와 개인 생활 습관·감염병 유행 사이의 인과관계",
+    "skillScope": "형광 로션 실험과 표현 활동으로 생활 습관과 감염병 유행의 관계를 설명하기",
+    "textbookScope": "과학 3-2 p.96~99",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U04",
+    "sourceUnitTitle": "4. 감염병과 건강한 생활",
+    "sourceLessonIds": [
+      "SCI_S2_U04_L04",
+      "SCI_S2_U04_L05"
+    ],
+    "standardIds": [
+      "[4과08-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_25"
+    ],
+    "themeTags": [
+      "건강·안전",
+      "실험"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_27",
+    "subject": "과학",
+    "domain": "감염병과 건강한 생활",
+    "recommendedSemester": 2,
+    "title": "감염병 예방 수칙 실천과 홍보",
+    "knowledgeScope": "올바른 손 씻기 등 감염병 예방 수칙의 과학적 효과와 공동체 실천 방안",
+    "skillScope": "손 씻기 배지 실험 보고서를 작성하고 예방 수칙 다짐·홍보 노래를 만들어 공유하기",
+    "textbookScope": "과학 3-2 p.100~105",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S2_U04",
+    "sourceUnitTitle": "4. 감염병과 건강한 생활",
+    "sourceLessonIds": [
+      "SCI_S2_U04_L06",
+      "SCI_S2_U04_L07"
+    ],
+    "standardIds": [
+      "[4과08-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_26",
+      "ATOM_MUS_08"
+    ],
+    "themeTags": [
+      "건강·안전",
+      "실천",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_01",
+    "subject": "도덕",
+    "domain": "자신과의 관계",
+    "recommendedSemester": 1,
+    "title": "자아의 고유한 특징과 가치 탐색",
+    "knowledgeScope": "세상에 하나뿐인 ‘나’의 특징, 장점, 소중한 가치 요소의 이해",
+    "skillScope": "자신의 특징과 가치 열매를 탐색해 긍정적인 자아상을 정리하고 표현하기",
+    "textbookScope": "도덕 3 p.6~13",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S1_U01",
+    "sourceUnitTitle": "1. 나를 찾아 떠나는 여행",
+    "sourceLessonIds": [
+      "MOR_S1_U01_L01",
+      "MOR_S1_U01_L02"
+    ],
+    "standardIds": [
+      "[4도01-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "자아 탐구",
+      "자존감",
+      "가치 탐색"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_02",
+    "subject": "도덕",
+    "domain": "자신과의 관계",
+    "recommendedSemester": 1,
+    "title": "감정 이해·조절과 자기 격려",
+    "knowledgeScope": "일상 속 다양한 감정의 원인, 건강한 감정 표현과 조절 방법, 자기 격려의 의미",
+    "skillScope": "자신의 감정을 존중·성찰하며 조절하고, 긍정 좌우명을 만들어 스스로 격려하기",
+    "textbookScope": "도덕 3 p.14~21",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S1_U01",
+    "sourceUnitTitle": "1. 나를 찾아 떠나는 여행",
+    "sourceLessonIds": [
+      "MOR_S1_U01_L03",
+      "MOR_S1_U01_L04"
+    ],
+    "standardIds": [
+      "[4도01-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_01"
+    ],
+    "themeTags": [
+      "감정 조절",
+      "감정 일기",
+      "자기 격려"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_03",
+    "subject": "도덕",
+    "domain": "자신과의 관계",
+    "recommendedSemester": 1,
+    "title": "성실의 의미와 시간 관리 생활 계획",
+    "knowledgeScope": "참된 마음·노력하는 마음·참고 이겨 내는 마음으로서의 성실, 구체적 시간 관리 원칙",
+    "skillScope": "실천 가능한 횟수와 시간을 넣은 일주일 생활 계획을 세우고 꾸준히 점검하기",
+    "textbookScope": "도덕 3 p.22~31",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S1_U02",
+    "sourceUnitTitle": "2. 성실하게 사는 삶",
+    "sourceLessonIds": [
+      "MOR_S1_U02_L01",
+      "MOR_S1_U02_L02"
+    ],
+    "standardIds": [
+      "[4도01-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "성실",
+      "시간 관리",
+      "생활 계획"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_04",
+    "subject": "도덕",
+    "domain": "자신과의 관계",
+    "recommendedSemester": 1,
+    "title": "성실한 삶의 모범 사례와 태도 함양",
+    "knowledgeScope": "이순신·김정호(대동여지도) 등 성실하게 목표를 이룬 인물 사례와 자기 성장의 의미",
+    "skillScope": "성실한 행동의 가치를 사례와 역할놀이로 탐색하고 지속적 실천 의지 다지기",
+    "textbookScope": "도덕 3 p.32~37",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S1_U02",
+    "sourceUnitTitle": "2. 성실하게 사는 삶",
+    "sourceLessonIds": [
+      "MOR_S1_U02_L03",
+      "MOR_S1_U02_L04"
+    ],
+    "standardIds": [
+      "[4도01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_03"
+    ],
+    "themeTags": [
+      "성실 사례",
+      "자기 성장",
+      "롤모델"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_05",
+    "subject": "도덕",
+    "domain": "타인과의 관계",
+    "recommendedSemester": 1,
+    "title": "가족의 행복과 효의 의미·실천",
+    "knowledgeScope": "가족 행복을 이루는 존중·감사·협력, 부모님께 드리는 효의 뜻과 필요성",
+    "skillScope": "가족의 행복을 위해 내가 할 수 있는 효 실천 방안을 탐색하고 계획하기",
+    "textbookScope": "도덕 3 p.38~45",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S1_U03",
+    "sourceUnitTitle": "3. 함께하는 우리 가족",
+    "sourceLessonIds": [
+      "MOR_S1_U03_L01",
+      "MOR_S1_U03_L02"
+    ],
+    "standardIds": [
+      "[4도02-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "가족 행복",
+      "효",
+      "감사"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_06",
+    "subject": "도덕",
+    "domain": "타인과의 관계",
+    "recommendedSemester": 1,
+    "title": "우애의 의미와 가족 사랑 실천",
+    "knowledgeScope": "형제·자매·가족 간 우애의 뜻과 갈등 해결 태도, 사자소학·가훈 속 가족 윤리",
+    "skillScope": "가족 간 갈등 상황에서 우애를 지키는 방법을 찾고 가족 사랑 실천 다짐하기",
+    "textbookScope": "도덕 3 p.46~53",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S1_U03",
+    "sourceUnitTitle": "3. 함께하는 우리 가족",
+    "sourceLessonIds": [
+      "MOR_S1_U03_L03",
+      "MOR_S1_U03_L04"
+    ],
+    "standardIds": [
+      "[4도02-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_05"
+    ],
+    "themeTags": [
+      "우애",
+      "가족 사랑",
+      "가훈"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_07",
+    "subject": "도덕",
+    "domain": "사회·공동체와의 관계",
+    "recommendedSemester": 1,
+    "title": "인간과 AI 로봇의 차이 및 올바른 사용 원칙",
+    "knowledgeScope": "생명·감정을 지닌 ‘진짜 나’와 AI 로봇의 차이, 숙제·운동을 대신할 때 생기는 윤리적 문제",
+    "skillScope": "스스로 성장하기 위해 AI 로봇에 맡길 일과 직접 할 일을 구분하고 사용 원칙 세우기",
+    "textbookScope": "도덕 3 p.54~61",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S1_U04",
+    "sourceUnitTitle": "4. 인공지능 로봇 연구소에 가요!",
+    "sourceLessonIds": [
+      "MOR_S1_U04_L01",
+      "MOR_S1_U04_L02"
+    ],
+    "standardIds": [
+      "[4도01-01]",
+      "[4도01-03]",
+      "[4도03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_01",
+      "ATOM_MOR_03"
+    ],
+    "themeTags": [
+      "AI 윤리",
+      "인간과 로봇",
+      "사용 원칙"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_08",
+    "subject": "도덕",
+    "domain": "사회·공동체와의 관계",
+    "recommendedSemester": 1,
+    "title": "가족 돌봄 AI의 장단점과 정보통신 윤리",
+    "knowledgeScope": "돌봄 로봇 등 AI 기술의 이점과 한계, 가족 안에서 인간이 지켜야 할 역할과 디지털 윤리",
+    "skillScope": "AI 로봇의 장단점을 도덕적으로 판단하고 가족과 사회에서 책임 있게 활용하는 태도 기르기",
+    "textbookScope": "도덕 3 p.62~69",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S1_U04",
+    "sourceUnitTitle": "4. 인공지능 로봇 연구소에 가요!",
+    "sourceLessonIds": [
+      "MOR_S1_U04_L03",
+      "MOR_S1_U04_L04"
+    ],
+    "standardIds": [
+      "[4도02-01]",
+      "[4도03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_05",
+      "ATOM_MOR_07"
+    ],
+    "themeTags": [
+      "돌봄 로봇",
+      "정보통신 윤리",
+      "가족 역할"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_09",
+    "subject": "도덕",
+    "domain": "타인과의 관계",
+    "recommendedSemester": 2,
+    "title": "공감의 필요성과 감정의 다양성 이해",
+    "knowledgeScope": "공감의 의미와 필요성, 같은 상황에서도 사람마다 다르게 느낄 수 있는 감정의 다양성",
+    "skillScope": "상대의 입장과 표정·상황을 살펴 감정을 읽고, 공감의 가치를 성찰하기",
+    "textbookScope": "도덕 3 p.70~77",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S2_U05",
+    "sourceUnitTitle": "5. 너와 나의 공감",
+    "sourceLessonIds": [
+      "MOR_S2_U05_L01",
+      "MOR_S2_U05_L02"
+    ],
+    "standardIds": [
+      "[4도02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_02"
+    ],
+    "themeTags": [
+      "공감",
+      "감정 읽기",
+      "다양성"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_10",
+    "subject": "도덕",
+    "domain": "타인과의 관계",
+    "recommendedSemester": 2,
+    "title": "공감 1·2·3단계 실천과 공감의 도덕적 분별",
+    "knowledgeScope": "경청·반응·마음 표현의 공감 3단계, 반칙·이기적 행동처럼 공감할 수 없는 상황의 기준, 측은지심",
+    "skillScope": "상황에 맞게 감정을 나누는 공감을 연습·실천하고 부적절한 행동과 구별하기",
+    "textbookScope": "도덕 3 p.78~85",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S2_U05",
+    "sourceUnitTitle": "5. 너와 나의 공감",
+    "sourceLessonIds": [
+      "MOR_S2_U05_L03",
+      "MOR_S2_U05_L04"
+    ],
+    "standardIds": [
+      "[4도02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_09"
+    ],
+    "themeTags": [
+      "공감 3단계",
+      "경청",
+      "측은지심"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_11",
+    "subject": "도덕",
+    "domain": "사회·공동체와의 관계",
+    "recommendedSemester": 2,
+    "title": "공정의 의미·불공정 사례와 공정한 판단",
+    "knowledgeScope": "‘같은 것은 같게, 다른 것은 다르게’라는 공정의 뜻과 일상 속 불공정 사례",
+    "skillScope": "조건과 차이를 고려해 이야기·사례 속 상황을 공정하게 판단하고 이유 제시하기",
+    "textbookScope": "도덕 3 p.86~93",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S2_U06",
+    "sourceUnitTitle": "6. 함께 가는 공정의 길",
+    "sourceLessonIds": [
+      "MOR_S2_U06_L01",
+      "MOR_S2_U06_L02"
+    ],
+    "standardIds": [
+      "[4도03-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "공정",
+      "불공정 사례",
+      "공정 판단"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_12",
+    "subject": "도덕",
+    "domain": "사회·공동체와의 관계",
+    "recommendedSemester": 2,
+    "title": "생활 속 공정 규칙과 사회적 약자 배려·공정 무역",
+    "knowledgeScope": "학급·놀이터의 공정한 규칙, 장애인 전용 구역·임산부석·공정 재판·공정 무역의 의미",
+    "skillScope": "모두를 위한 공정한 생활 규칙을 만들고 공정한 사회를 지향하는 실천 의지 기르기",
+    "textbookScope": "도덕 3 p.94~99",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S2_U06",
+    "sourceUnitTitle": "6. 함께 가는 공정의 길",
+    "sourceLessonIds": [
+      "MOR_S2_U06_L03",
+      "MOR_S2_U06_L04"
+    ],
+    "standardIds": [
+      "[4도03-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_11"
+    ],
+    "themeTags": [
+      "공정 규칙",
+      "약자 배려",
+      "공정 무역"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_13",
+    "subject": "도덕",
+    "domain": "자연과의 관계",
+    "recommendedSemester": 2,
+    "title": "생명의 소중함과 생명 경시·존중 사례 탐구",
+    "knowledgeScope": "한 번뿐인 생명의 고유한 가치, 생명 경시 사례와 생명 존중 직업·기관(119·국립생태원 등)",
+    "skillScope": "일상 속 생명 경시 문제를 찾아 해결 방법을 탐구하고 생명 존중 방법 정리하기",
+    "textbookScope": "도덕 3 p.100~107",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S2_U07",
+    "sourceUnitTitle": "7. 생명을 소중히 여기는 우리",
+    "sourceLessonIds": [
+      "MOR_S2_U07_L01",
+      "MOR_S2_U07_L02"
+    ],
+    "standardIds": [
+      "[4도04-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생명 존중",
+      "생명 경시",
+      "문제 해결"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_14",
+    "subject": "도덕",
+    "domain": "자연과의 관계",
+    "recommendedSemester": 2,
+    "title": "생명 존중 실천과 생명 감수성 함양",
+    "knowledgeScope": "인간과 동식물 생명을 돌보는 실천 방법 및 슈바이처의 생명 경외 사례",
+    "skillScope": "생명 존중 실천 계획을 세워 표현·공유하고 일상의 실천 의지 다지기",
+    "textbookScope": "도덕 3 p.108~115",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S2_U07",
+    "sourceUnitTitle": "7. 생명을 소중히 여기는 우리",
+    "sourceLessonIds": [
+      "MOR_S2_U07_L03",
+      "MOR_S2_U07_L04"
+    ],
+    "standardIds": [
+      "[4도04-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_13"
+    ],
+    "themeTags": [
+      "생명 실천",
+      "슈바이처",
+      "생명 감수성"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_15",
+    "subject": "도덕",
+    "domain": "자연과의 관계",
+    "recommendedSemester": 2,
+    "title": "생명 탐구와 동식물 공감·공정 배분 실천",
+    "knowledgeScope": "동식물 생명에 대한 탐구 질문, 다른 생명의 아픔에 공감하기, 수확물의 공정한 배분 원리",
+    "skillScope": "동식물의 입장에서 공감 표현을 만들고 합리적 기준으로 공정한 배분 방법 의논하기",
+    "textbookScope": "도덕 3 p.116~127",
+    "coreHours": 2,
+    "sourceUnitId": "MOR_S2_U08",
+    "sourceUnitTitle": "8. 더 나은 세상을 위한 탐구",
+    "sourceLessonIds": [
+      "MOR_S2_U08_L01",
+      "MOR_S2_U08_L02",
+      "MOR_S2_U08_L03"
+    ],
+    "standardIds": [
+      "[4도02-03]",
+      "[4도03-01]",
+      "[4도04-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_10",
+      "ATOM_MOR_12",
+      "ATOM_MOR_13"
+    ],
+    "themeTags": [
+      "융합 탐구",
+      "생명 공감",
+      "공정 배분"
+    ]
+  },
+  {
+    "id": "ATOM_MOR_16",
+    "subject": "도덕",
+    "domain": "자연과의 관계",
+    "recommendedSemester": 2,
+    "title": "인간과 자연의 공생 탐구와 생태 감수성",
+    "knowledgeScope": "열대 우림 파괴·단일 재배(「바나나 이야기」)로 본 인간 활동과 생태계 위기, 공생의 필요성",
+    "skillScope": "생명을 돌보는 마음을 성찰하고 인간과 자연이 함께 사는 구체적 실천 계획 세우기",
+    "textbookScope": "도덕 3 p.128~133",
+    "coreHours": 1,
+    "sourceUnitId": "MOR_S2_U08",
+    "sourceUnitTitle": "8. 더 나은 세상을 위한 탐구",
+    "sourceLessonIds": [
+      "MOR_S2_U08_L04"
+    ],
+    "standardIds": [
+      "[4도04-01]",
+      "[4도04-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MOR_13",
+      "ATOM_MOR_15"
+    ],
+    "themeTags": [
+      "공생",
+      "생태 감수성",
+      "환경 보호"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_01",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "「내 친구 이름」과 3/4박자 신체 표현",
+    "knowledgeScope": "제재곡 「내 친구 이름」의 가사·선율과 3/4박자의 강약 느낌",
+    "skillScope": "바른 자세로 노래 부르며 3/4박자에 어울리는 신체 표현과 이름 놀이 하기",
+    "textbookScope": "음악 3 p.8~9",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S1_U01",
+    "sourceUnitTitle": "1. 귀 기울여 들어요",
+    "sourceLessonIds": [
+      "MUS_S1_U01_L02"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-03]",
+      "[4음01-04]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "3/4박자",
+      "가창",
+      "신체 표현"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_02",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "「어깨동무」와 자진모리장단 기본박",
+    "knowledgeScope": "전래동요 「어깨동무」, 자진모리장단 기본박, 주는소리·받는소리 형식",
+    "skillScope": "자진모리장단 기본박을 치며 주는소리·받는소리 형식으로 노래 부르기",
+    "textbookScope": "음악 3 p.10~11",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S1_U01",
+    "sourceUnitTitle": "1. 귀 기울여 들어요",
+    "sourceLessonIds": [
+      "MUS_S1_U01_L03"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]",
+      "[4음01-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "전래동요",
+      "자진모리장단",
+      "주고받는 소리"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_03",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "「모두 다 꽃이야」·「올챙이와 개구리」 악기 표현",
+    "knowledgeScope": "제재곡 「모두 다 꽃이야」·「올챙이와 개구리」, 주변 물체·악기 음색과 목소리 반주",
+    "skillScope": "물체·악기·목소리 반주를 활용해 노래 부르고 개구리의 한살이를 악기로 표현하기",
+    "textbookScope": "음악 3 p.12~13, 16~17",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S1_U01",
+    "sourceUnitTitle": "1. 귀 기울여 들어요",
+    "sourceLessonIds": [
+      "MUS_S1_U01_L04",
+      "MUS_S1_U01_L06"
+    ],
+    "standardIds": [
+      "[4음01-02]",
+      "[4음01-03]",
+      "[4음03-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_01"
+    ],
+    "themeTags": [
+      "가창",
+      "악기 음색",
+      "소리 모방"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_04",
+    "subject": "음악",
+    "domain": "감상",
+    "recommendedSemester": 1,
+    "title": "일노래와 「바디네리」 감상·일정한 박 탐색",
+    "knowledgeScope": "노동요 「다 함께 어여차」(집터 다지는·모찌는·그물 당기는 소리)의 쓰임, 바흐 「바디네리」와 일정한 박",
+    "skillScope": "다양한 음악의 쓰임과 분위기를 이야기하고 그림 악보를 따라 그리며 일정한 박 표현하기",
+    "textbookScope": "음악 3 p.14~15, 20~21",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S1_U01",
+    "sourceUnitTitle": "1. 귀 기울여 들어요",
+    "sourceLessonIds": [
+      "MUS_S1_U01_L05",
+      "MUS_S1_U01_L08"
+    ],
+    "standardIds": [
+      "[4음02-01]",
+      "[4음02-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "감상",
+      "일노래",
+      "바디네리",
+      "일정한 박"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_05",
+    "subject": "음악",
+    "domain": "창작",
+    "recommendedSemester": 1,
+    "title": "전래동요 리듬 놀이와 4/4박자 리듬꼴 창작",
+    "knowledgeScope": "「하마 하마 춤춰라」·「거무야 거무야」·「개똥아 내려라」 놀이 노래, 기본 음표·쉼표와 4/4박자 리듬꼴",
+    "skillScope": "즉흥적 리듬·동작 놀이를 즐기고 음표·쉼표로 4/4박자 리듬꼴을 만들어 기보·연주하기",
+    "textbookScope": "음악 3 p.18~19, 22~23",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S1_U01",
+    "sourceUnitTitle": "1. 귀 기울여 들어요",
+    "sourceLessonIds": [
+      "MUS_S1_U01_L07",
+      "MUS_S1_U01_L09"
+    ],
+    "standardIds": [
+      "[4음03-01]",
+      "[4음03-02]",
+      "[4음03-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_01"
+    ],
+    "themeTags": [
+      "리듬 창작",
+      "4/4박자",
+      "음표와 쉼표"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_06",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "「어머님 은혜」·「안전한 물놀이」 바른 자세 가창",
+    "knowledgeScope": "제재곡 「어머님 은혜」·「안전한 물놀이」, 생활 속 음악(가족 음악·안전 노래)의 쓰임과 가창 자세",
+    "skillScope": "바른 자세로 노래 부르며 신체 표현을 하고 생활 속 음악을 찾아 듣고 나누기",
+    "textbookScope": "음악 3 p.26~27, 42~43",
+    "coreHours": 3,
+    "sourceUnitId": "MUS_S1_U02",
+    "sourceUnitTitle": "2. 마음을 전해요",
+    "sourceLessonIds": [
+      "MUS_S1_U02_L02",
+      "MUS_S1_U02_L09"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-04]",
+      "[4음02-04]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "바른 자세",
+      "생활 속 음악",
+      "가창"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_07",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "「나무노래」·「청청 맑아라」 자진모리장단과 소고",
+    "knowledgeScope": "전래동요 「나무노래」·「청청 맑아라」, 자진모리장단·말붙임새·한배와 소고 주법",
+    "skillScope": "말붙임새와 한배를 살려 노래 부르며 자진모리장단에 맞춰 소고 연주와 소고춤 추기",
+    "textbookScope": "음악 3 p.28~29, 40~41",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S1_U02",
+    "sourceUnitTitle": "2. 마음을 전해요",
+    "sourceLessonIds": [
+      "MUS_S1_U02_L03",
+      "MUS_S1_U02_L08"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]",
+      "[4음01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_02"
+    ],
+    "themeTags": [
+      "전래동요",
+      "자진모리장단",
+      "말붙임새",
+      "소고"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_08",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "「지구와 함께」·「솜사탕」 쉼표와 셈여림 표현",
+    "knowledgeScope": "제재곡 「지구와 함께」·「솜사탕」, 4분쉼표, 랩 리듬, 셈여림 기호(p·mp·mf·f)",
+    "skillScope": "4분쉼표와 셈여림을 살려 노래·랩으로 표현하고 노랫말·셈여림을 바꾸어 연주하기",
+    "textbookScope": "음악 3 p.30~33",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S1_U02",
+    "sourceUnitTitle": "2. 마음을 전해요",
+    "sourceLessonIds": [
+      "MUS_S1_U02_L04",
+      "MUS_S1_U02_L05"
+    ],
+    "standardIds": [
+      "[4음01-02]",
+      "[4음03-02]",
+      "[4음03-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_05"
+    ],
+    "themeTags": [
+      "셈여림",
+      "4분쉼표",
+      "가창 표현"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_09",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 1,
+    "title": "리코더 기초 주법과 왼손 운지(시·라·솔·높은 도·레)",
+    "knowledgeScope": "리코더 바른 자세·호흡·텅잉 원리, 왼손 음역(시·라·솔·높은 도·레) 운지법, 에이크 감상곡",
+    "skillScope": "바른 자세와 텅잉으로 왼손 운지(시·라·솔·높은 도·레)를 익혀 「비행기」·「소년 한스」 연주하기",
+    "textbookScope": "음악 3 p.34~37",
+    "coreHours": 3,
+    "sourceUnitId": "MUS_S1_U02",
+    "sourceUnitTitle": "2. 마음을 전해요",
+    "sourceLessonIds": [
+      "MUS_S1_U02_L06"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "리코더",
+      "텅잉",
+      "왼손 운지"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_10",
+    "subject": "음악",
+    "domain": "감상",
+    "recommendedSemester": 1,
+    "title": "「천둥과 번개」·「여름이 온다」 음색과 악곡 형식",
+    "knowledgeScope": "슈트라우스 2세 「천둥과 번개」의 타악기 음색·도돌이표, 브레스겐 「여름이 온다」의 ab 형식·돌림 노래",
+    "skillScope": "감상곡의 음색과 도돌이표를 찾고 독일어 원어 돌림 노래와 음판 악기로 ab 형식 표현하기",
+    "textbookScope": "음악 3 p.38~39, 44~45",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S1_U02",
+    "sourceUnitTitle": "2. 마음을 전해요",
+    "sourceLessonIds": [
+      "MUS_S1_U02_L07",
+      "MUS_S1_U02_L10"
+    ],
+    "standardIds": [
+      "[4음02-01]",
+      "[4음02-02]",
+      "[4음01-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_04"
+    ],
+    "themeTags": [
+      "감상",
+      "타악기 음색",
+      "도돌이표",
+      "돌림 노래"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_11",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "「훨훨이」와 장구 기본 주법·중중모리장단",
+    "knowledgeScope": "경기도 민요 「훨훨이」, 중중모리장단·시김새(흘러내리는소리)·메기고 받기, 장구 산조·구음(덩·쿵·덕)과 자진모리 세",
+    "skillScope": "시김새를 살려 메기고 받으며 노래하고 바른 자세와 구음으로 장구 기본 장단 연주하기",
+    "textbookScope": "음악 3 p.50~51, 56~57",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S2_U03",
+    "sourceUnitTitle": "3. 맘껏 즐겨요",
+    "sourceLessonIds": [
+      "MUS_S2_U03_L02",
+      "MUS_S2_U03_L05"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]",
+      "[4음01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_07"
+    ],
+    "themeTags": [
+      "경기도 민요",
+      "중중모리장단",
+      "시김새",
+      "장구"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_12",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "리코더 오른손 운지(파·미·레·도)와 「환희의 송가」",
+    "knowledgeScope": "리코더 오른손 낮은음(파·미·레·도) 운지법과 호흡 조절",
+    "skillScope": "오른손 운지를 정확히 짚어 「환희의 송가」 등 제재곡을 바른 주법으로 연주하기",
+    "textbookScope": "음악 3 p.52~53",
+    "coreHours": 3,
+    "sourceUnitId": "MUS_S2_U03",
+    "sourceUnitTitle": "3. 맘껏 즐겨요",
+    "sourceLessonIds": [
+      "MUS_S2_U03_L03"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_09"
+    ],
+    "themeTags": [
+      "리코더",
+      "오른손 운지",
+      "기악 연주"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_13",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "세계 민요 놀이와 「어린 음악대」 기악 합주",
+    "knowledgeScope": "핀란드 민요 편지 놀이·모로코 민요 「아 람 쌈 쌈」, 「어린 음악대」의 2/4박자·카주·트레몰로 합주",
+    "skillScope": "다른 나라 민요를 신체 놀이와 함께 부르고 여러 악기 주법으로 기악 합주에 참여하기",
+    "textbookScope": "음악 3 p.58~61",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S2_U03",
+    "sourceUnitTitle": "3. 맘껏 즐겨요",
+    "sourceLessonIds": [
+      "MUS_S2_U03_L06",
+      "MUS_S2_U03_L07"
+    ],
+    "standardIds": [
+      "[4음01-02]",
+      "[4음01-03]",
+      "[4음01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_08"
+    ],
+    "themeTags": [
+      "세계 민요",
+      "2/4박자",
+      "기악 합주"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_14",
+    "subject": "음악",
+    "domain": "감상",
+    "recommendedSemester": 2,
+    "title": "「고양이 2중창」과 「웃다리풍물」 국가유산 감상",
+    "knowledgeScope": "로시니 「고양이 2중창」의 묘사 특징, 「웃다리풍물」의 상쇠·부쇠 역할과 우리 지역 풍물놀이(농악) 국가유산",
+    "skillScope": "음악의 분위기를 목소리·신체로 묘사하고 국가유산 포털로 우리 지역 음악 국가유산을 찾아 듣고 발표하기",
+    "textbookScope": "음악 3 p.54~55, 64~65",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S2_U03",
+    "sourceUnitTitle": "3. 맘껏 즐겨요",
+    "sourceLessonIds": [
+      "MUS_S2_U03_L04",
+      "MUS_S2_U03_L09"
+    ],
+    "standardIds": [
+      "[4음02-02]",
+      "[4음02-03]",
+      "[4음02-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_04"
+    ],
+    "themeTags": [
+      "감상",
+      "2중창",
+      "웃다리풍물",
+      "국가유산"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_15",
+    "subject": "음악",
+    "domain": "창작",
+    "recommendedSemester": 2,
+    "title": "「허수아비 아저씨」 리듬 변형과 그림 악보 창작",
+    "knowledgeScope": "「허수아비 아저씨」의 차례가기·뛰어가기 가락과 리듬꼴, 교실 주변 소리와 그림 악보 기호(마무리 문항 제외)",
+    "skillScope": "악곡의 리듬꼴을 바꾸어 표현하고 교실 소리를 탐색·모방해 그림 악보로 창작·연주하기",
+    "textbookScope": "음악 3 p.62~63, 66~67",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S2_U03",
+    "sourceUnitTitle": "3. 맘껏 즐겨요",
+    "sourceLessonIds": [
+      "MUS_S2_U03_L08",
+      "MUS_S2_U03_L10"
+    ],
+    "standardIds": [
+      "[4음03-01]",
+      "[4음03-02]",
+      "[4음03-03]",
+      "[4음03-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_05"
+    ],
+    "themeTags": [
+      "리듬꼴 바꾸기",
+      "차례가기·뛰어가기",
+      "그림 악보",
+      "소리 탐색"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_16",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "「사랑의 노래」와 악곡 형식(D.C.·Fine)·수화 표현",
+    "knowledgeScope": "제재곡 「사랑의 노래」, 되돌아가는 연주 기호(D.C.·Fine)의 진행 순서, 노랫말 수화 표현",
+    "skillScope": "D.C.·Fine의 연주 순서를 지켜 노래 부르며 수화로 노랫말의 마음을 표현하기",
+    "textbookScope": "음악 3 p.70~71",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S2_U04",
+    "sourceUnitTitle": "4. 내일을 응원해요",
+    "sourceLessonIds": [
+      "MUS_S2_U04_L02"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]",
+      "[4음01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_10"
+    ],
+    "themeTags": [
+      "D.C.·Fine",
+      "수화 표현",
+      "가창"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_17",
+    "subject": "음악",
+    "domain": "감상",
+    "recommendedSemester": 2,
+    "title": "「플라멩코와 향발무」 감상과 타령장단 비교",
+    "knowledgeScope": "스페인 「플라멩코」(캐스터네츠)와 한국 궁중무용 「향발무」(향발·타령장단)의 악기·장단·춤 특징",
+    "skillScope": "두 춤곡의 음악적 특징을 비교하고 타령장단과 기본 춤동작으로 반응하기",
+    "textbookScope": "음악 3 p.72~73",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S2_U04",
+    "sourceUnitTitle": "4. 내일을 응원해요",
+    "sourceLessonIds": [
+      "MUS_S2_U04_L03"
+    ],
+    "standardIds": [
+      "[4음02-01]",
+      "[4음02-02]",
+      "[4음02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_14"
+    ],
+    "themeTags": [
+      "감상",
+      "플라멩코",
+      "향발무",
+      "타령장단"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_18",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "「눈꽃송이」·「멋진 눈사람」 리듬 음절과 쉼표·타악기",
+    "knowledgeScope": "제재곡 「눈꽃송이」·「멋진 눈사람」, 코다이 리듬 음절, 3/4박자 핸드벨 주법, 쉼표와 타악기 표현",
+    "skillScope": "코다이 리듬 음절과 쉼표를 익혀 핸드벨·타악기로 반주하고 신체로 표현하기",
+    "textbookScope": "음악 3 p.74~75, 78~79",
+    "coreHours": 4,
+    "sourceUnitId": "MUS_S2_U04",
+    "sourceUnitTitle": "4. 내일을 응원해요",
+    "sourceLessonIds": [
+      "MUS_S2_U04_L04",
+      "MUS_S2_U04_L06"
+    ],
+    "standardIds": [
+      "[4음01-02]",
+      "[4음01-03]",
+      "[4음03-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_05",
+      "ATOM_MUS_08"
+    ],
+    "themeTags": [
+      "코다이 리듬 음절",
+      "핸드벨",
+      "쉼표",
+      "타악기"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_19",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "「냇물이 꽁꽁」·「발자랑 손자랑」 단모리·자진모리 장단",
+    "knowledgeScope": "전래동요 「냇물이 꽁꽁」과 단모리장단, 전라도 민요 「발자랑 손자랑」과 자진모리 장단꼴·설날 풍습",
+    "skillScope": "겨울 말 반주를 얹어 단모리장단으로 부르고 자진모리 장단꼴을 장구로 연주하기",
+    "textbookScope": "음악 3 p.76~77, 80~81",
+    "coreHours": 3,
+    "sourceUnitId": "MUS_S2_U04",
+    "sourceUnitTitle": "4. 내일을 응원해요",
+    "sourceLessonIds": [
+      "MUS_S2_U04_L05",
+      "MUS_S2_U04_L07"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]",
+      "[4음01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_11"
+    ],
+    "themeTags": [
+      "단모리장단",
+      "자진모리 장단꼴",
+      "전라도 민요",
+      "장구"
+    ]
+  },
+  {
+    "id": "ATOM_MUS_20",
+    "subject": "음악",
+    "domain": "연주",
+    "recommendedSemester": 2,
+    "title": "「친구와 헤어질 때」 리코더·음판 악기 합주",
+    "knowledgeScope": "제재곡 「친구와 헤어질 때」의 가락과 화음 반주, 리코더·음판 악기 앙상블 구성",
+    "skillScope": "리코더와 음판 악기를 바른 주법으로 합주하고 허밍 반주 위에서 작별 편지 낭독하기",
+    "textbookScope": "음악 3 p.82~83",
+    "coreHours": 2,
+    "sourceUnitId": "MUS_S2_U04",
+    "sourceUnitTitle": "4. 내일을 응원해요",
+    "sourceLessonIds": [
+      "MUS_S2_U04_L08"
+    ],
+    "standardIds": [
+      "[4음01-01]",
+      "[4음01-02]",
+      "[4음01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MUS_12"
+    ],
+    "themeTags": [
+      "리코더",
+      "음판 악기",
+      "합주"
+    ]
+  }
+]

@@ -1,0 +1,729 @@
+[
+  {
+    "id": "ATOM_SCI_01",
+    "subject": "과학",
+    "domain": "과학 탐구와 안전",
+    "recommendedSemester": 1,
+    "title": "실험실 안전 수칙과 응급 대처",
+    "knowledgeScope": "실험 복장·기구 사용 시 안전 수칙, 안전 설비(소화기 등) 위치, 사고 시 응급 대처 절차",
+    "skillScope": "실험 상황에 맞는 안전 수칙을 지키고 비상 시 올바른 대처 행동 말하기",
+    "textbookScope": "과학 3-1 p.8~10",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U00",
+    "sourceUnitTitle": "안전하게 탐구하기",
+    "sourceLessonIds": [
+      "SCI_S1_U00_L01"
+    ],
+    "standardIds": [],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "안전",
+      "탐구기능"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_02",
+    "subject": "과학",
+    "domain": "과학 탐구와 안전",
+    "recommendedSemester": 1,
+    "title": "야외·디지털 탐구 활동 안전 수칙",
+    "knowledgeScope": "야외 관찰 시 안전 수칙과 디지털 조사·공유 시 정보 신뢰성·저작권·개인 정보 보호·댓글 예절",
+    "skillScope": "야외 및 스마트 기기 활용 탐구 활동에서 안전·윤리 수칙을 실천하기",
+    "textbookScope": "과학 3-1 p.11~13",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U00",
+    "sourceUnitTitle": "안전하게 탐구하기",
+    "sourceLessonIds": [
+      "SCI_S1_U00_L02"
+    ],
+    "standardIds": [],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "안전",
+      "디지털시민성",
+      "탐구기능"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_03",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "밀거나 당기는 힘의 관찰",
+    "knowledgeScope": "일상생활에서 물체를 밀거나 당길 때 작용하는 힘의 방향과 크기 감각",
+    "skillScope": "여러 물체를 밀고 당기는 현상을 관찰해 힘과 관련된 특징을 말하기",
+    "textbookScope": "과학 3-1 p.18~19",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L02"
+    ],
+    "standardIds": [
+      "[4과01-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "힘·에너지",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_04",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "수평 잡기를 통한 무게 비교",
+    "knowledgeScope": "받침점과 거리·무게의 관계 및 수평이 이루어지는 조건",
+    "skillScope": "수평 잡기 장치를 조작해 물체의 무겁고 가벼움을 상대적으로 비교하기",
+    "textbookScope": "과학 3-1 p.20~21",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L03"
+    ],
+    "standardIds": [
+      "[4과01-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_03"
+    ],
+    "themeTags": [
+      "힘·에너지",
+      "측정"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_05",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "전자저울과 용수철저울로 무게 비교",
+    "knowledgeScope": "정확한 무게 비교를 위한 저울의 필요성과 전자저울·용수철저울의 눈금 읽기 원리",
+    "skillScope": "영점과 눈높이를 맞추어 두 종류의 저울로 물체의 무게(g)를 측정·비교하기",
+    "textbookScope": "과학 3-1 p.22~25",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L04",
+      "SCI_S1_U01_L05"
+    ],
+    "standardIds": [
+      "[4과01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_04"
+    ],
+    "themeTags": [
+      "힘·에너지",
+      "측정",
+      "도구활용"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_06",
+    "subject": "과학",
+    "domain": "힘과 우리 생활",
+    "recommendedSemester": 1,
+    "title": "지레·빗면의 원리와 일상 도구",
+    "knowledgeScope": "지레와 빗면을 이용할 때 드는 힘의 크기 변화와 일상생활 속 활용 사례",
+    "skillScope": "지레·빗면 실험으로 힘의 차이를 확인하고 일상 도구를 조사·공유하기",
+    "textbookScope": "과학 3-1 p.26~29",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U01",
+    "sourceUnitTitle": "1. 힘과 우리 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U01_L06",
+      "SCI_S1_U01_L07"
+    ],
+    "standardIds": [
+      "[4과01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_03",
+      "ATOM_SCI_05"
+    ],
+    "themeTags": [
+      "힘·에너지",
+      "도구활용",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_07",
+    "subject": "과학",
+    "domain": "동물의 생활",
+    "recommendedSemester": 1,
+    "title": "특징에 따른 동물 분류",
+    "knowledgeScope": "날개·다리·더듬이·지느러미 등 관찰 가능한 외형적 특징과 분류 기준의 조건",
+    "skillScope": "동물을 관찰해 분류 기준을 세우고 특징에 따라 무리 지어 정리하기",
+    "textbookScope": "과학 3-1 p.40~41",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U02",
+    "sourceUnitTitle": "2. 동물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U02_L02"
+    ],
+    "standardIds": [
+      "[4과02-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "분류",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_08",
+    "subject": "과학",
+    "domain": "동물의 생활",
+    "recommendedSemester": 1,
+    "title": "서식 환경과 동물의 생김새·생활 방식",
+    "knowledgeScope": "우리 주변·땅속·물속·극지방·사막 환경에 적응한 동물의 생김새와 생활 방식",
+    "skillScope": "다양한 환경의 동물을 조사·실험(물갈퀴 등)해 환경과의 관련성을 설명하기",
+    "textbookScope": "과학 3-1 p.42~51",
+    "coreHours": 5,
+    "sourceUnitId": "SCI_S1_U02",
+    "sourceUnitTitle": "2. 동물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U02_L03",
+      "SCI_S1_U02_L04",
+      "SCI_S1_U02_L05",
+      "SCI_S1_U02_L06"
+    ],
+    "standardIds": [
+      "[4과02-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_07"
+    ],
+    "themeTags": [
+      "생물",
+      "생태·환경"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_09",
+    "subject": "과학",
+    "domain": "동물의 생활",
+    "recommendedSemester": 1,
+    "title": "동물 특징을 활용한 생활용품 조사·설계",
+    "knowledgeScope": "동물의 신체 구조·능력을 모방해 일상 문제를 해결하는 생체모방 원리",
+    "skillScope": "동물의 특징을 이용한 사례를 조사하고 협력적 토의로 생활용품 설계·공유하기",
+    "textbookScope": "과학 3-1 p.52~55",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U02",
+    "sourceUnitTitle": "2. 동물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U02_L07",
+      "SCI_S1_U02_L08"
+    ],
+    "standardIds": [
+      "[4과02-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_08"
+    ],
+    "themeTags": [
+      "생물",
+      "생체모방",
+      "설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_10",
+    "subject": "과학",
+    "domain": "식물의 생활",
+    "recommendedSemester": 1,
+    "title": "잎의 특징에 따른 식물 분류",
+    "knowledgeScope": "잎 모양·가장자리 톱니·잎맥 등 관찰 가능한 식물 잎의 특징과 분류 기준",
+    "skillScope": "여러 식물의 잎을 관찰·비교해 분류 기준을 세우고 표로 분류하기",
+    "textbookScope": "과학 3-1 p.64~65",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S1_U03",
+    "sourceUnitTitle": "3. 식물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U03_L02"
+    ],
+    "standardIds": [
+      "[4과03-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "분류",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_11",
+    "subject": "과학",
+    "domain": "식물의 생활",
+    "recommendedSemester": 1,
+    "title": "서식 환경과 식물의 생김새·생활 방식",
+    "knowledgeScope": "우리 주변·물·사막·높은 산의 환경에 적응한 식물의 생김새와 생활 방식",
+    "skillScope": "서식지별 식물의 특징을 조사해 환경 조건과의 관련성을 설명하기",
+    "textbookScope": "과학 3-1 p.66~71",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U03",
+    "sourceUnitTitle": "3. 식물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U03_L03",
+      "SCI_S1_U03_L04",
+      "SCI_S1_U03_L05"
+    ],
+    "standardIds": [
+      "[4과03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_10"
+    ],
+    "themeTags": [
+      "생물",
+      "생태·환경"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_12",
+    "subject": "과학",
+    "domain": "식물의 생활",
+    "recommendedSemester": 1,
+    "title": "식물 특징을 활용한 생활용품 조사·설계",
+    "knowledgeScope": "연잎·우엉 열매 등 식물의 특징을 응용한 생체모방 기술 사례",
+    "skillScope": "식물 특징 활용 사례를 조사하고 생활용품을 협력적으로 설계·소통하기",
+    "textbookScope": "과학 3-1 p.76~79",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S1_U03",
+    "sourceUnitTitle": "3. 식물의 생활",
+    "sourceLessonIds": [
+      "SCI_S1_U03_L07",
+      "SCI_S1_U03_L08"
+    ],
+    "standardIds": [
+      "[4과03-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_11"
+    ],
+    "themeTags": [
+      "생물",
+      "생체모방",
+      "설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_13",
+    "subject": "과학",
+    "domain": "생물의 한살이",
+    "recommendedSemester": 1,
+    "title": "배추흰나비 사육과 한살이 관찰",
+    "knowledgeScope": "배추흰나비의 알·애벌레·번데기·어른벌레 단계별 변화 특징과 사육 조건",
+    "skillScope": "사육 환경을 꾸미고 크기(mm)와 변화를 글·그림 관찰 일지로 기록하기",
+    "textbookScope": "과학 3-1 p.88~95",
+    "coreHours": 5,
+    "sourceUnitId": "SCI_S1_U04",
+    "sourceUnitTitle": "4. 생물의 한살이",
+    "sourceLessonIds": [
+      "SCI_S1_U04_L02",
+      "SCI_S1_U04_L03",
+      "SCI_S1_U04_L04"
+    ],
+    "standardIds": [
+      "[4과04-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "한살이",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_14",
+    "subject": "과학",
+    "domain": "생물의 한살이",
+    "recommendedSemester": 1,
+    "title": "씨의 발아와 식물 생장 조건 실험 설계",
+    "knowledgeScope": "씨의 싹 트기와 식물 생장에 필요한 조건(물·빛 등) 및 변인 비교 원리",
+    "skillScope": "같게 할 조건과 다르게 할 조건을 정해 발아·생장 실험을 설계·수행하기",
+    "textbookScope": "과학 3-1 p.96~99",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S1_U04",
+    "sourceUnitTitle": "4. 생물의 한살이",
+    "sourceLessonIds": [
+      "SCI_S1_U04_L05",
+      "SCI_S1_U04_L06"
+    ],
+    "standardIds": [
+      "[4과04-02]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "생물",
+      "한살이",
+      "실험설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_15",
+    "subject": "과학",
+    "domain": "생물의 한살이",
+    "recommendedSemester": 1,
+    "title": "다양한 생물의 한살이 유형 조사·소개",
+    "knowledgeScope": "알을 낳는·새끼를 낳는 동물과 한해살이·여러해살이 식물의 한살이 다양성",
+    "skillScope": "다양한 동식물의 한살이를 조사해 유형별 소개 자료를 제작·공유하기",
+    "textbookScope": "과학 3-1 p.100~111",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S1_U04",
+    "sourceUnitTitle": "4. 생물의 한살이",
+    "sourceLessonIds": [
+      "SCI_S1_U04_L07",
+      "SCI_S1_U04_L08"
+    ],
+    "standardIds": [
+      "[4과04-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_13",
+      "ATOM_SCI_14"
+    ],
+    "themeTags": [
+      "생물",
+      "한살이",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_16",
+    "subject": "과학",
+    "domain": "물체와 물질",
+    "recommendedSemester": 2,
+    "title": "물질의 성질 비교와 물체 분류",
+    "knowledgeScope": "나무·철·유리·플라스틱 등 물질의 성질(투명도·단단함·물에 뜨기 등)과 물체와의 관계",
+    "skillScope": "물질의 성질을 실험으로 비교해 기록하고 물질 종류별로 물체를 분류하기",
+    "textbookScope": "과학 3-2 p.18~23",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U01",
+    "sourceUnitTitle": "1. 물체와 물질",
+    "sourceLessonIds": [
+      "SCI_S2_U01_L02",
+      "SCI_S2_U01_L03"
+    ],
+    "standardIds": [
+      "[4과05-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "물질",
+      "분류",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_17",
+    "subject": "과학",
+    "domain": "물체와 물질",
+    "recommendedSemester": 2,
+    "title": "고체·액체·기체의 상태와 성질 비교",
+    "knowledgeScope": "담는 용기에 따른 모양·부피 변화로 구별되는 고체·액체·기체의 성질과 사례",
+    "skillScope": "세 가지 상태의 성질을 관찰·비교하고 신뢰할 만한 상태 사진 자료를 공유하기",
+    "textbookScope": "과학 3-2 p.24~31",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S2_U01",
+    "sourceUnitTitle": "1. 물체와 물질",
+    "sourceLessonIds": [
+      "SCI_S2_U01_L04",
+      "SCI_S2_U01_L05",
+      "SCI_S2_U01_L06"
+    ],
+    "standardIds": [
+      "[4과05-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_16"
+    ],
+    "themeTags": [
+      "물질",
+      "관찰",
+      "디지털시민성"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_18",
+    "subject": "과학",
+    "domain": "물체와 물질",
+    "recommendedSemester": 2,
+    "title": "물질의 성질을 이용한 물체 설계",
+    "knowledgeScope": "물체의 쓰임새와 그것을 이루는 물질의 성질 사이의 적합성",
+    "skillScope": "여러 물질의 성질을 선택·조합해 쓰임새 있는 물체를 설계하기",
+    "textbookScope": "과학 3-2 p.32~33",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U01",
+    "sourceUnitTitle": "1. 물체와 물질",
+    "sourceLessonIds": [
+      "SCI_S2_U01_L07"
+    ],
+    "standardIds": [
+      "[4과05-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_16",
+      "ATOM_SCI_17"
+    ],
+    "themeTags": [
+      "물질",
+      "설계"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_19",
+    "subject": "과학",
+    "domain": "지구와 바다",
+    "recommendedSemester": 2,
+    "title": "지구의 대기와 육지·바다의 특징 비교",
+    "knowledgeScope": "지구를 둘러싼 대기의 존재와 위성 영상·지구본으로 본 육지·바다의 면적 및 특징",
+    "skillScope": "지구본·위성 영상 자료로 육지와 바다의 넓이와 표면 특징을 조사·비교하기",
+    "textbookScope": "과학 3-2 p.42~47",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U02",
+    "sourceUnitTitle": "2. 지구와 바다",
+    "sourceLessonIds": [
+      "SCI_S2_U02_L02",
+      "SCI_S2_U02_L03",
+      "SCI_S2_U02_L04"
+    ],
+    "standardIds": [
+      "[4과06-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_17"
+    ],
+    "themeTags": [
+      "지구·바다",
+      "관찰",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_20",
+    "subject": "과학",
+    "domain": "지구와 바다",
+    "recommendedSemester": 2,
+    "title": "바닷물과 육지의 물 비교 및 바닷가 지형·밀물썰물",
+    "knowledgeScope": "증발 실험으로 확인한 바닷물의 성질, 바닷가 지형의 다양성, 밀물과 썰물의 변화",
+    "skillScope": "가열 실험으로 물을 비교하고 VR 영상·자료로 바닷가 지형과 조석을 조사하기",
+    "textbookScope": "과학 3-2 p.48~53",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U02",
+    "sourceUnitTitle": "2. 지구와 바다",
+    "sourceLessonIds": [
+      "SCI_S2_U02_L05",
+      "SCI_S2_U02_L06"
+    ],
+    "standardIds": [
+      "[4과06-02]",
+      "[4과06-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_19"
+    ],
+    "themeTags": [
+      "지구·바다",
+      "실험",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_21",
+    "subject": "과학",
+    "domain": "지구와 바다",
+    "recommendedSemester": 2,
+    "title": "갯벌의 가치 조사와 보전 홍보 자료 제작",
+    "knowledgeScope": "우리나라 갯벌의 생태적 가치, 특징, 보전의 필요성과 관리 방법",
+    "skillScope": "갯벌 조사 보고서를 작성하고 근거 기반의 보전 홍보 자료를 제작·공유하기",
+    "textbookScope": "과학 3-2 p.54~57",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U02",
+    "sourceUnitTitle": "2. 지구와 바다",
+    "sourceLessonIds": [
+      "SCI_S2_U02_L07",
+      "SCI_S2_U02_L08"
+    ],
+    "standardIds": [
+      "[4과06-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_20"
+    ],
+    "themeTags": [
+      "지구·바다",
+      "생태·환경",
+      "조사·발표"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_22",
+    "subject": "과학",
+    "domain": "소리의 성질",
+    "recommendedSemester": 2,
+    "title": "소리의 발생과 물체의 떨림",
+    "knowledgeScope": "소리가 나는 물체는 모두 떨린다는 사실과 떨림의 멈춤·소리의 사라짐 관계",
+    "skillScope": "소리굽쇠·고무줄 등의 떨림을 관찰하여 소리의 발생 원리를 설명하기",
+    "textbookScope": "과학 3-2 p.66~67",
+    "coreHours": 1,
+    "sourceUnitId": "SCI_S2_U03",
+    "sourceUnitTitle": "3. 소리의 성질",
+    "sourceLessonIds": [
+      "SCI_S2_U03_L02"
+    ],
+    "standardIds": [
+      "[4과07-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "소리",
+      "관찰"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_23",
+    "subject": "과학",
+    "domain": "소리의 성질",
+    "recommendedSemester": 2,
+    "title": "소리의 세기와 높낮이 구분·조절",
+    "knowledgeScope": "떨림의 크기에 따른 큰·작은 소리와 길이·굵기 등에 따른 높은·낮은 소리의 차이",
+    "skillScope": "악기와 측정기·앱으로 세기와 높낮이를 구분하고 조건에 따라 다르게 소리 내기",
+    "textbookScope": "과학 3-2 p.68~73",
+    "coreHours": 3,
+    "sourceUnitId": "SCI_S2_U03",
+    "sourceUnitTitle": "3. 소리의 성질",
+    "sourceLessonIds": [
+      "SCI_S2_U03_L03",
+      "SCI_S2_U03_L04",
+      "SCI_S2_U03_L05"
+    ],
+    "standardIds": [
+      "[4과07-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_22"
+    ],
+    "themeTags": [
+      "소리",
+      "측정",
+      "실험"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_24",
+    "subject": "과학",
+    "domain": "소리의 성질",
+    "recommendedSemester": 2,
+    "title": "매질에 따른 소리 전달과 소음 줄이기",
+    "knowledgeScope": "기체·액체·고체를 통한 소리 전달 특징과 생활 속 소음의 영향 및 저감 방법",
+    "skillScope": "물질별 소리 전달을 관찰하고 소음 줄이기 실천표를 작성해 실천하기",
+    "textbookScope": "과학 3-2 p.74~81",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S2_U03",
+    "sourceUnitTitle": "3. 소리의 성질",
+    "sourceLessonIds": [
+      "SCI_S2_U03_L06",
+      "SCI_S2_U03_L07"
+    ],
+    "standardIds": [
+      "[4과07-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_17",
+      "ATOM_SCI_22"
+    ],
+    "themeTags": [
+      "소리",
+      "실천",
+      "생태·환경"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_25",
+    "subject": "과학",
+    "domain": "감염병과 건강한 생활",
+    "recommendedSemester": 2,
+    "title": "생활 속 감염병 사례와 위험성 토의",
+    "knowledgeScope": "일상에서 접하는 다양한 감염병의 사례와 감염병 유행이 가져오는 위험성",
+    "skillScope": "감염병 사례를 분류하고 개인·사회적 위험성을 모둠별로 토의하기",
+    "textbookScope": "과학 3-2 p.92~95",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U04",
+    "sourceUnitTitle": "4. 감염병과 건강한 생활",
+    "sourceLessonIds": [
+      "SCI_S2_U04_L02",
+      "SCI_S2_U04_L03"
+    ],
+    "standardIds": [
+      "[4과08-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "건강·안전",
+      "토의"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_26",
+    "subject": "과학",
+    "domain": "감염병과 건강한 생활",
+    "recommendedSemester": 2,
+    "title": "감염 과정과 생활 습관의 연관성",
+    "knowledgeScope": "접촉·비말 등 감염병 전파 경로와 개인 생활 습관·감염병 유행 사이의 인과관계",
+    "skillScope": "형광 로션 실험과 표현 활동으로 생활 습관과 감염병 유행의 관계를 설명하기",
+    "textbookScope": "과학 3-2 p.96~99",
+    "coreHours": 2,
+    "sourceUnitId": "SCI_S2_U04",
+    "sourceUnitTitle": "4. 감염병과 건강한 생활",
+    "sourceLessonIds": [
+      "SCI_S2_U04_L04",
+      "SCI_S2_U04_L05"
+    ],
+    "standardIds": [
+      "[4과08-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_25"
+    ],
+    "themeTags": [
+      "건강·안전",
+      "실험"
+    ]
+  },
+  {
+    "id": "ATOM_SCI_27",
+    "subject": "과학",
+    "domain": "감염병과 건강한 생활",
+    "recommendedSemester": 2,
+    "title": "감염병 예방 수칙 실천과 홍보",
+    "knowledgeScope": "올바른 손 씻기 등 감염병 예방 수칙의 과학적 효과와 공동체 실천 방안",
+    "skillScope": "손 씻기 배지 실험 보고서를 작성하고 예방 수칙 다짐·홍보 노래를 만들어 공유하기",
+    "textbookScope": "과학 3-2 p.100~105",
+    "coreHours": 4,
+    "sourceUnitId": "SCI_S2_U04",
+    "sourceUnitTitle": "4. 감염병과 건강한 생활",
+    "sourceLessonIds": [
+      "SCI_S2_U04_L06",
+      "SCI_S2_U04_L07"
+    ],
+    "standardIds": [
+      "[4과08-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_SCI_26"
+    ],
+    "themeTags": [
+      "건강·안전",
+      "실천",
+      "조사·발표"
+    ]
+  }
+]

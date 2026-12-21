@@ -1,0 +1,893 @@
+[
+  {
+    "id": "ATOM_MATH_01",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "세 자리 수의 덧셈 원리",
+    "knowledgeScope": "받아올림이 없는·한 번·여러 번 있는 세 자리 수의 덧셈 원리와 자릿값",
+    "skillScope": "수 모형과 세로셈으로 계산 과정을 설명하며 정확히 계산하기",
+    "textbookScope": "수학 3-1 p.10~15",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S1_U01",
+    "sourceUnitTitle": "덧셈과 뺄셈",
+    "sourceLessonIds": [
+      "MATH_S1_U01_L02",
+      "MATH_S1_U01_L03",
+      "MATH_S1_U01_L04"
+    ],
+    "standardIds": [
+      "[4수01-03]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_02",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "세 자리 수의 뺄셈 원리",
+    "knowledgeScope": "받아내림이 없는·한 번·여러 번 있는 세 자리 수의 뺄셈 원리와 자릿값",
+    "skillScope": "수 모형과 세로셈으로 받아내림 과정을 설명하며 정확히 계산하기",
+    "textbookScope": "수학 3-1 p.18~23",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S1_U01",
+    "sourceUnitTitle": "덧셈과 뺄셈",
+    "sourceLessonIds": [
+      "MATH_S1_U01_L06",
+      "MATH_S1_U01_L07",
+      "MATH_S1_U01_L08"
+    ],
+    "standardIds": [
+      "[4수01-03]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_03",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "덧셈과 뺄셈의 어림셈",
+    "knowledgeScope": "실생활 상황에서 세 자리 수의 덧셈과 뺄셈 결과를 어림하는 방법",
+    "skillScope": "수를 알맞게 어림하여 덧셈·뺄셈의 결과를 추측하고 판단하기",
+    "textbookScope": "수학 3-1 p.16~17, 24~25",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U01",
+    "sourceUnitTitle": "덧셈과 뺄셈",
+    "sourceLessonIds": [
+      "MATH_S1_U01_L05",
+      "MATH_S1_U01_L09"
+    ],
+    "standardIds": [
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_04",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "선분, 직선, 반직선의 구별",
+    "knowledgeScope": "선분, 직선, 반직선의 뜻과 끝점·뻗어 나가는 성질의 차이",
+    "skillScope": "주어진 선을 보고 선분·직선·반직선으로 구별하고 기호로 읽고 그리기",
+    "textbookScope": "수학 3-1 p.36~39",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L02"
+    ],
+    "standardIds": [
+      "[4수03-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "평면도형",
+      "공간지각"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_05",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "각과 직각의 이해",
+    "knowledgeScope": "한 점에서 그은 두 반직선으로 이루어진 각과 직각의 뜻",
+    "skillScope": "종이접기와 삼각자를 활용하여 각을 찾고 직각을 확인·그리기",
+    "textbookScope": "수학 3-1 p.40~43",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L03",
+      "MATH_S1_U02_L04"
+    ],
+    "standardIds": [
+      "[4수03-02]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_04"
+    ],
+    "themeTags": [
+      "평면도형",
+      "공간지각"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_06",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "직각삼각형의 뜻과 성질",
+    "knowledgeScope": "한 각이 직각인 삼각형(직각삼각형)의 뜻과 변·각의 특징",
+    "skillScope": "삼각자로 직각을 찾아 여러 삼각형에서 직각삼각형을 분류하고 그리기",
+    "textbookScope": "수학 3-1 p.44~45",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L05"
+    ],
+    "standardIds": [
+      "[4수03-09]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_05"
+    ],
+    "themeTags": [
+      "평면도형",
+      "분류"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_07",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "직사각형과 정사각형의 뜻과 성질",
+    "knowledgeScope": "네 각이 모두 직각인 직사각형과 네 변의 길이까지 같은 정사각형의 성질",
+    "skillScope": "직각과 변의 길이를 기준으로 직사각형·정사각형을 구별하고 설명·그리기",
+    "textbookScope": "수학 3-1 p.46~49",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U02",
+    "sourceUnitTitle": "평면도형",
+    "sourceLessonIds": [
+      "MATH_S1_U02_L06",
+      "MATH_S1_U02_L07"
+    ],
+    "standardIds": [
+      "[4수03-10]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_05"
+    ],
+    "themeTags": [
+      "평면도형",
+      "분류"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_08",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "똑같이 나누기와 나눗셈의 의미",
+    "knowledgeScope": "등분제(똑같이 나누기)와 포함제(같은 수씩 묶어 덜어내기)의 나눗셈 의미",
+    "skillScope": "실생활 나누기 상황을 나눗셈식으로 나타내고 몫의 의미 설명하기",
+    "textbookScope": "수학 3-1 p.62~65",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U03",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S1_U03_L02",
+      "MATH_S1_U03_L03"
+    ],
+    "standardIds": [
+      "[4수01-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_02"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_09",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "곱셈과 나눗셈의 관계 및 몫 구하기",
+    "knowledgeScope": "곱셈식 하나와 나눗셈식 두 개 사이의 관계 및 곱셈구구를 이용한 나눗셈",
+    "skillScope": "곱셈과 나눗셈의 관계를 설명하고 곱셈식으로 나눗셈의 몫 구하기",
+    "textbookScope": "수학 3-1 p.66~69",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U03",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S1_U03_L04",
+      "MATH_S1_U03_L05"
+    ],
+    "standardIds": [
+      "[4수01-05]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_08"
+    ],
+    "themeTags": [
+      "수·연산",
+      "규칙·관계"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_10",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "(두 자리 수)×(한 자리 수)의 계산 원리",
+    "knowledgeScope": "(몇십)×(한 자리 수) 및 올림이 없거나 한 번·두 번 있는 (두 자리 수)×(한 자리 수) 원리",
+    "skillScope": "수 모형과 세로셈을 활용해 올림을 처리하며 정확히 곱셈 계산하기",
+    "textbookScope": "수학 3-1 p.80~87",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S1_U04",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S1_U04_L02",
+      "MATH_S1_U04_L03",
+      "MATH_S1_U04_L04",
+      "MATH_S1_U04_L05"
+    ],
+    "standardIds": [
+      "[4수01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_11",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "곱셈의 어림셈 (두 자리 수×한 자리 수)",
+    "knowledgeScope": "실생활 상황에서 (두 자리 수)×(한 자리 수)의 결과를 어림하는 방법",
+    "skillScope": "곱하는 수를 어림하여 곱셈 결과를 추측하고 타당성 판단하기",
+    "textbookScope": "수학 3-1 p.88~89",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S1_U04",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S1_U04_L06"
+    ],
+    "standardIds": [
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_12",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "길이 단위(mm, km)의 이해와 어림·측정",
+    "knowledgeScope": "1 cm=10 mm, 1 km=1000 m의 단위 관계와 복합·단일 단위 표현",
+    "skillScope": "mm·km 단위로 길이와 거리를 어림·측정하고 단위를 바꾸어 표현하기",
+    "textbookScope": "수학 3-1 p.100~107",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S1_U05",
+    "sourceUnitTitle": "길이와 시간",
+    "sourceLessonIds": [
+      "MATH_S1_U05_L02",
+      "MATH_S1_U05_L03",
+      "MATH_S1_U05_L04"
+    ],
+    "standardIds": [
+      "[4수03-15]",
+      "[4수03-16]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "단위환산",
+      "어림"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_13",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "초 단위 시각 읽기",
+    "knowledgeScope": "1분=60초의 단위 관계와 초바늘이 포함된 아날로그·디지털 시각 표현",
+    "skillScope": "시계에서 시·분·초 단위까지 시각을 정확히 읽고 쓰기",
+    "textbookScope": "수학 3-1 p.108~109",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S1_U05",
+    "sourceUnitTitle": "길이와 시간",
+    "sourceLessonIds": [
+      "MATH_S1_U05_L05"
+    ],
+    "standardIds": [
+      "[4수03-13]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "시간"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_14",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 1,
+    "title": "초 단위까지의 시간의 덧셈과 뺄셈",
+    "knowledgeScope": "60진법(1시간=60분, 1분=60초) 받아올림·받아내림이 있는 시간 계산 원리",
+    "skillScope": "실생활 문제에서 시·분·초 자리를 맞추어 시간의 덧셈과 뺄셈 수행하기",
+    "textbookScope": "수학 3-1 p.110~113",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U05",
+    "sourceUnitTitle": "길이와 시간",
+    "sourceLessonIds": [
+      "MATH_S1_U05_L06",
+      "MATH_S1_U05_L07"
+    ],
+    "standardIds": [
+      "[4수03-14]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_13"
+    ],
+    "themeTags": [
+      "측정",
+      "시간",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_15",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "등분할과 분수·단위분수의 뜻",
+    "knowledgeScope": "전체를 똑같이 나눈 것 중의 부분으로서 분수, 분모·분자, 단위분수의 개념",
+    "skillScope": "전체를 등분할하여 분수로 나타내고 읽고 쓰기",
+    "textbookScope": "수학 3-1 p.124~129",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S1_U06",
+    "sourceUnitTitle": "분수와 소수",
+    "sourceLessonIds": [
+      "MATH_S1_U06_L02",
+      "MATH_S1_U06_L03",
+      "MATH_S1_U06_L04"
+    ],
+    "standardIds": [
+      "[4수01-09]",
+      "[4수01-10]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_08"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_16",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "단위분수와 분모가 같은 분수의 크기 비교",
+    "knowledgeScope": "단위분수의 크기 관계와 분모가 같은 분수에서 분자의 크기에 따른 비교 원리",
+    "skillScope": "수직선·그림을 활용해 단위분수 및 분모가 같은 분수의 크기를 비교·설명하기",
+    "textbookScope": "수학 3-1 p.130~133",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S1_U06",
+    "sourceUnitTitle": "분수와 소수",
+    "sourceLessonIds": [
+      "MATH_S1_U06_L05",
+      "MATH_S1_U06_L06"
+    ],
+    "standardIds": [
+      "[4수01-10]",
+      "[4수01-11]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_15"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_17",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 1,
+    "title": "소수 한 자리 수의 이해와 크기 비교",
+    "knowledgeScope": "분모가 10인 진분수·mm 단위와 연결한 소수 한 자리 수의 뜻과 크기 관계",
+    "skillScope": "소수 한 자리 수를 읽고 쓰며 길이 변환 및 소수의 크기를 비교·설명하기",
+    "textbookScope": "수학 3-1 p.134~141",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S1_U06",
+    "sourceUnitTitle": "분수와 소수",
+    "sourceLessonIds": [
+      "MATH_S1_U06_L07",
+      "MATH_S1_U06_L08",
+      "MATH_S1_U06_L09"
+    ],
+    "standardIds": [
+      "[4수01-12]",
+      "[4수01-14]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_12",
+      "ATOM_MATH_15"
+    ],
+    "themeTags": [
+      "수·연산",
+      "소수",
+      "단위환산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_18",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(세 자리 수)×(한 자리 수)의 계산 원리",
+    "knowledgeScope": "올림이 없거나 한 번·여러 번 있는 (세 자리 수)×(한 자리 수)의 자릿값별 계산 원리",
+    "skillScope": "세로셈과 수 카드를 활용해 받아올림이 있는 세 자리 수 곱셈을 계산하기",
+    "textbookScope": "수학 3-2 p.10~15",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U01",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S2_U01_L02",
+      "MATH_S2_U01_L03",
+      "MATH_S2_U01_L04"
+    ],
+    "standardIds": [
+      "[4수01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_19",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(두 자리 수)×(두 자리 수)와 부분곱",
+    "knowledgeScope": "(몇십)×(몇십), (한 자리 수)×(두 자리 수), 올림이 있는 (두 자리 수)×(두 자리 수) 원리",
+    "skillScope": "부분곱을 구하고 자릿값을 맞추어 더해 두 자리 수 곱셈을 정확히 계산하기",
+    "textbookScope": "수학 3-2 p.16~23",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S2_U01",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S2_U01_L05",
+      "MATH_S2_U01_L06",
+      "MATH_S2_U01_L07",
+      "MATH_S2_U01_L08"
+    ],
+    "standardIds": [
+      "[4수01-04]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_20",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "세 자리·두 자리 수 곱셈의 어림셈",
+    "knowledgeScope": "실생활 문제에서 큰 수의 곱셈 결과를 어림하는 전략",
+    "skillScope": "상황에 알맞게 수를 어림하여 곱셈 결과를 예측하고 설명하기",
+    "textbookScope": "수학 3-2 p.24~25",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U01",
+    "sourceUnitTitle": "곱셈",
+    "sourceLessonIds": [
+      "MATH_S2_U01_L09"
+    ],
+    "standardIds": [
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_18",
+      "ATOM_MATH_19"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_21",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(두 자리 수)÷(한 자리 수)의 몫·나머지와 검산",
+    "knowledgeScope": "내림이 없는·있는 (두 자리 수)÷(한 자리 수) 세로셈, 나머지의 의미, 곱셈·덧셈을 이용한 검산",
+    "skillScope": "두 자리 수 나눗셈의 몫과 나머지를 구하고 검산식으로 계산 결과 확인하기",
+    "textbookScope": "수학 3-2 p.36~47",
+    "coreHours": 6,
+    "sourceUnitId": "MATH_S2_U02",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S2_U02_L02",
+      "MATH_S2_U02_L03",
+      "MATH_S2_U02_L04",
+      "MATH_S2_U02_L05",
+      "MATH_S2_U02_L06",
+      "MATH_S2_U02_L07"
+    ],
+    "standardIds": [
+      "[4수01-06]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_09",
+      "ATOM_MATH_10"
+    ],
+    "themeTags": [
+      "수·연산",
+      "검산",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_22",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "(세 자리 수)÷(한 자리 수)와 나눗셈 어림셈",
+    "knowledgeScope": "나머지가 없거나 있는 (세 자리 수)÷(한 자리 수) 세로셈 및 나눗셈 어림 전략",
+    "skillScope": "세 자리 수 나눗셈을 계산하고 실생활에서 몫을 어림하여 판단하기",
+    "textbookScope": "수학 3-2 p.48~53",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U02",
+    "sourceUnitTitle": "나눗셈",
+    "sourceLessonIds": [
+      "MATH_S2_U02_L08",
+      "MATH_S2_U02_L09",
+      "MATH_S2_U02_L10"
+    ],
+    "standardIds": [
+      "[4수01-06]",
+      "[4수01-08]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_21"
+    ],
+    "themeTags": [
+      "수·연산",
+      "어림셈",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_23",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "원의 중심, 반지름, 지름과 성질",
+    "knowledgeScope": "원의 중심, 반지름, 지름의 뜻과 지름이 원에서 가장 긴 선분이며 반지름의 2배라는 성질",
+    "skillScope": "원 종이접기와 자를 활용해 중심·반지름·지름을 찾고 성질 설명하기",
+    "textbookScope": "수학 3-2 p.64~69",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U03",
+    "sourceUnitTitle": "원",
+    "sourceLessonIds": [
+      "MATH_S2_U03_L02",
+      "MATH_S2_U03_L03"
+    ],
+    "standardIds": [
+      "[4수03-06]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_04"
+    ],
+    "themeTags": [
+      "평면도형",
+      "공간지각"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_24",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "컴퍼스를 이용한 원 그리기",
+    "knowledgeScope": "반지름·지름과 컴퍼스 벌린 길이의 관계",
+    "skillScope": "컴퍼스와 자를 바르게 다루어 주어진 크기의 원을 정확히 그리기",
+    "textbookScope": "수학 3-2 p.70~71",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U03",
+    "sourceUnitTitle": "원",
+    "sourceLessonIds": [
+      "MATH_S2_U03_L04"
+    ],
+    "standardIds": [
+      "[4수03-07]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_23"
+    ],
+    "themeTags": [
+      "평면도형",
+      "도구활용"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_25",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "이산량과 전체에 대한 분수만큼 알기",
+    "knowledgeScope": "전체 묶음(이산량)과 길이를 똑같이 나누어 부분의 양을 분수로 나타내는 원리",
+    "skillScope": "주어진 전체의 분수만큼이 얼마인지 그림과 나눗셈·곱셈으로 구하기",
+    "textbookScope": "수학 3-2 p.82~89",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S2_U04",
+    "sourceUnitTitle": "분수",
+    "sourceLessonIds": [
+      "MATH_S2_U04_L02",
+      "MATH_S2_U04_L03",
+      "MATH_S2_U04_L04"
+    ],
+    "standardIds": [
+      "[4수01-09]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_08",
+      "ATOM_MATH_15"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_26",
+    "subject": "수학",
+    "domain": "수와 연산",
+    "recommendedSemester": 2,
+    "title": "진분수, 가분수, 대분수와 크기 비교",
+    "knowledgeScope": "진분수·가분수·대분수의 뜻, 가분수와 대분수의 관계 및 분모가 같은 분수 비교",
+    "skillScope": "분수를 종류별로 분류·변환하고 분모가 같은 분수의 크기를 비교·설명하기",
+    "textbookScope": "수학 3-2 p.90~95",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U04",
+    "sourceUnitTitle": "분수",
+    "sourceLessonIds": [
+      "MATH_S2_U04_L05",
+      "MATH_S2_U04_L06",
+      "MATH_S2_U04_L07"
+    ],
+    "standardIds": [
+      "[4수01-10]",
+      "[4수01-11]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_16",
+      "ATOM_MATH_25"
+    ],
+    "themeTags": [
+      "수·연산",
+      "분수",
+      "분류"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_27",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "들이의 단위(L, mL)와 어림·측정",
+    "knowledgeScope": "들이의 비교 방법, 1 L=1000 mL 관계, ‘몇 L 몇 mL’와 ‘몇 mL’ 표현",
+    "skillScope": "눈금 비커로 들이를 어림·측정하고 단위를 알맞게 환산해 나타내기",
+    "textbookScope": "수학 3-2 p.106~111",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L02",
+      "MATH_S2_U05_L03",
+      "MATH_S2_U05_L04"
+    ],
+    "standardIds": [
+      "[4수03-17]",
+      "[4수03-18]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "단위환산",
+      "어림"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_28",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "들이의 덧셈과 뺄셈",
+    "knowledgeScope": "1 L=1000 mL 받아올림·받아내림을 포함한 들이의 단위별 계산 원리",
+    "skillScope": "실생활 상황에서 L와 mL 단위를 맞추어 들이의 덧셈과 뺄셈 계산하기",
+    "textbookScope": "수학 3-2 p.112~113",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L05"
+    ],
+    "standardIds": [
+      "[4수03-19]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_27"
+    ],
+    "themeTags": [
+      "측정",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_29",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "무게의 단위(g, kg, t)와 어림·측정",
+    "knowledgeScope": "무게 비교 방법, 1 kg=1000 g 및 1 t=1000 kg 관계, ‘몇 kg 몇 g’과 ‘몇 g’ 표현",
+    "skillScope": "저울로 무게를 어림·측정하고 g·kg·t 단위를 상황에 맞게 환산해 나타내기",
+    "textbookScope": "수학 3-2 p.114~121",
+    "coreHours": 4,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L06",
+      "MATH_S2_U05_L07",
+      "MATH_S2_U05_L08"
+    ],
+    "standardIds": [
+      "[4수03-20]",
+      "[4수03-21]",
+      "[4수03-22]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "측정",
+      "단위환산",
+      "어림"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_30",
+    "subject": "수학",
+    "domain": "도형과 측정",
+    "recommendedSemester": 2,
+    "title": "무게의 덧셈과 뺄셈",
+    "knowledgeScope": "1 kg=1000 g 받아올림·받아내림을 포함한 무게의 단위별 계산 원리",
+    "skillScope": "실생활 상황에서 kg과 g 단위를 맞추어 무게의 덧셈과 뺄셈 계산하기",
+    "textbookScope": "수학 3-2 p.122~123",
+    "coreHours": 1,
+    "sourceUnitId": "MATH_S2_U05",
+    "sourceUnitTitle": "들이와 무게",
+    "sourceLessonIds": [
+      "MATH_S2_U05_L09"
+    ],
+    "standardIds": [
+      "[4수03-23]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_29"
+    ],
+    "themeTags": [
+      "측정",
+      "생활계산"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_31",
+    "subject": "수학",
+    "domain": "자료와 가능성",
+    "recommendedSemester": 2,
+    "title": "그림그래프의 이해와 그리기·해석",
+    "knowledgeScope": "크기별 그림 범례(10·1, 100·10 등)로 수량을 나타내는 그림그래프의 구조와 해석 원리",
+    "skillScope": "자료를 그림그래프로 나타내고 범례를 환산해 특징과 사실을 해석하기",
+    "textbookScope": "수학 3-2 p.134~141",
+    "coreHours": 3,
+    "sourceUnitId": "MATH_S2_U06",
+    "sourceUnitTitle": "그림그래프",
+    "sourceLessonIds": [
+      "MATH_S2_U06_L02",
+      "MATH_S2_U06_L03",
+      "MATH_S2_U06_L04"
+    ],
+    "standardIds": [
+      "[4수04-01]"
+    ],
+    "prerequisiteAtomIds": [],
+    "themeTags": [
+      "자료·통계",
+      "시각화"
+    ]
+  },
+  {
+    "id": "ATOM_MATH_32",
+    "subject": "수학",
+    "domain": "자료와 가능성",
+    "recommendedSemester": 2,
+    "title": "자료 수집·표 정리 및 그림그래프 표현",
+    "knowledgeScope": "탐구 질문 설정부터 자료 수집, 표 정리, 그림그래프 시각화까지의 통계 탐구 절차",
+    "skillScope": "실생활 주제의 자료를 조사·분류해 표와 그림그래프로 완성하고 결과 발표하기",
+    "textbookScope": "수학 3-2 p.142~145",
+    "coreHours": 2,
+    "sourceUnitId": "MATH_S2_U06",
+    "sourceUnitTitle": "그림그래프",
+    "sourceLessonIds": [
+      "MATH_S2_U06_L05"
+    ],
+    "standardIds": [
+      "[4수04-01]"
+    ],
+    "prerequisiteAtomIds": [
+      "ATOM_MATH_31"
+    ],
+    "themeTags": [
+      "자료·통계",
+      "조사·발표"
+    ]
+  }
+]

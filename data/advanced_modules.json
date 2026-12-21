@@ -1,0 +1,391 @@
+[
+  {
+    "id": "ADV_T01",
+    "semester": 1,
+    "plannedWeekStart": 1,
+    "plannedWeekEnd": 4,
+    "title": "나를 발견하고 안전하게 소통하는 우리 반",
+    "drivingQuestion": "나는 어떤 강점과 감정을 지니고 있으며, 오프라인·디지털 공간에서 서로를 배려하며 안전하게 소통하려면 어떤 약속이 필요할까?",
+    "atomIds": [
+      "ATOM_MOR_01",
+      "ATOM_MOR_02",
+      "ATOM_MOR_03",
+      "ATOM_MOR_04",
+      "ATOM_MOR_05",
+      "ATOM_MOR_06",
+      "ATOM_KOR_01",
+      "ATOM_KOR_02",
+      "ATOM_KOR_05",
+      "ATOM_KOR_06",
+      "ATOM_KOR_09",
+      "ATOM_KOR_10",
+      "ATOM_SCI_01",
+      "ATOM_SCI_02",
+      "ATOM_MATH_01",
+      "ATOM_MATH_02",
+      "ATOM_MATH_03",
+      "ATOM_SOC_01",
+      "ATOM_SOC_02",
+      "ATOM_SOC_03",
+      "ATOM_SOC_04",
+      "ATOM_MUS_01",
+      "ATOM_MUS_02",
+      "ATOM_MUS_04",
+      "ATOM_MUS_06"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T01_01",
+        "kind": "INTRO",
+        "title": "우리 반 디지털·안전 약속 워크숍",
+        "hours": 1,
+        "note": "국어 매체 예절과 과학 안전 수칙을 합쳐 학급 헌장 작성"
+      },
+      {
+        "id": "ACT_T01_02",
+        "kind": "PRESENTATION",
+        "title": "나·우리 동네 소개 책·지도 전시",
+        "hours": 1,
+        "note": "독서 소개 카드와 살기 좋은 장소 제안 발표"
+      }
+    ],
+    "color": "#0D9488",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "1학기 시작 주기에 자아·가족·성실·안전·매체 예절과 국어 문장/독서·수학 덧셈뺄셈 기초를 통합해 학습 공동체 기반을 다집니다."
+  },
+  {
+    "id": "ADV_T02",
+    "semester": 1,
+    "plannedWeekStart": 5,
+    "plannedWeekEnd": 8,
+    "title": "힘·도형·움직임으로 설계하는 생활 도구",
+    "drivingQuestion": "힘과 평면도형의 성질, 곱셈·나눗셈 계산을 활용해 우리 생활을 편리하게 돕는 도구를 어떻게 설계하고 생생하게 표현할 수 있을까?",
+    "atomIds": [
+      "ATOM_SCI_03",
+      "ATOM_SCI_04",
+      "ATOM_SCI_05",
+      "ATOM_SCI_06",
+      "ATOM_MATH_04",
+      "ATOM_MATH_05",
+      "ATOM_MATH_06",
+      "ATOM_MATH_07",
+      "ATOM_MATH_08",
+      "ATOM_MATH_09",
+      "ATOM_MATH_10",
+      "ATOM_MATH_11",
+      "ATOM_KOR_03",
+      "ATOM_KOR_04",
+      "ATOM_KOR_07",
+      "ATOM_KOR_08",
+      "ATOM_MUS_03",
+      "ATOM_MUS_05",
+      "ATOM_MUS_07",
+      "ATOM_MUS_08",
+      "ATOM_MUS_09"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T02_01",
+        "kind": "INQUIRY",
+        "title": "지레·도형 원리 적용 생활 도구 설계도",
+        "hours": 2,
+        "note": "직각삼각형·사각형과 지레 원리를 결합한 제작 활동"
+      },
+      {
+        "id": "ACT_T02_02",
+        "kind": "PRESENTATION",
+        "title": "발명품 시연 및 감각적 설명 발표",
+        "hours": 1,
+        "note": "준언어·비언어적 표현으로 작품 소개"
+      }
+    ],
+    "color": "#2563EB",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "과학 힘·무게·지레와 수학 평면도형·곱셈·나눗셈을 묶고, 국어 감각적 표현·문단 쓰기와 음악 리듬·리코더 기초로 표현력을 확장합니다."
+  },
+  {
+    "id": "ADV_T03",
+    "semester": 1,
+    "plannedWeekStart": 9,
+    "plannedWeekEnd": 13,
+    "title": "살아 숨 쉬는 생명과 숲의 한살이",
+    "drivingQuestion": "동식물은 환경에 맞게 어떻게 살아가고 자라며, 우리가 관찰한 생명의 특징을 글과 음악·나눗셈 분수로 어떻게 기록하고 나눌 수 있을까?",
+    "atomIds": [
+      "ATOM_SCI_07",
+      "ATOM_SCI_08",
+      "ATOM_SCI_09",
+      "ATOM_SCI_10",
+      "ATOM_SCI_11",
+      "ATOM_SCI_12",
+      "ATOM_SCI_13",
+      "ATOM_SCI_14",
+      "ATOM_SCI_15",
+      "ATOM_KOR_11",
+      "ATOM_KOR_12",
+      "ATOM_KOR_13",
+      "ATOM_KOR_14",
+      "ATOM_KOR_15",
+      "ATOM_KOR_16",
+      "ATOM_MATH_15",
+      "ATOM_MATH_16",
+      "ATOM_MUS_10"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T03_01",
+        "kind": "INQUIRY",
+        "title": "배추흰나비·강낭콩 한살이 관찰 일지 제작",
+        "hours": 2,
+        "note": "사실과 의견을 구분하며 관찰 기록 간추리기"
+      },
+      {
+        "id": "ACT_T03_02",
+        "kind": "PRESENTATION",
+        "title": "자연 모방 생활용품·숲 생태 전시회",
+        "hours": 1,
+        "note": "식물·동물의 특징을 활용한 아이디어 공유"
+      }
+    ],
+    "color": "#059669",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "과학 동물·식물·한살이 탐구 전체와 국어 요약·인물 추론·편지·사실과 의견·쓰기 계획, 수학 분수 기초, 음악 감상·형식을 결합합니다."
+  },
+  {
+    "id": "ADV_T04",
+    "semester": 1,
+    "plannedWeekStart": 14,
+    "plannedWeekEnd": 17,
+    "title": "시간과 거리를 재며 기록하는 우리 고장 시흥",
+    "drivingQuestion": "과거에서 오늘날까지 이어진 시흥의 변화 모습을 길이·시간·소수와 역사 자료로 측정하고 기록해 안내 자료로 만들 수 있을까?",
+    "atomIds": [
+      "ATOM_MATH_12",
+      "ATOM_MATH_13",
+      "ATOM_MATH_14",
+      "ATOM_MATH_17",
+      "ATOM_SOC_05",
+      "ATOM_SOC_06",
+      "ATOM_SOC_07",
+      "ATOM_SOC_08",
+      "ATOM_SOC_09",
+      "ATOM_SOC_10",
+      "ATOM_KOR_17",
+      "ATOM_KOR_18",
+      "ATOM_KOR_19",
+      "ATOM_MUS_11"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T04_01",
+        "kind": "INQUIRY",
+        "title": "시흥 옛·오늘 거리 지도 및 가족 연표 탐방",
+        "hours": 2,
+        "note": "km·초 측정과 역사 증언·사진 조사 통합"
+      },
+      {
+        "id": "ACT_T04_02",
+        "kind": "PRESENTATION",
+        "title": "우리 고장 변화 기록물 발표회",
+        "hours": 1,
+        "note": "지역 변화 보고서·영상 상영"
+      }
+    ],
+    "color": "#D97706",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "사회 시간·지역사·시흥 변화 조사와 수학 길이(mm·km)·초/시간·소수를 통합해 실제 고장 탐방·연표·조사 보고서로 연결합니다."
+  },
+  {
+    "id": "ADV_T05",
+    "semester": 2,
+    "plannedWeekStart": 18,
+    "plannedWeekEnd": 21,
+    "title": "AI 시대, 진짜 정보를 가려내는 디지털 탐정",
+    "drivingQuestion": "인공지능과 통신수단이 바꾼 사회 속에서 믿을 만한 정보를 판별하고, 존중과 윤리를 지키며 소통하려면 어떻게 해야 할까?",
+    "atomIds": [
+      "ATOM_MOR_07",
+      "ATOM_MOR_08",
+      "ATOM_SOC_11",
+      "ATOM_SOC_12",
+      "ATOM_SOC_21",
+      "ATOM_SOC_22",
+      "ATOM_SOC_23",
+      "ATOM_KOR_20",
+      "ATOM_KOR_21",
+      "ATOM_KOR_22",
+      "ATOM_KOR_24",
+      "ATOM_KOR_25",
+      "ATOM_KOR_26",
+      "ATOM_KOR_27",
+      "ATOM_MATH_18",
+      "ATOM_MATH_19",
+      "ATOM_MATH_20",
+      "ATOM_MATH_21",
+      "ATOM_MATH_22",
+      "ATOM_SCI_16",
+      "ATOM_SCI_17",
+      "ATOM_SCI_18"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T05_01",
+        "kind": "INTRO",
+        "title": "AI 가짜 뉴스 판별 미션",
+        "hours": 1,
+        "note": "출처 확인·신뢰성 기준 적용 토의"
+      },
+      {
+        "id": "ACT_T05_02",
+        "kind": "PRESENTATION",
+        "title": "신뢰 정보 4컷 카드 뉴스·물질 탐구 발표",
+        "hours": 1,
+        "note": "초상권·개인 정보 보호 점검 포함"
+      }
+    ],
+    "color": "#0284C7",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "도덕 AI 윤리, 사회 저출산·지능정보화·통신 변화, 국어 출처 신뢰성·초상권·높임·대화 예절, 수학 곱셈·나눗셈 확장과 과학 물질 성질을 배치합니다."
+  },
+  {
+    "id": "ADV_T06",
+    "semester": 2,
+    "plannedWeekStart": 22,
+    "plannedWeekEnd": 25,
+    "title": "둥근 지구와 다채로운 세계 문화 축제",
+    "drivingQuestion": "둥근 지구 위의 바다·갯벌과 다양한 세계·전통 문화를 존중하며, 원의 성질과 분수·음악·어휘로 축제를 어떻게 기획할 수 있을까?",
+    "atomIds": [
+      "ATOM_SOC_13",
+      "ATOM_SOC_14",
+      "ATOM_SOC_15",
+      "ATOM_SOC_16",
+      "ATOM_SOC_17",
+      "ATOM_SCI_19",
+      "ATOM_SCI_20",
+      "ATOM_SCI_21",
+      "ATOM_MATH_23",
+      "ATOM_MATH_24",
+      "ATOM_MATH_25",
+      "ATOM_MATH_26",
+      "ATOM_KOR_28",
+      "ATOM_KOR_29",
+      "ATOM_MUS_12",
+      "ATOM_MUS_13",
+      "ATOM_MUS_14",
+      "ATOM_MUS_17"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T06_01",
+        "kind": "INQUIRY",
+        "title": "시흥 갯벌·세계 세시 풍속 비교 전시 준비",
+        "hours": 2,
+        "note": "국어사전 어휘 탐구와 컴퍼스 엠블럼 제작"
+      },
+      {
+        "id": "ACT_T06_02",
+        "kind": "PRESENTATION",
+        "title": "우리 반 세계 문화·갯벌 보전 미니 축제",
+        "hours": 1,
+        "note": "세계 민요·리코더 합주 공연 포함"
+      }
+    ],
+    "color": "#4F46E5",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "사회 세계화·문화 다양성·세시 풍속과 과학 지구·바다·갯벌, 수학 원·진/가/대분수, 음악 세계 민요·풍물·향발무·리코더 오른손을 통합합니다."
+  },
+  {
+    "id": "ADV_T07",
+    "semester": 2,
+    "plannedWeekStart": 26,
+    "plannedWeekEnd": 30,
+    "title": "소리의 과학과 건강한 우리 반 음악회",
+    "drivingQuestion": "소리의 성질과 감염병 예방 수칙, 교통 변화 문제를 탐구해 모두의 건강과 안전을 지키는 음악회와 이야기를 어떻게 만들 수 있을까?",
+    "atomIds": [
+      "ATOM_SCI_22",
+      "ATOM_SCI_23",
+      "ATOM_SCI_24",
+      "ATOM_SCI_25",
+      "ATOM_SCI_26",
+      "ATOM_SCI_27",
+      "ATOM_SOC_18",
+      "ATOM_SOC_19",
+      "ATOM_SOC_20",
+      "ATOM_KOR_30",
+      "ATOM_KOR_31",
+      "ATOM_MUS_15",
+      "ATOM_MUS_16",
+      "ATOM_MUS_18",
+      "ATOM_MUS_19",
+      "ATOM_MUS_20"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T07_01",
+        "kind": "INQUIRY",
+        "title": "30초 손 씻기 홍보 노래·그림 악보 창작",
+        "hours": 2,
+        "note": "소리의 세기·높낮이와 리듬 음절 적용"
+      },
+      {
+        "id": "ACT_T07_02",
+        "kind": "PRESENTATION",
+        "title": "건강·안전 우리 반 어울림 음악회",
+        "hours": 2,
+        "note": "리코더·타악기·장구 합주 및 이야기 낭독"
+      }
+    ],
+    "color": "#0F766E",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "과학 소리·감염병과 음악 그림 악보·악곡 형식·합주·장단, 사회 교통 변화와 국어 이야기 감상·창작을 유기적으로 연결합니다."
+  },
+  {
+    "id": "ADV_T08",
+    "semester": 2,
+    "plannedWeekStart": 31,
+    "plannedWeekEnd": 34,
+    "title": "데이터로 지키는 물·생태 지속가능 캠페인",
+    "drivingQuestion": "물·무게·자원 사용량을 직접 재어 그림그래프로 분석하고, 공감·공정·생명 존중의 가치를 담은 보고서로 공동체 실천을 이끌 수 있을까?",
+    "atomIds": [
+      "ATOM_MATH_27",
+      "ATOM_MATH_28",
+      "ATOM_MATH_29",
+      "ATOM_MATH_30",
+      "ATOM_MATH_31",
+      "ATOM_MATH_32",
+      "ATOM_MOR_09",
+      "ATOM_MOR_10",
+      "ATOM_MOR_11",
+      "ATOM_MOR_12",
+      "ATOM_MOR_13",
+      "ATOM_MOR_14",
+      "ATOM_MOR_15",
+      "ATOM_MOR_16",
+      "ATOM_KOR_23"
+    ],
+    "customActivities": [
+      {
+        "id": "ACT_T08_01",
+        "kind": "INQUIRY",
+        "title": "우리 반 물·플라스틱 사용량 실측 프로젝트",
+        "hours": 2,
+        "note": "들이·무게 측정 후 그림그래프로 시각화"
+      },
+      {
+        "id": "ACT_T08_02",
+        "kind": "PRESENTATION",
+        "title": "지속가능 생태 공생 캠페인·보고서 공유회",
+        "hours": 2,
+        "note": "전 학년 실천 제안서 배포"
+      }
+    ],
+    "color": "#B45309",
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "memo": "수학 들이·무게·그림그래프 데이터 분석, 도덕 공감·공정·생명 존중·생태 공생 전체, 국어 순서·방법 보고 글쓰기를 한 해의 피날레 캠페인으로 엮습니다."
+  }
+]

@@ -30,6 +30,8 @@ const SHEET_NAMES = {
   STANDARDS: '06_성취기준_달성현황',
   CONCEPTS: '07_핵심개념_사전',
   SOURCES: '08_교과서_원문링크',
+  CONTENT_ATOMS: '09_해체_내용원자',
+  ADVANCED_MODULES: '10_고급_주제모듈',
 };
 
 const SHEET_HEADERS = {
@@ -41,6 +43,8 @@ const SHEET_HEADERS = {
   '06_성취기준_달성현황': ['성취기준ID', '교과', '영역', '구분', '달성상태', '연결단원수', '연결단원JSON', '성취기준내용', '핵심아이디어', '지식이해', '과정기능', '가치태도', '원문URL'],
   '07_핵심개념_사전': ['개념ID', '개념명', '영역', '설명'],
   '08_교과서_원문링크': ['구분', '교과', '학기', '제목_파일명', '상세정보', '드라이브ID', '드라이브URL', '용량Bytes'],
+  '09_해체_내용원자': ['원자ID', '교과', '영역', '권장학기', '교수내용명', '핵심지식범위', '핵심기능범위', '교과서쪽수범위', '순수시수', '원단원ID', '원단원명', '원차시JSON', '성취기준JSON', '선수원자JSON', '주제태그JSON', '배당주제ID'],
+  '10_고급_주제모듈': ['주제ID', '학기', '시작주', '종료주', '대주제명', '핵심질문', '배당원자JSON', '추가활동JSON', '총편성시수', '색상', '전용폴더ID', '전용폴더URL', '설계메모'],
 };
 
 const SHEET_HEADER_COLORS = {
@@ -52,6 +56,8 @@ const SHEET_HEADER_COLORS = {
   '06_성취기준_달성현황': '#047857',
   '07_핵심개념_사전': '#4338CA',
   '08_교과서_원문링크': '#334155',
+  '09_해체_내용원자': '#0F766E',
+  '10_고급_주제모듈': '#0369A1',
 };
 
 // === 스프레드시트 커스텀 메뉴 ===
@@ -378,6 +384,8 @@ function loadAllData_() {
   const stdRows = readSheetObjects_(ss, SHEET_NAMES.STANDARDS);
   const conceptRows = readSheetObjects_(ss, SHEET_NAMES.CONCEPTS);
   const sourceRows = readSheetObjects_(ss, SHEET_NAMES.SOURCES);
+  const atomRows = readSheetObjects_(ss, SHEET_NAMES.CONTENT_ATOMS);
+  const advModuleRows = readSheetObjects_(ss, SHEET_NAMES.ADVANCED_MODULES);
 
   // Group lessons by unitId
   const lessonsByUnit = {};
@@ -540,6 +548,43 @@ function loadAllData_() {
 
   const sources = buildSourcesFromRows_(ss, sourceRows);
 
+  const content_atoms = atomRows.map(function (r) {
+    return {
+      id: String(r['원자ID'] || '').trim(),
+      subject: String(r['교과'] || ''),
+      domain: String(r['영역'] || ''),
+      recommendedSemester: toNumberOrNull_(r['권장학기']) || 1,
+      title: String(r['교수내용명'] || ''),
+      knowledgeScope: String(r['핵심지식범위'] || ''),
+      skillScope: String(r['핵심기능범위'] || ''),
+      textbookScope: String(r['교과서쪽수범위'] || ''),
+      coreHours: toNumberOrNull_(r['순수시수']) || 1,
+      sourceUnitId: String(r['원단원ID'] || '').trim(),
+      sourceUnitTitle: String(r['원단원명'] || ''),
+      sourceLessonIds: parseJsonSafe_(r['원차시JSON'], []),
+      standardIds: parseJsonSafe_(r['성취기준JSON'], []),
+      prerequisiteAtomIds: parseJsonSafe_(r['선수원자JSON'], []),
+      themeTags: parseJsonSafe_(r['주제태그JSON'], []),
+    };
+  });
+
+  const advanced_modules = advModuleRows.map(function (r) {
+    return {
+      id: String(r['주제ID'] || '').trim(),
+      semester: toNumberOrNull_(r['학기']) || 1,
+      plannedWeekStart: toNumberOrNull_(r['시작주']) || 1,
+      plannedWeekEnd: toNumberOrNull_(r['종료주']) || 1,
+      title: String(r['대주제명'] || ''),
+      drivingQuestion: String(r['핵심질문'] || ''),
+      atomIds: parseJsonSafe_(r['배당원자JSON'], []),
+      customActivities: parseJsonSafe_(r['추가활동JSON'], []),
+      color: String(r['색상'] || '#0D9488'),
+      driveFolderId: String(r['전용폴더ID'] || '') || null,
+      driveFolderUrl: String(r['전용폴더URL'] || '') || null,
+      memo: String(r['설계메모'] || ''),
+    };
+  });
+
   return {
     updatedAt: new Date().toISOString(),
     spreadsheetId: ss.getId(),
@@ -563,6 +608,8 @@ function loadAllData_() {
       standards: standards.length,
       concepts: concepts.length,
       sources: sourceLinks.length,
+      content_atoms: content_atoms.length,
+      advanced_modules: advanced_modules.length,
     },
     units: units,
     themes: themes,
@@ -572,6 +619,8 @@ function loadAllData_() {
     concepts: concepts,
     sourceLinks: sourceLinks,
     sources: sources,
+    content_atoms: content_atoms,
+    advanced_modules: advanced_modules,
   };
 }
 
@@ -593,6 +642,8 @@ function saveAllData_(payload) {
   const edges = Array.isArray(payload.edges) ? payload.edges : null;
   const concepts = Array.isArray(payload.concepts) ? payload.concepts : null;
   const standards = Array.isArray(payload.standards) ? payload.standards : null;
+  const contentAtoms = Array.isArray(payload.content_atoms) ? payload.content_atoms : null;
+  const advModules = Array.isArray(payload.advanced_modules) ? payload.advanced_modules : null;
   const unitMap = units ? {} : readUnitHoursFallback_(ss);
   const updatedCounts = {};
 
@@ -806,12 +857,101 @@ function saveAllData_(payload) {
     updatedCounts.standards = stdRows.length;
   }
 
+  const assignedModuleByAtom = {};
+  if (advModules) {
+    advModules.forEach(function (m) {
+      (m.atomIds || []).forEach(function (aid) {
+        if (!assignedModuleByAtom[aid]) assignedModuleByAtom[aid] = m.id;
+      });
+    });
+  } else if (contentAtoms) {
+    readSheetObjects_(ss, SHEET_NAMES.ADVANCED_MODULES).forEach(function (r) {
+      const mid = String(r['주제ID'] || '').trim();
+      parseJsonSafe_(r['배당원자JSON'], []).forEach(function (aid) {
+        if (!assignedModuleByAtom[aid]) assignedModuleByAtom[aid] = mid;
+      });
+    });
+  }
+
+  if (contentAtoms) {
+    const atomRowsOut = contentAtoms.map(function (a) {
+      return [
+        a.id,
+        a.subject || '',
+        a.domain || '',
+        a.recommendedSemester || 1,
+        a.title || '',
+        a.knowledgeScope || '',
+        a.skillScope || '',
+        a.textbookScope || '',
+        Number(a.coreHours) || 1,
+        a.sourceUnitId || '',
+        a.sourceUnitTitle || '',
+        JSON.stringify(a.sourceLessonIds || []),
+        JSON.stringify(a.standardIds || []),
+        JSON.stringify(a.prerequisiteAtomIds || []),
+        JSON.stringify(a.themeTags || []),
+        assignedModuleByAtom[a.id] || '',
+      ];
+    });
+    writeSheetMatrix_(ss, SHEET_NAMES.CONTENT_ATOMS, atomRowsOut);
+    updatedCounts.content_atoms = atomRowsOut.length;
+  }
+
+  if (advModules) {
+    const atomHoursMap = {};
+    if (contentAtoms) {
+      contentAtoms.forEach(function (a) { atomHoursMap[a.id] = Number(a.coreHours) || 1; });
+    } else {
+      readSheetObjects_(ss, SHEET_NAMES.CONTENT_ATOMS).forEach(function (r) {
+        const aid = String(r['원자ID'] || '').trim();
+        if (aid) atomHoursMap[aid] = toNumberOrNull_(r['순수시수']) || 1;
+      });
+    }
+    const modRowsOut = advModules.map(function (m) {
+      const atomH = (m.atomIds || []).reduce(function (s, aid) { return s + (atomHoursMap[aid] || 0); }, 0);
+      const actH = (m.customActivities || []).reduce(function (s, act) { return s + (Number(act.hours) || 0); }, 0);
+      return [
+        m.id,
+        m.semester || 1,
+        m.plannedWeekStart || 1,
+        m.plannedWeekEnd || 1,
+        m.title || '',
+        m.drivingQuestion || '',
+        JSON.stringify(m.atomIds || []),
+        JSON.stringify(m.customActivities || []),
+        atomH + actH,
+        m.color || '#0D9488',
+        m.driveFolderId || '',
+        m.driveFolderUrl || '',
+        m.memo || '',
+      ];
+    });
+    writeSheetMatrix_(ss, SHEET_NAMES.ADVANCED_MODULES, modRowsOut);
+    updatedCounts.advanced_modules = modRowsOut.length;
+
+    // Also update 배당주제ID column in 09_해체_내용원자 when only advanced_modules saved
+    if (!contentAtoms) {
+      const aSheet = ss.getSheetByName(SHEET_NAMES.CONTENT_ATOMS);
+      if (aSheet && aSheet.getLastRow() >= 2) {
+        const headers = aSheet.getRange(1, 1, 1, aSheet.getLastColumn()).getValues()[0].map(function (h) { return String(h).trim(); });
+        const idCol = headers.indexOf('원자ID') + 1;
+        const modCol = headers.indexOf('배당주제ID') + 1;
+        if (idCol > 0 && modCol > 0) {
+          const ids = aSheet.getRange(2, idCol, aSheet.getLastRow() - 1, 1).getValues();
+          const out = ids.map(function (row) { return [assignedModuleByAtom[String(row[0]).trim()] || '']; });
+          aSheet.getRange(2, modCol, out.length, 1).setValues(out);
+        }
+      }
+    }
+  }
+
   return { ok: true, updatedAt: new Date().toISOString(), updatedCounts: updatedCounts };
 }
 
 function saveSingleFile_(fileName, payload) {
   const key = String(fileName || '').trim().replace(/\.json$/i, '');
-  const allowed = ['units', 'themes', 'recommendations', 'edges', 'concepts', 'standards'];
+  const allowed = ['units', 'themes', 'recommendations', 'edges', 'concepts', 'standards', 'content_atoms', 'advanced_modules'];
   if (allowed.indexOf(key) === -1) {
     return { ok: false, error: 'INVALID_FILE_NAME', fileName: fileName };
   }
@@ -964,24 +1104,30 @@ function doPost(e) {
       const folderId = folderRes.folder.getId();
       const folderUrl = folderRes.folder.getUrl();
 
-      // Update matching row in 03_프로젝트_재구성
+      // Update matching row in 10_고급_주제모듈 or 03_프로젝트_재구성
       const ss = SpreadsheetApp.getActiveSpreadsheet();
-      const sheet = ss.getSheetByName(SHEET_NAMES.THEMES);
       let rowUpdated = false;
-      if (sheet && sheet.getLastRow() >= 2) {
-        const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(function (h) { return String(h).trim(); });
-        const idCol = headers.indexOf('프로젝트ID') + 1;
-        const folderIdCol = headers.indexOf('전용폴더ID') + 1;
-        const folderUrlCol = headers.indexOf('전용폴더URL') + 1;
-        if (idCol > 0 && folderIdCol > 0 && folderUrlCol > 0) {
-          const ids = sheet.getRange(2, idCol, sheet.getLastRow() - 1, 1).getValues();
-          for (let i = 0; i < ids.length; i++) {
-            if (String(ids[i][0]).trim() === themeId) {
-              const targetRow = i + 2;
-              sheet.getRange(targetRow, folderIdCol).setValue(folderId);
-              sheet.getRange(targetRow, folderUrlCol).setValue(folderUrl);
-              rowUpdated = true;
-              break;
+      const targets = [
+        { name: SHEET_NAMES.ADVANCED_MODULES, idHeader: '주제ID' },
+        { name: SHEET_NAMES.THEMES, idHeader: '프로젝트ID' },
+      ];
+      for (let t = 0; t < targets.length && !rowUpdated; t++) {
+        const sheet = ss.getSheetByName(targets[t].name);
+        if (sheet && sheet.getLastRow() >= 2) {
+          const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(function (h) { return String(h).trim(); });
+          const idCol = headers.indexOf(targets[t].idHeader) + 1;
+          const folderIdCol = headers.indexOf('전용폴더ID') + 1;
+          const folderUrlCol = headers.indexOf('전용폴더URL') + 1;
+          if (idCol > 0 && folderIdCol > 0 && folderUrlCol > 0) {
+            const ids = sheet.getRange(2, idCol, sheet.getLastRow() - 1, 1).getValues();
+            for (let i = 0; i < ids.length; i++) {
+              if (String(ids[i][0]).trim() === themeId) {
+                const targetRow = i + 2;
+                sheet.getRange(targetRow, folderIdCol).setValue(folderId);
+                sheet.getRange(targetRow, folderUrlCol).setValue(folderUrl);
+                rowUpdated = true;
+                break;
+              }
             }
           }
         }

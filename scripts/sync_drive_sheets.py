@@ -81,6 +81,18 @@ SHEET_SPECS: list[tuple[str, str, list[str], list[int]]] = [
         ["구분", "교과", "학기", "제목_파일명", "상세정보", "드라이브ID", "드라이브URL", "용량Bytes"],
         [110, 90, 84, 280, 260, 230, 280, 100],
     ),
+    (
+        "09_해체_내용원자",
+        "#0F766E",
+        ["원자ID", "교과", "영역", "권장학기", "교수내용명", "핵심지식범위", "핵심기능범위", "교과서쪽수범위", "순수시수", "원단원ID", "원단원명", "원차시JSON", "성취기준JSON", "선수원자JSON", "주제태그JSON", "배당주제ID"],
+        [124, 68, 120, 72, 230, 300, 280, 150, 72, 120, 190, 200, 180, 180, 180, 110],
+    ),
+    (
+        "10_고급_주제모듈",
+        "#0369A1",
+        ["주제ID", "학기", "시작주", "종료주", "대주제명", "핵심질문", "배당원자JSON", "추가활동JSON", "총편성시수", "색상", "전용폴더ID", "전용폴더URL", "설계메모"],
+        [110, 56, 68, 68, 240, 320, 320, 300, 84, 84, 180, 220, 280],
+    ),
 ]
 
 
@@ -332,6 +344,57 @@ def build_sheet_rows(root: Path) -> dict[str, list[list[Any]]]:
                 0,
             ])
 
+    rows_09: list[list[Any]] = []
+    rows_10: list[list[Any]] = []
+    atoms_path = resolve_repo_root() / "data" / "content_atoms.json"
+    adv_mods_path = resolve_repo_root() / "data" / "advanced_modules.json"
+    content_atoms = load_json(atoms_path) if atoms_path.exists() else []
+    adv_modules = load_json(adv_mods_path) if adv_mods_path.exists() else []
+    assigned_mod_by_atom: dict[str, str] = {}
+    atom_hours_map: dict[str, int] = {}
+    for a in content_atoms:
+        atom_hours_map[a["id"]] = int(a.get("coreHours", 1))
+    for m in adv_modules:
+        for aid in m.get("atomIds", []):
+            assigned_mod_by_atom.setdefault(aid, m["id"])
+    for a in content_atoms:
+        rows_09.append([
+            a.get("id", ""),
+            a.get("subject", ""),
+            a.get("domain", ""),
+            a.get("recommendedSemester", 1),
+            a.get("title", ""),
+            a.get("knowledgeScope", ""),
+            a.get("skillScope", ""),
+            a.get("textbookScope", ""),
+            int(a.get("coreHours", 1)),
+            a.get("sourceUnitId", ""),
+            a.get("sourceUnitTitle", ""),
+            json.dumps(a.get("sourceLessonIds", []), ensure_ascii=False),
+            json.dumps(a.get("standardIds", []), ensure_ascii=False),
+            json.dumps(a.get("prerequisiteAtomIds", []), ensure_ascii=False),
+            json.dumps(a.get("themeTags", []), ensure_ascii=False),
+            assigned_mod_by_atom.get(a.get("id", ""), ""),
+        ])
+    for m in adv_modules:
+        core_h = sum(atom_hours_map.get(aid, 0) for aid in m.get("atomIds", []))
+        act_h = sum(int(act.get("hours", 0)) for act in m.get("customActivities", []))
+        rows_10.append([
+            m.get("id", ""),
+            m.get("semester", 1),
+            m.get("plannedWeekStart", 1),
+            m.get("plannedWeekEnd", 1),
+            m.get("title", ""),
+            m.get("drivingQuestion", ""),
+            json.dumps(m.get("atomIds", []), ensure_ascii=False),
+            json.dumps(m.get("customActivities", []), ensure_ascii=False),
+            core_h + act_h,
+            m.get("color", "#0D9488"),
+            m.get("driveFolderId") or "",
+            m.get("driveFolderUrl") or "",
+            m.get("memo", ""),
+        ])
+
     return {
         "01_단원_연간계획": rows_01,
         "02_차시_세부목록": rows_02,
@@ -341,6 +404,8 @@ def build_sheet_rows(root: Path) -> dict[str, list[list[Any]]]:
         "06_성취기준_달성현황": rows_06,
         "07_핵심개념_사전": rows_07,
         "08_교과서_원문링크": rows_08,
+        "09_해체_내용원자": rows_09,
+        "10_고급_주제모듈": rows_10,
     }
 
 

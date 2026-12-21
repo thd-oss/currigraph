@@ -8,7 +8,18 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.resolve(__dirname, '../data');
-const ALLOWED_FILES = new Set(['standards', 'concepts', 'units', 'edges', 'themes', 'recommendations', 'sources']);
+const ALLOWED_FILES = new Set([
+  'standards',
+  'concepts',
+  'units',
+  'edges',
+  'themes',
+  'recommendations',
+  'content_atoms',
+  'advanced_modules',
+  'advanced_templates',
+  'sources',
+]);
 
 async function readAllDataFiles() {
   const entries = await Promise.all(
@@ -33,6 +44,8 @@ async function readAllDataFiles() {
     `e:${(payload.edges || []).length}`,
     `t:${(payload.themes || []).length}`,
     `r:${(payload.recommendations || []).length}`,
+    `a:${(payload.content_atoms || []).length}`,
+    `m:${(payload.advanced_modules || []).length}`,
     `c:${(payload.concepts || []).length}`,
   ].join('|');
   payload.datasetVersion = crypto.createHash('sha1').update(versionInput).digest('hex').slice(0, 10);
