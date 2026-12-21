@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:21:10+09:00",
+  "updatedAt": "2026-12-22T00:52:25+09:00",
   "driveFolders": {
     "root": {
       "id": "14IMOTXcqFnAUh2CyRn1xrTG2LVgD_rdk",
@@ -15,6 +15,36 @@
       "id": "1I2EMJhI_p654sJmZw7UFOV3H28vxcbD5",
       "name": "02_3학년_교과서_모음",
       "url": "https://drive.google.com/drive/folders/1I2EMJhI_p654sJmZw7UFOV3H28vxcbD5"
+    },
+    "database": {
+      "id": "1Kz-GKiEgbEyCBJ7MQY9eUIo1hRoaKrCm",
+      "name": "03_앱_데이터베이스",
+      "url": "https://drive.google.com/drive/folders/1Kz-GKiEgbEyCBJ7MQY9eUIo1hRoaKrCm"
+    },
+    "spreadsheet": {
+      "id": "1QVD9GRBvHvKpuwAI4ZTS7IZC7uRqTnVy4989QC-c1x0",
+      "name": "CurriGraph_3학년_통합DB",
+      "url": "https://docs.google.com/spreadsheets/d/1QVD9GRBvHvKpuwAI4ZTS7IZC7uRqTnVy4989QC-c1x0/edit"
+    },
+    "outputs": {
+      "id": "1L6tAlETxIN2DXynDWpyYh50knlCppsii",
+      "name": "04_수업_산출물_및_활동지",
+      "url": "https://drive.google.com/drive/folders/1L6tAlETxIN2DXynDWpyYh50knlCppsii"
+    },
+    "outputsSem1": {
+      "id": "1IZo_D1ec49nayZNoZrGWA9Jt6ZoaSuCL",
+      "name": "1학기_프로젝트",
+      "url": "https://drive.google.com/drive/folders/1IZo_D1ec49nayZNoZrGWA9Jt6ZoaSuCL"
+    },
+    "outputsSem2": {
+      "id": "17eBN-ylCO2NHj-P8EXkMAJ1hujnPQa7n",
+      "name": "2학기_프로젝트",
+      "url": "https://drive.google.com/drive/folders/17eBN-ylCO2NHj-P8EXkMAJ1hujnPQa7n"
+    },
+    "outputsTemplates": {
+      "id": "144SM41keDwzzOmfhjgIhd2E_piyksh-T",
+      "name": "공통_양식",
+      "url": "https://drive.google.com/drive/folders/144SM41keDwzzOmfhjgIhd2E_piyksh-T"
     }
   },
   "curriculumDocs": [

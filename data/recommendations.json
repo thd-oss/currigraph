@@ -1,0 +1,343 @@
+[
+  {
+    "id": "REC_S1_01",
+    "semester": 1,
+    "category": "지역화",
+    "title": "우리 고장 시흥 변화·지도 탐구",
+    "drivingQuestion": "시흥의 옛 모습과 지금의 거리를 직접 측정하고 요약해 우리 고장의 변화를 알리는 안내 자료를 만들 수 있을까?",
+    "unitIds": [
+      "KOR_S1_U04",
+      "MATH_S1_U05",
+      "SOC_S1_U02_3"
+    ],
+    "recommendedWeekStart": 10,
+    "recommendedWeekEnd": 17,
+    "expectedSavedHours": 4,
+    "rationale": "국어 '4. 중요한 내용을 찾아요'(요약·메모)를 사회 '우리 지역 사람들의 달라진 생활 모습'(시흥 변화 조사 보고서, p.131)의 선행 도구로 결합하고, 수학 '길이와 시간'(p.120~121 우리 동네 안내 지도)을 최종 안내 자료 제작과 병합해 중복 조사·발표 4차시를 절감합니다.",
+    "keyStandardIds": [
+      "[4국01-01]",
+      "[4국02-02]",
+      "[4수03-13]",
+      "[4수03-14]",
+      "[4사02-03]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_007",
+      "EDGE_THM_002"
+    ],
+    "color": "#0D9488"
+  },
+  {
+    "id": "REC_S1_02",
+    "semester": 1,
+    "category": "역전해소",
+    "title": "안전한 디지털 탐구와 우리 동네",
+    "drivingQuestion": "우리 동네 여러 장소를 디지털 공유 게시판에 소개할 때, 개인 정보와 저작권을 지키며 안전하게 소통하려면 어떤 약속이 필요할까?",
+    "unitIds": [
+      "KOR_S1_M01",
+      "SCI_S1_U00",
+      "SOC_S1_U01_1",
+      "MATH_S1_U02"
+    ],
+    "recommendedWeekStart": 1,
+    "recommendedWeekEnd": 4,
+    "expectedSavedHours": 3,
+    "rationale": "9주차 국어 매체 단원을 1~2주차로 전진 배치해 과학 '안전하게 탐구하기'(p.12 디지털 활동 수칙)와 사회 '우리가 사는 곳의 여러 장소'(p.30 공유 게시판)의 8주 선행 역전을 해소합니다. 수학 '평면도형'(직각·위치)도 4주차 내 연계해 조감도 방향 이해 역전(3주)을 완화하고 안전·예절 다짐 활동을 통합합니다.",
+    "keyStandardIds": [
+      "[4국06-03]",
+      "[4국02-05]",
+      "[4사01-01]",
+      "[4수03-01]",
+      "[4수03-02]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_001",
+      "EDGE_REQ_002",
+      "EDGE_REQ_018",
+      "EDGE_THM_001"
+    ],
+    "color": "#EA580C"
+  },
+  {
+    "id": "REC_S1_03",
+    "semester": 1,
+    "category": "역전해소",
+    "title": "힘과 측정의 알뜰 수평 탐험대",
+    "drivingQuestion": "무게 차이를 정확히 계산하고 어림하여 생활 속 물체의 균형과 힘을 탐구하는 측정 놀이 부스를 운영할 수 있을까?",
+    "unitIds": [
+      "MATH_S1_U01",
+      "SCI_S1_U01"
+    ],
+    "recommendedWeekStart": 1,
+    "recommendedWeekEnd": 5,
+    "expectedSavedHours": 2,
+    "rationale": "과학 '1. 힘과 우리 생활'(실험관찰 p.10~13 전자저울·용수철저울 무게 비교)이 2학기 수학 '들이와 무게'(29주차)보다 27주 앞서 배치된 최장 역전을 완화하기 위해, 수학 '덧셈과 뺄셈'(세 자리 수 차이·어림셈)과 병행 운영하고 g/kg 눈금 읽기 20분 브릿지 활동을 삽입합니다.",
+    "keyStandardIds": [
+      "[4수01-01]",
+      "[4수01-02]",
+      "[4과01-01]",
+      "[4과01-02]",
+      "[4과01-03]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_016",
+      "EDGE_REQ_026"
+    ],
+    "color": "#D97706"
+  },
+  {
+    "id": "REC_S1_04",
+    "semester": 1,
+    "category": "주제융합",
+    "title": "꼬마 생태학자의 한살이 관찰 극장",
+    "drivingQuestion": "배추흰나비와 개구리의 한살이를 기록하고, 동물의 입장이 되어 노래와 편지로 생명의 신비를 들려줄 수 있을까?",
+    "unitIds": [
+      "SCI_S1_U04",
+      "MUS_S1_U01",
+      "KOR_S1_U05"
+    ],
+    "recommendedWeekStart": 13,
+    "recommendedWeekEnd": 17,
+    "expectedSavedHours": 3,
+    "rationale": "과학 '4. 생물의 한살이'(배추흰나비 사육·mm 관찰 일지)와 음악 '1. 귀 기울여 들어요'(p.16~17 올챙이와 개구리 한살이 표현), 국어 '5. 인물에게 마음을 전해요'(편지 쓰기)를 묶어 생명 성장의 감동을 과학 기록·음악 표현·편지 글쓰기로 융합합니다.",
+    "keyStandardIds": [
+      "[4과04-01]",
+      "[4과04-02]",
+      "[4과04-03]",
+      "[4음01-01]",
+      "[4국03-04]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_THM_005"
+    ],
+    "color": "#16A34A"
+  },
+  {
+    "id": "REC_S1_05",
+    "semester": 1,
+    "category": "지역화",
+    "title": "시흥 시간여행 타임캡슐 전시회",
+    "drivingQuestion": "우리 동네의 오래된 물건과 신문 기사, 어른들의 이야기로 과거 시흥을 복원해 교실 타임캡슐 전시회를 열 수 있을까?",
+    "unitIds": [
+      "SOC_S1_U02_1",
+      "SOC_S1_U02_2",
+      "KOR_S1_U03"
+    ],
+    "recommendedWeekStart": 8,
+    "recommendedWeekEnd": 14,
+    "expectedSavedHours": 3,
+    "rationale": "사회 '생활 속에서 만나는 시간의 흐름'(연표 만들기)과 '주변에서 만나는 과거의 모습'(p.98~119 오래된 물건·신문 기사·타임캡슐)에 국어 '3. 짜임새 있는 글, 재미와 감동이 있는 글'(중심·뒷받침 문단 쓰기)을 결합해 전시 설명문 작성과 조사 활동을 통합합니다.",
+    "keyStandardIds": [
+      "[4사02-01]",
+      "[4사02-02]",
+      "[4국02-02]",
+      "[4국03-01]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_011"
+    ],
+    "color": "#0891B2"
+  },
+  {
+    "id": "REC_S1_06",
+    "semester": 1,
+    "category": "주제융합",
+    "title": "인공지능 시대의 사실·의견 판별단",
+    "drivingQuestion": "인공지능 로봇이 건네는 정보에서 사실과 의견을 구분하고, 우리 고장을 살기 좋은 곳으로 만드는 올바른 AI 사용 약속을 세울 수 있을까?",
+    "unitIds": [
+      "MOR_S1_U04",
+      "KOR_S1_U06",
+      "SOC_S1_U01_2"
+    ],
+    "recommendedWeekStart": 13,
+    "recommendedWeekEnd": 17,
+    "expectedSavedHours": 2,
+    "rationale": "도덕 '4. 인공지능 로봇 연구소에 가요!'(AI 윤리·인간과 로봇의 차이)와 국어 '6. 자신 있게 읽고 써요'(사실과 의견 구분·쓰기 계획)를 사회 '우리 생활에 도움을 주는 장소'(살기 좋은 곳 조건 토의)와 엮어 디지털 시민 역량을 1학기 후반에 정립합니다.",
+    "keyStandardIds": [
+      "[4도01-01]",
+      "[4도03-02]",
+      "[4국02-04]",
+      "[4국03-05]",
+      "[4사01-02]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_THM_010"
+    ],
+    "color": "#4F46E5"
+  },
+  {
+    "id": "REC_S2_01",
+    "semester": 2,
+    "category": "역전해소",
+    "title": "디지털 시민과 신뢰 정보 탐색",
+    "drivingQuestion": "인공지능과 온라인 매체가 만든 정보 속에서 믿을 만한 자료를 가려내고 예절 바르게 소통하려면 어떻게 해야 할까?",
+    "unitIds": [
+      "SOC_S2_U01_1",
+      "SCI_S2_U01",
+      "KOR_S2_U02"
+    ],
+    "recommendedWeekStart": 18,
+    "recommendedWeekEnd": 23,
+    "expectedSavedHours": 3,
+    "rationale": "사회 '사회 변화로 달라진 생활 모습'(p.24 AI 거짓 정보·p.31 카드 뉴스), 과학 '1. 물체와 물질'(p.31 출처 신뢰성), 국어 '2. 유창하게 읽고 발표해요'(매체 발표 자료 제작)를 동시 운영해 3~6주 선행 역전을 해소하고 중복 발표 3차시를 절감합니다.",
+    "keyStandardIds": [
+      "[4사03-01]",
+      "[4과05-01]",
+      "[4과05-02]",
+      "[4국01-05]",
+      "[4국06-01]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_003",
+      "EDGE_REQ_009",
+      "EDGE_REQ_010",
+      "EDGE_REQ_013"
+    ],
+    "color": "#2563EB"
+  },
+  {
+    "id": "REC_S2_02",
+    "semester": 2,
+    "category": "주제융합",
+    "title": "생태·물 절약 데이터 캠페인",
+    "drivingQuestion": "물·플라스틱·쓰레기 사용 데이터를 그림그래프로 분석하고 공동체의 실천을 이끄는 환경 캠페인을 제안할 수 있을까?",
+    "unitIds": [
+      "MATH_S2_U05",
+      "MOR_S2_U08",
+      "MATH_S2_U06",
+      "KOR_S2_U06"
+    ],
+    "recommendedWeekStart": 29,
+    "recommendedWeekEnd": 34,
+    "expectedSavedHours": 5,
+    "rationale": "수학 '들이와 무게'(p.130~131 물 사용량 줄이기)와 '그림그래프'(p.150~155 환경 통계 게시판), 도덕 '8. 더 나은 세상을 위한 탐구'(생태 공감), 국어 '6. 감상과 표현의 즐거움'(의견 제시 글쓰기)을 연속 묶어 중복 조사·캠페인 5차시를 절감합니다.",
+    "keyStandardIds": [
+      "[4수03-17]",
+      "[4수03-20]",
+      "[4수04-01]",
+      "[4도04-01]",
+      "[4국03-03]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_025",
+      "EDGE_THM_008"
+    ],
+    "color": "#059669"
+  },
+  {
+    "id": "REC_S2_03",
+    "semester": 2,
+    "category": "주제융합",
+    "title": "건강한 손 씻기·소리 홍보 음악회",
+    "drivingQuestion": "소리의 성질과 노래 개사를 활용해 우리 반의 감염병 예방 실천을 돕는 홍보 공연을 열 수 있을까?",
+    "unitIds": [
+      "SCI_S2_U03",
+      "SCI_S2_U04",
+      "MUS_S2_U04"
+    ],
+    "recommendedWeekStart": 27,
+    "recommendedWeekEnd": 34,
+    "expectedSavedHours": 3,
+    "rationale": "과학 '3. 소리의 성질'(소리 효과·소음 줄이기)과 '4. 감염병과 건강한 생활'(p.104~105 '가을바람' 개사 30초 손 씻기 홍보 노래)을 음악 '4. 내일을 응원해요'(타악기 표현·우리 반 음악회)와 통합해 중복 공연·홍보 3차시를 절감합니다.",
+    "keyStandardIds": [
+      "[4과07-01]",
+      "[4과07-02]",
+      "[4과08-02]",
+      "[4과08-03]",
+      "[4음01-01]",
+      "[4음02-01]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_029",
+      "EDGE_THM_011"
+    ],
+    "color": "#7C3AED"
+  },
+  {
+    "id": "REC_S2_04",
+    "semester": 2,
+    "category": "지역화",
+    "title": "살아 숨 쉬는 시흥 갯벌 보전단",
+    "drivingQuestion": "출처가 분명한 과학 자료로 시흥 갯벌의 가치를 조사해 생명을 지키는 보전 홍보 자료를 만들 수 있을까?",
+    "unitIds": [
+      "SCI_S2_U02",
+      "KOR_S2_U03",
+      "MOR_S2_U07"
+    ],
+    "recommendedWeekStart": 22,
+    "recommendedWeekEnd": 28,
+    "expectedSavedHours": 4,
+    "rationale": "과학 '2. 지구와 바다'(p.48 100mL 비커 바닷물 증발·p.54~57 갯벌 조사 보고서·보전 홍보)의 들이 측정(7주 역전)과 의견 글쓰기(11주 역전) 요구를 해소하기 위해 국어 '3. 정확하게 글을 써요'(출처 확인·설명글) 및 도덕 '7. 생명을 소중히 여기는 우리'(생명 존중 전시회)와 지역화 연계합니다.",
+    "keyStandardIds": [
+      "[4과06-01]",
+      "[4과06-02]",
+      "[4과06-03]",
+      "[4국02-05]",
+      "[4국03-02]",
+      "[4도04-01]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_005",
+      "EDGE_REQ_015",
+      "EDGE_REQ_027"
+    ],
+    "color": "#0284C7"
+  },
+  {
+    "id": "REC_S2_05",
+    "semester": 2,
+    "category": "지역화",
+    "title": "우리 고장 전통 풍습·풍물 한마당",
+    "drivingQuestion": "옛날과 오늘날의 세시 풍속과 경기도 민요·풍물을 직접 체험하고 내 경험과 엮어 친구들과 나눌 수 있을까?",
+    "unitIds": [
+      "SOC_S2_U02_1",
+      "MUS_S2_U03",
+      "KOR_S2_U01"
+    ],
+    "recommendedWeekStart": 21,
+    "recommendedWeekEnd": 26,
+    "expectedSavedHours": 3,
+    "rationale": "사회 '옛날과 오늘날의 풍습'(두레·품앗이·세시 풍속)과 음악 '3. 맘껏 즐겨요'(경기도 민요 '훨훨이'·p.64~65 웃다리풍물 조사 발표)를 국어 '1. 경험과 관련지으며 이해해요'와 묶어 전통문화 체험과 발표 활동을 통합합니다.",
+    "keyStandardIds": [
+      "[4사04-01]",
+      "[4음01-04]",
+      "[4음03-01]",
+      "[4국01-02]",
+      "[4국05-02]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_THM_004"
+    ],
+    "color": "#BE185D"
+  },
+  {
+    "id": "REC_S2_06",
+    "semester": 2,
+    "category": "역전해소",
+    "title": "미래 교통·온라인 소통 시민 약속",
+    "drivingQuestion": "교통·통신의 변화로 생긴 문제를 원인과 결과로 분석하고, 서로 존중하는 미래 시민의 디지털 소통 약속을 제안할 수 있을까?",
+    "unitIds": [
+      "SOC_S2_U02_2",
+      "SOC_S2_U02_3",
+      "KOR_S2_M01",
+      "KOR_S2_U04"
+    ],
+    "recommendedWeekStart": 27,
+    "recommendedWeekEnd": 34,
+    "expectedSavedHours": 3,
+    "rationale": "국어 매체 단원(초상권·개인 정보 보호)과 '4. 서로 존중하며 대화해요'(높임 표현·대화 예절)를 사회 '교통의 변화'(원인·결과·안전) 및 '통신수단의 변화'(p.137~138 스마트폰 올바른 사용 수칙)와 결합해 중복 매체 윤리·약속 만들기 3차시를 절감합니다.",
+    "keyStandardIds": [
+      "[4사04-02]",
+      "[4사04-03]",
+      "[4국06-02]",
+      "[4국06-03]",
+      "[4국01-04]",
+      "[4국04-04]"
+    ],
+    "resolvesEdgeIds": [
+      "EDGE_REQ_004",
+      "EDGE_REQ_014"
+    ],
+    "color": "#9333EA"
+  }
+]

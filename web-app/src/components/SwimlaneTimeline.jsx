@@ -1,8 +1,9 @@
 import React, { useMemo, useRef, useState, useEffect } from 'react';
-import { AlertTriangle, CheckSquare, Square, Link2, Sparkles, ArrowLeftRight } from 'lucide-react';
+import { AlertTriangle, CheckSquare, Square, Link2, Sparkles, ArrowLeftRight, FolderKanban } from 'lucide-react';
 import {
   SUBJECTS,
   TOTAL_WEEKS,
+  SEMESTER_RANGES,
   SUBJECT_BADGE_STYLE,
   isEdgeInConflict,
   assignSubLanes,
@@ -12,6 +13,10 @@ const SUBJECT_COL_W = 112;
 const LANE_PAD_Y = 12;
 const CARD_H = 58;
 const SUBLANE_GAP = 8;
+const PROJECT_LANE_PAD_Y = 8;
+const PROJECT_BLOCK_H = 34;
+const PROJECT_BLOCK_GAP = 6;
+const SEMESTER_KEYS = ['S1', 'S2', 'ALL'];
 
 export default function SwimlaneTimeline({
   units,
@@ -22,41 +27,81 @@ export default function SwimlaneTimeline({
   selectedEdgeId,
   checkedUnitIds,
   highlightedThemeId,
+  semesterMode,
+  onChangeSemesterMode,
   onSelectUnit,
   onSelectEdge,
   onToggleCheckUnit,
   onPreviewUnitWeeks,
   onCommitUnitWeeks,
+  onOpenProjectStudio,
 }) {
   const [compact, setCompact] = useState(true);
   const [edgeFilter, setEdgeFilter] = useState('FOCUS');
   const [hoveredUnitId, setHoveredUnitId] = useState(null);
   const [dragInfo, setDragInfo] = useState(null);
+  const [internalSemesterMode, setInternalSemesterMode] = useState('S1');
   const dragRef = useRef(null);
 
-  const colW = compact ? 34 : 60;
-  const trackWidth = TOTAL_WEEKS * colW;
+  const activeSemesterMode = semesterMode || internalSemesterMode;
+  const setSemesterMode = onChangeSemesterMode || setInternalSemesterMode;
+  const range = SEMESTER_RANGES[activeSemesterMode] || SEMESTER_RANGES.ALL;
+  const visibleStartWeek = range.start;
+  const visibleEndWeek = range.end;
+  const visibleWeekCount = visibleEndWeek - visibleStartWeek + 1;
+
+  const colW = activeSemesterMode === 'ALL' ? (compact ? 34 : 60) : (compact ? 64 : 84);
+  const trackWidth = visibleWeekCount * colW;
 
   const unitMap = useMemo(() => new Map(units.map((u) => [u.id, u])), [units]);
+
+  const visibleUnits = useMemo(
+    () =>
+      units.filter(
+        (u) => u.plannedWeekEnd >= visibleStartWeek && u.plannedWeekStart <= visibleEndWeek
+      ),
+    [units, visibleStartWeek, visibleEndWeek]
+  );
+
+  const visibleThemes = useMemo(
+    () =>
+      (themes || []).filter(
+        (th) => th.plannedWeekEnd >= visibleStartWeek && th.plannedWeekStart <= visibleEndWeek
+      ),
+    [themes, visibleStartWeek, visibleEndWeek]
+  );
+
+  const projectLaneLayout = useMemo(() => {
+    const { laneCount, subLaneByUnitId } = assignSubLanes(visibleThemes);
+    const height =
+      visibleThemes.length === 0
+        ? 42
+        : PROJECT_LANE_PAD_Y * 2 +
+          laneCount * PROJECT_BLOCK_H +
+          (laneCount - 1) * PROJECT_BLOCK_GAP;
+    return { laneCount, subLaneByUnitId, height };
+  }, [visibleThemes]);
 
   const layout = useMemo(() => {
     const rows = [];
     const unitRects = new Map();
     let currentTop = 0;
 
-    const activeSubjects = SUBJECTS.filter((s) => units.some((u) => u.subject === s));
+    const activeSubjects = SUBJECTS.filter((s) => visibleUnits.some((u) => u.subject === s));
     const displaySubjects = activeSubjects.length ? activeSubjects : SUBJECTS.slice(0, 6);
 
     for (const subject of displaySubjects) {
-      const subjectUnits = units.filter((u) => u.subject === subject);
+      const subjectUnits = visibleUnits.filter((u) => u.subject === subject);
       const { laneCount, subLaneByUnitId } = assignSubLanes(subjectUnits);
       const rowHeight = LANE_PAD_Y * 2 + laneCount * CARD_H + (laneCount - 1) * SUBLANE_GAP;
       const totalHours = subjectUnits.reduce((acc, u) => acc + (u.totalHours || 0), 0);
 
       for (const u of subjectUnits) {
         const subLane = subLaneByUnitId[u.id] || 0;
-        const left = (u.plannedWeekStart - 1) * colW + 3;
-        const width = Math.max(colW - 6, (u.plannedWeekEnd - u.plannedWeekStart + 1) * colW - 6);
+        const clampedStart = Math.max(visibleStartWeek, u.plannedWeekStart);
+        const clampedEnd = Math.min(visibleEndWeek, u.plannedWeekEnd);
+        const left = (clampedStart - visibleStartWeek) * colW + 3;
+        const width = Math.max(colW - 6, (clampedEnd - clampedStart + 1) * colW - 6);
         const topInRow = LANE_PAD_Y + subLane * (CARD_H + SUBLANE_GAP);
         const globalTop = currentTop + topInRow;
 
@@ -75,7 +120,7 @@ export default function SwimlaneTimeline({
     }
 
     return { rows, unitRects, totalHeight: currentTop };
-  }, [units, colW]);
+  }, [visibleUnits, colW, visibleStartWeek, visibleEndWeek]);
 
   const unitStatusMap = useMemo(() => {
     const map = new Map();
@@ -254,41 +299,63 @@ export default function SwimlaneTimeline({
 
   return (
     <div className="flex flex-col h-full bg-white border border-slate-200 rounded-xl overflow-hidden">
-      <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 bg-slate-50 border-b border-slate-200">
-        <div className="flex items-center gap-1.5">
-          <span className="text-xs font-semibold text-slate-500 mr-1">관계선 표시</span>
-          {[
-            { id: 'FOCUS', label: '포커스' },
-            { id: 'CONFLICT', label: '위계 역전' },
-            { id: 'REQUIRES', label: '선수 관계' },
-            { id: 'THEMATIC', label: '주제 통합' },
-            { id: 'ALL', label: '전체' },
-            { id: 'NONE', label: '숨김' },
-          ].map((btn) => (
-            <button
-              key={btn.id}
-              type="button"
-              onClick={() => setEdgeFilter(btn.id)}
-              className={`px-2.5 py-1 text-xs font-medium rounded-md transition-colors cursor-pointer ${
-                edgeFilter === btn.id
-                  ? 'bg-slate-900 text-white'
-                  : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
-              }`}
-            >
-              {btn.label}
-            </button>
-          ))}
+      <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 py-2.5 bg-slate-50 border-b border-slate-200">
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="inline-flex p-0.5 bg-slate-200/75 border border-slate-200 rounded-lg text-xs font-semibold">
+            {SEMESTER_KEYS.map((key) => {
+              const info = SEMESTER_RANGES[key];
+              const active = activeSemesterMode === key;
+              return (
+                <button
+                  key={key}
+                  type="button"
+                  onClick={() => setSemesterMode(key)}
+                  className={`px-2.5 py-1 rounded-md transition-colors cursor-pointer whitespace-nowrap ${
+                    active
+                      ? 'bg-white text-slate-900 shadow-2xs'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }`}
+                >
+                  {info.label}
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="flex flex-wrap items-center gap-1">
+            {[
+              { id: 'FOCUS', label: '포커스' },
+              { id: 'CONFLICT', label: '위계 역전' },
+              { id: 'REQUIRES', label: '선수 관계' },
+              { id: 'THEMATIC', label: '주제 통합' },
+              { id: 'ALL', label: '전체' },
+              { id: 'NONE', label: '숨김' },
+            ].map((btn) => (
+              <button
+                key={btn.id}
+                type="button"
+                onClick={() => setEdgeFilter(btn.id)}
+                className={`px-2 py-1 text-xs font-medium rounded-md transition-colors cursor-pointer ${
+                  edgeFilter === btn.id
+                    ? 'bg-slate-900 text-white'
+                    : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
+                }`}
+              >
+                {btn.label}
+              </button>
+            ))}
+          </div>
         </div>
 
-        <div className="flex items-center gap-4">
-          <div className="hidden xl:flex items-center gap-3 text-xs text-slate-600">
+        <div className="flex items-center gap-3">
+          <div className="hidden 2xl:flex items-center gap-3 text-xs text-slate-600">
             <span className="inline-flex items-center gap-1.5">
               <span className="w-4 h-0.5 border-t-2 border-dashed border-red-600" />
-              위계 역전(충돌)
+              위계 역전
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span className="w-4 h-0.5 border-t-2 border-dashed border-amber-500" />
-              브릿지 해결
+              브릿지
             </span>
             <span className="inline-flex items-center gap-1.5">
               <span className="w-4 h-0.5 bg-blue-500" />
@@ -303,10 +370,10 @@ export default function SwimlaneTimeline({
           <button
             type="button"
             onClick={() => setCompact((v) => !v)}
-            className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-200 rounded-md hover:bg-slate-100 cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 text-xs font-medium text-slate-700 bg-white border border-slate-200 rounded-md hover:bg-slate-100 cursor-pointer whitespace-nowrap"
           >
             <ArrowLeftRight className="w-3.5 h-3.5 text-slate-500" />
-            {compact ? '넓게 보기 (상세)' : '34주 한눈에 보기'}
+            {compact ? '넓게 보기' : '한눈에 보기'}
           </button>
         </div>
       </div>
@@ -323,24 +390,35 @@ export default function SwimlaneTimeline({
 
             <div style={{ width: trackWidth }} className="flex flex-col">
               <div className="flex border-b border-slate-200 text-[11px] font-semibold">
-                <div
-                  style={{ width: 17 * colW }}
-                  className="px-3 py-1 text-slate-700 bg-slate-100/90 border-r-2 border-slate-300"
-                >
-                  1학기 (1~17주)
-                </div>
-                <div
-                  style={{ width: 17 * colW }}
-                  className="px-3 py-1 text-slate-700 bg-slate-50/90"
-                >
-                  2학기 (18~34주)
-                </div>
+                {activeSemesterMode === 'ALL' ? (
+                  <>
+                    <div
+                      style={{ width: 17 * colW }}
+                      className="px-3 py-1 text-slate-700 bg-slate-100/90 border-r-2 border-slate-300"
+                    >
+                      1학기 (1~17주)
+                    </div>
+                    <div
+                      style={{ width: 17 * colW }}
+                      className="px-3 py-1 text-slate-700 bg-slate-50/90"
+                    >
+                      2학기 (18~34주)
+                    </div>
+                  </>
+                ) : (
+                  <div
+                    style={{ width: trackWidth }}
+                    className="px-3 py-1 text-slate-700 bg-slate-100/90"
+                  >
+                    {range.label}
+                  </div>
+                )}
               </div>
 
               <div className="flex">
-                {Array.from({ length: TOTAL_WEEKS }, (_, idx) => {
-                  const week = idx + 1;
-                  const isSemDivider = week === 17;
+                {Array.from({ length: visibleWeekCount }, (_, idx) => {
+                  const week = visibleStartWeek + idx;
+                  const isSemDivider = activeSemesterMode === 'ALL' && week === 17;
                   return (
                     <div
                       key={week}
@@ -359,10 +437,84 @@ export default function SwimlaneTimeline({
             </div>
           </div>
 
+          {/* 클릭 가능한 프로젝트 블록 레인 */}
+          <div className="flex border-b border-teal-200/80 bg-teal-50/35">
+            <div
+              style={{ width: SUBJECT_COL_W, minHeight: projectLaneLayout.height }}
+              className="sticky left-0 z-20 shrink-0 bg-teal-50/95 border-r border-teal-200/80 px-3 py-2 flex items-center gap-1.5"
+            >
+              <FolderKanban className="w-3.5 h-3.5 text-teal-700 shrink-0" />
+              <span className="text-[11px] font-bold text-teal-900 leading-tight">프로젝트</span>
+            </div>
+            <div
+              style={{ width: trackWidth, height: projectLaneLayout.height }}
+              className="relative"
+            >
+              <div className="absolute inset-0 flex pointer-events-none">
+                {Array.from({ length: visibleWeekCount }, (_, idx) => {
+                  const week = visibleStartWeek + idx;
+                  return (
+                    <div
+                      key={week}
+                      style={{ width: colW }}
+                      className={`h-full border-r ${
+                        activeSemesterMode === 'ALL' && week === 17
+                          ? 'border-r-2 border-r-slate-300'
+                          : 'border-teal-100/80'
+                      }`}
+                    />
+                  );
+                })}
+              </div>
+              {visibleThemes.length === 0 ? (
+                <div className="h-full flex items-center px-3 text-[11px] text-teal-700/80">
+                  이 학기에 배치된 프로젝트 블록이 없습니다.
+                </div>
+              ) : (
+                visibleThemes.map((th) => {
+                  const clampedStart = Math.max(visibleStartWeek, th.plannedWeekStart);
+                  const clampedEnd = Math.min(visibleEndWeek, th.plannedWeekEnd);
+                  const left = (clampedStart - visibleStartWeek) * colW + 3;
+                  const width = Math.max(colW - 6, (clampedEnd - clampedStart + 1) * colW - 6);
+                  const laneIdx = projectLaneLayout.subLaneByUnitId[th.id] || 0;
+                  const top = PROJECT_LANE_PAD_Y + laneIdx * (PROJECT_BLOCK_H + PROJECT_BLOCK_GAP);
+                  const isHighlighted = highlightedThemeId === th.id;
+                  return (
+                    <button
+                      key={`proj-${th.id}`}
+                      type="button"
+                      onClick={() => onOpenProjectStudio?.(th.id)}
+                      style={{ left, width, top, height: PROJECT_BLOCK_H }}
+                      title={`${th.title} (${th.plannedWeekStart}~${th.plannedWeekEnd}주, -${th.savedHours || 0}차시)`}
+                      className={`absolute z-10 px-2.5 rounded-lg border flex items-center justify-between gap-2 text-left text-[11px] font-semibold transition-all cursor-pointer ${
+                        isHighlighted
+                          ? 'bg-teal-600 text-white border-teal-700 shadow-xs'
+                          : 'bg-white text-teal-900 border-teal-400 hover:bg-teal-600 hover:text-white hover:border-teal-600'
+                      }`}
+                    >
+                      <span className="truncate">{th.title}</span>
+                      <span
+                        className={`px-1.5 py-0.5 rounded text-[10px] tabular-nums shrink-0 ${
+                          isHighlighted
+                            ? 'bg-white/20 text-white'
+                            : 'bg-teal-100 text-teal-800'
+                        }`}
+                      >
+                        -{th.savedHours || 0}차시
+                      </span>
+                    </button>
+                  );
+                })
+              )}
+            </div>
+          </div>
+
           <div className="relative" style={{ height: layout.totalHeight }}>
-            {themes.map((th) => {
-              const bandLeft = SUBJECT_COL_W + (th.plannedWeekStart - 1) * colW;
-              const bandWidth = (th.plannedWeekEnd - th.plannedWeekStart + 1) * colW;
+            {visibleThemes.map((th) => {
+              const clampedStart = Math.max(visibleStartWeek, th.plannedWeekStart);
+              const clampedEnd = Math.min(visibleEndWeek, th.plannedWeekEnd);
+              const bandLeft = SUBJECT_COL_W + (clampedStart - visibleStartWeek) * colW;
+              const bandWidth = (clampedEnd - clampedStart + 1) * colW;
               const isHighlighted = highlightedThemeId === th.id;
               return (
                 <div
@@ -370,14 +522,10 @@ export default function SwimlaneTimeline({
                   style={{ left: bandLeft, width: bandWidth, height: layout.totalHeight }}
                   className={`absolute top-0 pointer-events-none transition-colors ${
                     isHighlighted
-                      ? 'bg-teal-100/55 border-x-2 border-teal-500'
-                      : 'bg-teal-50/45 border-x border-teal-200/80'
+                      ? 'bg-teal-100/50 border-x-2 border-teal-500'
+                      : 'bg-teal-50/35 border-x border-teal-200/70'
                   }`}
-                >
-                  <div className="px-1.5 py-0.5 text-[10px] font-semibold text-teal-800 bg-teal-100/90 truncate">
-                    통합: {th.title} (-{th.savedHours}차시)
-                  </div>
-                </div>
+                />
               );
             })}
 
@@ -407,17 +555,20 @@ export default function SwimlaneTimeline({
 
                 <div style={{ width: trackWidth }} className="relative h-full">
                   <div className="absolute inset-0 flex pointer-events-none">
-                    {Array.from({ length: TOTAL_WEEKS }, (_, idx) => (
-                      <div
-                        key={idx}
-                        style={{ width: colW }}
-                        className={`h-full border-r ${
-                          idx + 1 === 17
-                            ? 'border-r-2 border-r-slate-300'
-                            : 'border-slate-100'
-                        }`}
-                      />
-                    ))}
+                    {Array.from({ length: visibleWeekCount }, (_, idx) => {
+                      const week = visibleStartWeek + idx;
+                      return (
+                        <div
+                          key={week}
+                          style={{ width: colW }}
+                          className={`h-full border-r ${
+                            activeSemesterMode === 'ALL' && week === 17
+                              ? 'border-r-2 border-r-slate-300'
+                              : 'border-slate-100'
+                          }`}
+                        />
+                      );
+                    })}
                   </div>
 
                   {row.subjectUnits.map((unit) => {

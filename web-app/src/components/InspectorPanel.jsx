@@ -10,6 +10,7 @@ import {
   RotateCcw,
   Trash2,
   ExternalLink,
+  FolderKanban,
 } from 'lucide-react';
 import {
   TOTAL_WEEKS,
@@ -39,6 +40,7 @@ export default function InspectorPanel({
   onDeleteTheme,
   onHighlightTheme,
   onClearCheckedUnits,
+  onOpenProjectStudio,
 }) {
   const unitMap = useMemo(() => new Map(units.map((u) => [u.id, u])), [units]);
   const selectedUnit = unitMap.get(selectedUnitId) || units[0] || null;
@@ -639,7 +641,7 @@ export default function InspectorPanel({
                     type="submit"
                     className="w-full py-2 text-xs font-semibold text-white bg-teal-600 rounded-md hover:bg-teal-700 cursor-pointer"
                   >
-                    통합 수업 블록 저장 (data/themes.json)
+                    통합 수업 블록 저장
                   </button>
 
                   <button
@@ -702,6 +704,21 @@ export default function InspectorPanel({
                     <p className="text-[11px] text-slate-500 bg-slate-50 p-2 rounded leading-relaxed">
                       {th.sequenceMemo}
                     </p>
+                    {onOpenProjectStudio && (
+                      <div className="flex justify-end pt-0.5">
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            onOpenProjectStudio(th.id);
+                          }}
+                          className="inline-flex items-center gap-1.5 px-2.5 py-1 text-[11px] font-semibold text-teal-800 bg-teal-50 border border-teal-200 rounded-md hover:bg-teal-100 cursor-pointer"
+                        >
+                          <FolderKanban className="w-3.5 h-3.5" />
+                          차시 통합 스튜디오
+                        </button>
+                      </div>
+                    )}
                   </div>
                 );
               })}

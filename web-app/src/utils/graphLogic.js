@@ -1,5 +1,13 @@
+import { buildDefaultScheduleForTheme, SEMESTER_SPLIT_WEEK } from './coverageEngine.js';
+
 export const SUBJECTS = ['국어', '수학', '사회', '과학', '도덕', '음악', '미술', '체육', '영어'];
 export const TOTAL_WEEKS = 34;
+
+export const SEMESTER_RANGES = {
+  ALL: { label: '연간 (34주)', start: 1, end: 34 },
+  S1: { label: '1학기 (1~17주)', start: 1, end: 17 },
+  S2: { label: '2학기 (18~34주)', start: 18, end: 34 },
+};
 
 export const SUBJECT_BADGE_STYLE = {
   국어: 'bg-rose-50 text-rose-700 border-rose-200',
@@ -55,10 +63,11 @@ export function assignSubLanes(subjectUnits) {
 }
 
 export function buildThemeDraft(selectedUnits, standardsMap) {
-  if (!selectedUnits.length) return null;
+  if (!Array.isArray(selectedUnits) || !selectedUnits.length) return null;
 
   const minWeek = Math.min(...selectedUnits.map((u) => u.plannedWeekStart));
   const maxWeek = Math.max(...selectedUnits.map((u) => u.plannedWeekEnd));
+  const semester = minWeek <= SEMESTER_SPLIT_WEEK ? 1 : 2;
   const keywordCounts = {};
 
   for (const u of selectedUnits) {
@@ -73,22 +82,37 @@ export function buildThemeDraft(selectedUnits, standardsMap) {
   const stepLines = [...selectedUnits]
     .sort((a, b) => a.plannedWeekStart - b.plannedWeekStart)
     .map((u, idx) => {
-      const stdText = u.standardIds
-        .map((id) => standardsMap.get(id)?.id)
+      const stdText = (u.standardIds || [])
+        .map((id) => standardsMap?.get(id)?.id)
         .filter(Boolean)
         .join(', ');
       return `${idx + 1}단계 [${u.subject}] ${u.title} (${stdText})`;
     })
     .join(' → ');
 
+  const unitIds = selectedUnits.map((u) => u.id);
+  const unitMap = new Map(selectedUnits.map((u) => [u.id, u]));
+  const integratedSchedule = buildDefaultScheduleForTheme(
+    { unitIds, omittedLessonIds: [] },
+    unitMap
+  );
+  const savedHours = Math.max(1, selectedUnits.length - 1);
+
   return {
     title: `${topKeyword} (${subjectNames} 통합)`,
     drivingQuestion: `${topKeyword}와 관련된 실제 문제를 여러 교과의 관점과 도구로 탐구하여 해결 방안을 제안할 수 있을까?`,
+    semester,
     plannedWeekStart: minWeek,
     plannedWeekEnd: Math.min(TOTAL_WEEKS, Math.max(minWeek + 2, maxWeek)),
-    savedHours: Math.max(1, selectedUnits.length - 1),
-    sequenceMemo: `${stepLines} | 중복 도입·조사·발표 활동을 통합해 ${Math.max(1, selectedUnits.length - 1)}차시 절감`,
+    unitIds,
+    savedHours,
+    sequenceMemo: `${stepLines} | 중복 도입·조사·발표 활동을 통합해 ${savedHours}차시 절감`,
     color: '#0D9488',
+    integratedSchedule,
+    omittedLessonIds: [],
+    driveFolderId: null,
+    driveFolderUrl: null,
+    sourceRecommendationId: null,
   };
 }
 

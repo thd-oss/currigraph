@@ -261,8 +261,16 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
     selectedUnitId,
     hoveredEdgeId,
     selectedEdgeId,
+    previewUnitIds,
     reducedMotion,
   } = state;
+
+  const previewSet = previewUnitIds instanceof Set
+    ? previewUnitIds
+    : Array.isArray(previewUnitIds) && previewUnitIds.length > 0
+      ? new Set(previewUnitIds)
+      : null;
+  const hasPreview = Boolean(previewSet && previewSet.size > 0);
 
   const cx = width * 0.5;
   const cy = height * 0.5;
@@ -309,6 +317,7 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
 
     const isHitEdge = focusEdgeId === se.edge.id;
     const isHitUnit = focusUnitId && (se.sourceId === focusUnitId || se.targetId === focusUnitId);
+    const isPreviewEdge = hasPreview && previewSet.has(se.sourceId) && previewSet.has(se.targetId);
     if (isHitEdge) {
       connectedUnitIds.add(se.sourceId);
       connectedUnitIds.add(se.targetId);
@@ -317,10 +326,56 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
       connectedUnitIds.add(se.targetId);
     }
     const ctrl = getArcControl(se.s, se.t, cam, cx, cy);
-    activeEdges.push({ se, ctrl, isHit: Boolean(isHitEdge || isHitUnit), avgDepth: (se.s.depth + se.t.depth) * 0.5 });
+    activeEdges.push({
+      se,
+      ctrl,
+      isHit: Boolean(isHitEdge || isHitUnit),
+      isPreviewEdge,
+      avgDepth: (se.s.depth + se.t.depth) * 0.5,
+    });
   }
 
   const hasSpotlight = Boolean(focusUnitId || focusEdgeId);
+
+  // 프리뷰 단원 군집 소프트 외곽 글로우
+  if (hasPreview) {
+    const pNodes = sim.nodes.filter((n) => previewSet.has(n.id));
+    if (pNodes.length >= 2) {
+      let minX = Infinity;
+      let maxX = -Infinity;
+      let minY = Infinity;
+      let maxY = -Infinity;
+      for (const pn of pNodes) {
+        if (pn.screenX < minX) minX = pn.screenX;
+        if (pn.screenX > maxX) maxX = pn.screenX;
+        if (pn.screenY < minY) minY = pn.screenY;
+        if (pn.screenY > maxY) maxY = pn.screenY;
+      }
+      const gcx = (minX + maxX) * 0.5;
+      const gcy = (minY + maxY) * 0.5;
+      const rx = Math.max(46, (maxX - minX) * 0.5 + 34);
+      const ry = Math.max(38, (maxY - minY) * 0.5 + 30);
+      const pulse = reducedMotion ? 1 : 0.94 + Math.sin(timeSec * 2.2) * 0.06;
+
+      ctx.save();
+      const halo = ctx.createRadialGradient(gcx, gcy, 8, gcx, gcy, Math.max(rx, ry) * pulse);
+      halo.addColorStop(0, 'rgba(45, 212, 191, 0.14)');
+      halo.addColorStop(0.65, 'rgba(251, 191, 36, 0.07)');
+      halo.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      ctx.fillStyle = halo;
+      ctx.beginPath();
+      ctx.ellipse(gcx, gcy, rx * pulse, ry * pulse, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.strokeStyle = 'rgba(45, 212, 191, 0.32)';
+      ctx.lineWidth = 1.1;
+      ctx.setLineDash([5, 5]);
+      ctx.beginPath();
+      ctx.ellipse(gcx, gcy, rx * pulse, ry * pulse, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
 
   // 교과 섹터 앵커 워터마크 (먼 배경에 은은한 공간 좌표)
   ctx.save();
@@ -340,13 +395,25 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
   // 엣지 그리기 (먼 것부터 정렬)
   activeEdges.sort((a, b) => a.avgDepth - b.avgDepth);
   for (const item of activeEdges) {
-    const { se, ctrl, isHit } = item;
-    const baseColor = EDGE_PALETTE[se.kind] || '#94A3B8';
+    const { se, ctrl, isHit, isPreviewEdge } = item;
+    let baseColor = EDGE_PALETTE[se.kind] || '#94A3B8';
     const depthFactor = Math.max(0.28, Math.min(1, 0.72 + item.avgDepth / 580));
 
     let alpha;
     let lw;
-    if (hasSpotlight) {
+    if (hasPreview) {
+      if (isPreviewEdge) {
+        baseColor = se.kind === 'thematic' ? '#2DD4BF' : '#FBBF24';
+        alpha = 0.96;
+        lw = se.conflict ? 2.8 : 2.4;
+      } else if (hasSpotlight && isHit) {
+        alpha = 0.75;
+        lw = 1.8;
+      } else {
+        alpha = 0.08;
+        lw = 0.7;
+      }
+    } else if (hasSpotlight) {
       alpha = isHit ? 0.94 : 0.07;
       lw = isHit ? (se.conflict ? 2.6 : 2.1) : 0.7;
     } else {
@@ -361,19 +428,19 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
     ctx.strokeStyle = baseColor;
     ctx.lineWidth = lw;
     ctx.globalAlpha = alpha;
-    if (se.kind === 'bridge' || se.kind === 'ignored') {
+    if (!isPreviewEdge && (se.kind === 'bridge' || se.kind === 'ignored')) {
       ctx.setLineDash([5, 4]);
-    } else if (se.kind === 'thematic' && !isHit) {
+    } else if (!isPreviewEdge && se.kind === 'thematic' && !isHit) {
       ctx.setLineDash([3, 3]);
     }
-    if (isHit || (!hasSpotlight && se.conflict)) {
+    if (isPreviewEdge || isHit || (!hasSpotlight && !hasPreview && se.conflict)) {
       ctx.shadowColor = baseColor;
-      ctx.shadowBlur = isHit ? 10 : 5;
+      ctx.shadowBlur = isPreviewEdge ? 12 : isHit ? 10 : 5;
     }
     ctx.stroke();
 
     // 위계 역전 방향 에너지 펄스 광점
-    if (se.conflict && !reducedMotion && (!hasSpotlight || isHit)) {
+    if (se.conflict && !reducedMotion && ((!hasSpotlight && !hasPreview) || isHit || isPreviewEdge)) {
       const t = (timeSec * 0.42 + hashStr(se.edge.id)) % 1;
       const inv = 1 - t;
       const px = inv * inv * se.s.screenX + 2 * inv * t * ctrl.sx + t * t * se.t.screenX;
@@ -392,33 +459,38 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
 
   // 노드 그리기 (먼 것부터)
   const sortedNodes = [...sim.nodes].sort((a, b) => a.depth - b.depth);
+  const previewPulse = reducedMotion ? 1 : 0.9 + Math.sin(timeSec * 3.0) * 0.1;
   for (const n of sortedNodes) {
     const matchesSubject = subjectFilter === 'ALL' || n.unit.subject === subjectFilter;
     const isConnected = connectedUnitIds.has(n.id);
     const isFocus = n.id === focusUnitId;
+    const isPreview = Boolean(hasPreview && previewSet.has(n.id));
     const depthAlpha = Math.max(0.32, Math.min(1, 0.78 + n.depth / 520));
 
     let alpha = depthAlpha;
     if (!matchesSubject) alpha = 0.14;
-    if (hasSpotlight && !isConnected) alpha = Math.min(alpha, 0.16);
-    if (isFocus || (hasSpotlight && isConnected)) alpha = 1;
+    if (hasPreview && !isPreview) alpha = Math.min(alpha, 0.22);
+    if (hasSpotlight && !isConnected && !isPreview) alpha = Math.min(alpha, 0.16);
+    if (isFocus || isPreview || (hasSpotlight && isConnected)) alpha = 1;
 
     ctx.save();
     ctx.globalAlpha = alpha;
     // 외곽 발광
+    const glowMul = isFocus ? 3.1 : isPreview ? 3.0 * previewPulse : 2.2;
     const glow = ctx.createRadialGradient(
       n.screenX,
       n.screenY,
       n.screenR * 0.25,
       n.screenX,
       n.screenY,
-      n.screenR * (isFocus ? 3.1 : 2.2)
+      n.screenR * glowMul
     );
-    glow.addColorStop(0, n.color);
+    glow.addColorStop(0, isPreview ? '#2DD4BF' : n.color);
+    if (isPreview) glow.addColorStop(0.55, 'rgba(251, 191, 36, 0.35)');
     glow.addColorStop(1, 'rgba(0,0,0,0)');
     ctx.fillStyle = glow;
     ctx.beginPath();
-    ctx.arc(n.screenX, n.screenY, n.screenR * (isFocus ? 3.1 : 2.2), 0, Math.PI * 2);
+    ctx.arc(n.screenX, n.screenY, n.screenR * glowMul, 0, Math.PI * 2);
     ctx.fill();
 
     // 코어 구체
@@ -433,8 +505,20 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
     ctx.arc(n.screenX - n.screenR * 0.28, n.screenY - n.screenR * 0.28, n.screenR * 0.34, 0, Math.PI * 2);
     ctx.fill();
 
-    // 충돌 링 or 포커스 링
-    if (isFocus) {
+    // 충돌 링 or 프리뷰 링 or 포커스 링
+    if (isPreview) {
+      ctx.strokeStyle = '#FBBF24';
+      ctx.lineWidth = 2.0;
+      ctx.beginPath();
+      ctx.arc(n.screenX, n.screenY, n.screenR + 3.6, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.strokeStyle = 'rgba(45, 212, 191, 0.85)';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.arc(n.screenX, n.screenY, n.screenR + 6.4 * previewPulse, 0, Math.PI * 2);
+      ctx.stroke();
+    } else if (isFocus) {
       ctx.strokeStyle = '#FFFFFF';
       ctx.lineWidth = 2;
       ctx.beginPath();
@@ -454,12 +538,13 @@ export function renderSpatialGraph(ctx, width, height, sim, cam, state, timeSec)
   const labelCandidates = [];
   for (const n of sortedNodes) {
     const isFocus = n.id === focusUnitId;
+    const isPreview = Boolean(hasPreview && previewSet.has(n.id));
     const isNeighbor = hasSpotlight && connectedUnitIds.has(n.id);
-    const isHub = !hasSpotlight && sim.hubIds.has(n.id);
-    if (!isFocus && !isNeighbor && !isHub) continue;
-    if (subjectFilter !== 'ALL' && !hasSpotlight && n.unit.subject !== subjectFilter) continue;
-    const priority = isFocus ? 1000 : isNeighbor ? 500 + n.degree : n.conflictCount * 10 + n.degree;
-    labelCandidates.push({ n, isFocus, isNeighbor, priority });
+    const isHub = !hasSpotlight && !hasPreview && sim.hubIds.has(n.id);
+    if (!isFocus && !isPreview && !isNeighbor && !isHub) continue;
+    if (subjectFilter !== 'ALL' && !hasSpotlight && !isPreview && n.unit.subject !== subjectFilter) continue;
+    const priority = isFocus ? 1000 : isPreview ? 800 + n.degree : isNeighbor ? 500 + n.degree : n.conflictCount * 10 + n.degree;
+    labelCandidates.push({ n, isFocus: isFocus || isPreview, isPreview, isNeighbor, priority });
   }
   labelCandidates.sort((a, b) => b.priority - a.priority || b.n.depth - a.n.depth);
 

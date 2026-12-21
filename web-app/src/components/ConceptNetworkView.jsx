@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Pause, Play, RotateCcw, PlusSquare, AlertTriangle } from 'lucide-react';
+import { Pause, Play, RotateCcw, PlusSquare, AlertTriangle, Sparkles } from 'lucide-react';
 import { SUBJECTS, isEdgeInConflict } from '../utils/graphLogic.js';
 import {
   SUBJECT_NODE_COLOR,
@@ -16,6 +16,9 @@ export default function ConceptNetworkView({
   edges,
   selectedUnitId,
   selectedEdgeId,
+  previewUnitIds,
+  showRecommendations = false,
+  onToggleRecommendations,
   onSelectUnit,
   onSelectEdge,
   onBatchCheckUnits,
@@ -57,6 +60,7 @@ export default function ConceptNetworkView({
     autoRotate,
     selectedUnitId,
     selectedEdgeId,
+    previewUnitIds,
     reducedMotion,
   });
   stateRef.current = {
@@ -65,6 +69,7 @@ export default function ConceptNetworkView({
     autoRotate,
     selectedUnitId,
     selectedEdgeId,
+    previewUnitIds,
     reducedMotion,
   };
 
@@ -126,6 +131,7 @@ export default function ConceptNetworkView({
             selectedUnitId: st.selectedUnitId,
             hoveredEdgeId: hoverRef.current.edgeId,
             selectedEdgeId: st.selectedEdgeId,
+            previewUnitIds: st.previewUnitIds,
             reducedMotion: st.reducedMotion,
           },
           now / 1000
@@ -327,6 +333,20 @@ export default function ConceptNetworkView({
             >
               <PlusSquare className="w-3.5 h-3.5" />
               연결 {connectedUnitIds.length}개 단원 통합 담기
+            </button>
+          )}
+          {onToggleRecommendations && (
+            <button
+              type="button"
+              onClick={onToggleRecommendations}
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border backdrop-blur-md transition-colors cursor-pointer ${
+                showRecommendations
+                  ? 'bg-teal-500 text-slate-950 border-teal-400'
+                  : 'bg-slate-950/75 text-teal-200 border-teal-400/40 hover:bg-teal-500/20'
+              }`}
+            >
+              <Sparkles className="w-3.5 h-3.5" />
+              추천 시나리오
             </button>
           )}
           <button

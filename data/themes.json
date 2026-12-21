@@ -12,7 +12,193 @@
     ],
     "savedHours": 4,
     "sequenceMemo": "10~11주: [국어] 중심 내용 찾기·요약 익히기 → 12~14주: [수학] 길이(km)·거리 어림으로 우리 동네 안내 지도 제작(p.120~121) → 15~17주: [사회] 시흥 갯벌·어업 변화 조사 보고서 작성 및 발표(중복 조사·발표 4차시 감축)",
-    "color": "#0D9488"
+    "color": "#0D9488",
+    "semester": 1,
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "sourceRecommendationId": "REC_S1_01",
+    "omittedLessonIds": [],
+    "integratedSchedule": [
+      {
+        "slotId": "THEME_2027_01_M01",
+        "type": "MERGED",
+        "kind": "INTEGRATED",
+        "title": "[국어+사회] 시흥 변화 신문 기사 핵심 내용 찾기",
+        "hours": 3,
+        "sourceLessonIds": [
+          "KOR_S1_U04_L01",
+          "SOC_S1_U02_3_L02"
+        ],
+        "note": "중요한 내용 파악하기 생각 열기와 사회 신문 기사 읽기 활동을 통합해 1차시 절감 (원 4h → 3h)"
+      },
+      {
+        "slotId": "THEME_2027_01_S01",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[국어] 중요한 내용을 파악하며 듣기",
+        "hours": 3,
+        "sourceLessonIds": [
+          "KOR_S1_U04_L02"
+        ],
+        "note": "p.178~185"
+      },
+      {
+        "slotId": "THEME_2027_01_S02",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[국어] 글을 읽고 중요한 내용 파악하기",
+        "hours": 4,
+        "sourceLessonIds": [
+          "KOR_S1_U04_L03"
+        ],
+        "note": "p.186~203"
+      },
+      {
+        "slotId": "THEME_2027_01_M02",
+        "type": "MERGED",
+        "kind": "INTEGRATED",
+        "title": "[국어+사회] 요약 전략 적용·시흥 변화 조사 보고서 작성",
+        "hours": 4,
+        "sourceLessonIds": [
+          "KOR_S1_U04_L04",
+          "SOC_S1_U02_3_L03"
+        ],
+        "note": "국어 정리·실천 활동과 사회 활동자료 12 조사 보고서 작성을 통합해 2차시 절감 (원 6h → 4h)"
+      },
+      {
+        "slotId": "THEME_2027_01_S03",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[수학] 단원 도입 (어린이 공원에 가요)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L01"
+        ],
+        "note": "p.98~99"
+      },
+      {
+        "slotId": "THEME_2027_01_S04",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] cm보다 작은 단위를 어떻게 나타내면 좋을까요 (mm)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L02"
+        ],
+        "note": "p.100~101"
+      },
+      {
+        "slotId": "THEME_2027_01_S05",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] m보다 큰 단위를 어떻게 나타내면 좋을까요 (km)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L03"
+        ],
+        "note": "p.102~103"
+      },
+      {
+        "slotId": "THEME_2027_01_S06",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 길이를 어떻게 어림하고 잴까요",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L04"
+        ],
+        "note": "p.104~107"
+      },
+      {
+        "slotId": "THEME_2027_01_S07",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 분보다 작은 단위는 무엇일까요 (초)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L05"
+        ],
+        "note": "p.108~109"
+      },
+      {
+        "slotId": "THEME_2027_01_S08",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 시간의 덧셈을 어떻게 할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L06"
+        ],
+        "note": "p.110~111"
+      },
+      {
+        "slotId": "THEME_2027_01_S09",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 시간의 뺄셈을 어떻게 할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L07"
+        ],
+        "note": "p.112~113"
+      },
+      {
+        "slotId": "THEME_2027_01_S10",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 뚝딱! 해결해요 / 한눈에 보기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L08"
+        ],
+        "note": "p.114~117"
+      },
+      {
+        "slotId": "THEME_2027_01_S11",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 놀이 및 게임 (놀이하며 시간 재기)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L09"
+        ],
+        "note": "p.118~119"
+      },
+      {
+        "slotId": "THEME_2027_01_M03",
+        "type": "MERGED",
+        "kind": "PRESENTATION",
+        "title": "[수학+사회] 시흥 안내 지도·디지털 변화 영상 발표",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S1_U05_L10",
+          "SOC_S1_U02_3_L04"
+        ],
+        "note": "수학 우리 동네 안내 지도(p.120~121)와 사회 디지털 영상 제작(p.133~136)을 단일 산출물로 통합해 1차시 절감 (원 3h → 2h)"
+      },
+      {
+        "slotId": "THEME_2027_01_S12",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[사회] 지역의 옛 모습과 오늘날 비교하기(서울역 사례·옛이야기)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SOC_S1_U02_3_L01"
+        ],
+        "note": "p.120~125"
+      },
+      {
+        "slotId": "THEME_2027_01_S13",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[사회] 주제 마무리(사칙연산 변화 표현) 및 대단원 마무리(생각 그물·낱말 카드 놀이)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SOC_S1_U02_3_L05"
+        ],
+        "note": "p.137~143"
+      }
+    ]
   },
   {
     "id": "THEME_2027_02",
@@ -27,7 +213,192 @@
     ],
     "savedHours": 3,
     "sequenceMemo": "18~20주: [사회] 지능정보화·AI 가짜 뉴스 판별 및 4컷 카드 뉴스 기획 → 18~21주: [과학] 물질 정보의 출처 신뢰성 확인 및 칭찬 댓글 활동 → 21~23주: [국어] 출처 기반 발표 자료 제작·공유(중복 디지털 조사·발표 3차시 감축)",
-    "color": "#2563EB"
+    "color": "#2563EB",
+    "semester": 2,
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "sourceRecommendationId": "REC_S2_01",
+    "omittedLessonIds": [],
+    "integratedSchedule": [
+      {
+        "slotId": "THEME_2027_02_S01",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[사회] 단원 도입: 가방 주인을 찾아 ○표 하기(다양한 가족·이주민·반려동물)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SOC_S2_U01_1_L01"
+        ],
+        "note": "p.8~11"
+      },
+      {
+        "slotId": "THEME_2027_02_S02",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[사회] 우리 사회의 변화 모습 살펴보기(1980년 국민학교 신문 기사)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SOC_S2_U01_1_L02"
+        ],
+        "note": "p.12~13"
+      },
+      {
+        "slotId": "THEME_2027_02_S03",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[사회] 저출산·고령화로 달라진 생활 모습(출생아 그래프·100명 마을 그림그래프)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SOC_S2_U01_1_L03"
+        ],
+        "note": "p.14~21"
+      },
+      {
+        "slotId": "THEME_2027_02_M01",
+        "type": "MERGED",
+        "kind": "INTEGRATED",
+        "title": "[사회+과학] AI 거짓 정보·물질 사진 출처 신뢰성 검증",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SOC_S2_U01_1_L04",
+          "SCI_S2_U01_L06"
+        ],
+        "note": "사회 지능정보화·AI 거짓 정보 분석과 과학 물질 상태 사진 출처 확인·공유를 통합해 2차시 절감 (원 4h → 2h)"
+      },
+      {
+        "slotId": "THEME_2027_02_S04",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[사회] 세계화로 달라진 생활 모습과 대응 태도(광고 문구 만들기)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SOC_S2_U01_1_L05"
+        ],
+        "note": "p.27~29"
+      },
+      {
+        "slotId": "THEME_2027_02_M02",
+        "type": "MERGED",
+        "kind": "PRESENTATION",
+        "title": "[사회+국어] 신뢰 정보 카드 뉴스 제작·발표",
+        "hours": 5,
+        "sourceLessonIds": [
+          "SOC_S2_U01_1_L06",
+          "KOR_S2_U02_L03"
+        ],
+        "note": "사회 카드 뉴스·포스터 제작과 국어 글·그림 활용 발표를 결합해 중복 발표 1차시 절감 (원 6h → 5h)"
+      },
+      {
+        "slotId": "THEME_2027_02_S05",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[과학] 단원 열기 (우리 학교 운동장)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L01"
+        ],
+        "note": "p.14~17"
+      },
+      {
+        "slotId": "THEME_2027_02_S06",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 여러 가지 물질의 성질 비교하기 (네 가지 막대)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L02"
+        ],
+        "note": "p.18~21"
+      },
+      {
+        "slotId": "THEME_2027_02_S07",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 같은 물질로 이루어진 물체를 찾아라!",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L03"
+        ],
+        "note": "p.22~23"
+      },
+      {
+        "slotId": "THEME_2027_02_S08",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 물질의 세 가지 상태를 알아볼까?",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L04"
+        ],
+        "note": "p.24~25"
+      },
+      {
+        "slotId": "THEME_2027_02_S09",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 고체, 액체, 기체는 어떻게 다를까?",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L05"
+        ],
+        "note": "p.26~29"
+      },
+      {
+        "slotId": "THEME_2027_02_S10",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 물질의 성질을 이용해 물체 설계하기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L07"
+        ],
+        "note": "p.32~33"
+      },
+      {
+        "slotId": "THEME_2027_02_S11",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 단원 정리 및 스스로 확인하기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U01_L08"
+        ],
+        "note": "p.34~37"
+      },
+      {
+        "slotId": "THEME_2027_02_S12",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[국어] 생각 열기: 유창하게 읽고 발표하기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "KOR_S2_U02_L01"
+        ],
+        "note": "p.66~69"
+      },
+      {
+        "slotId": "THEME_2027_02_S13",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[국어] 글을 유창하게 소리 내어 읽고 토의·조사하기",
+        "hours": 6,
+        "sourceLessonIds": [
+          "KOR_S2_U02_L02"
+        ],
+        "note": "p.70~89"
+      },
+      {
+        "slotId": "THEME_2027_02_S14",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[국어] 배운 내용 실천·정리·다지기",
+        "hours": 3,
+        "sourceLessonIds": [
+          "KOR_S2_U02_L04"
+        ],
+        "note": "p.100~105"
+      }
+    ]
   },
   {
     "id": "THEME_2027_03",
@@ -43,7 +414,292 @@
     ],
     "savedHours": 5,
     "sequenceMemo": "29~31주: [수학] 들이·무게 측정과 물 사용량 줄이기(p.130~131) → 30~33주: [도덕] 더 나은 세상을 위한 생태 탐구·멸종 위기 성찰 → 32~34주: [수학+국어] 환경 그림그래프(p.140~151)를 근거로 설득·감상 표현 글쓰기(중복 조사·캠페인 5차시 감축)",
-    "color": "#059669"
+    "color": "#059669",
+    "semester": 2,
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "sourceRecommendationId": "REC_S2_02",
+    "omittedLessonIds": [],
+    "integratedSchedule": [
+      {
+        "slotId": "THEME_2027_03_S01",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[수학] 단원 도입 (전통 시장에 가요)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L01"
+        ],
+        "note": "p.104~105"
+      },
+      {
+        "slotId": "THEME_2027_03_S02",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 들이를 어떻게 비교할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L02"
+        ],
+        "note": "p.106~107"
+      },
+      {
+        "slotId": "THEME_2027_03_S03",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 들이의 단위는 무엇일까요 (L, mL)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L03"
+        ],
+        "note": "p.108~109"
+      },
+      {
+        "slotId": "THEME_2027_03_S04",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 들이를 어떻게 어림하고 잴까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L04"
+        ],
+        "note": "p.110~111"
+      },
+      {
+        "slotId": "THEME_2027_03_S05",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 들이의 덧셈과 뺄셈을 어떻게 할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L05"
+        ],
+        "note": "p.112~113"
+      },
+      {
+        "slotId": "THEME_2027_03_S06",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 무게를 어떻게 비교할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L06"
+        ],
+        "note": "p.114~115"
+      },
+      {
+        "slotId": "THEME_2027_03_S07",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 무게의 단위는 무엇일까요 (g, kg, t)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L07"
+        ],
+        "note": "p.116~119"
+      },
+      {
+        "slotId": "THEME_2027_03_S08",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 무게를 어떻게 어림하고 잴까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L08"
+        ],
+        "note": "p.120~121"
+      },
+      {
+        "slotId": "THEME_2027_03_S09",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 무게의 덧셈과 뺄셈을 어떻게 할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L09"
+        ],
+        "note": "p.122~123"
+      },
+      {
+        "slotId": "THEME_2027_03_S10",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 뚝딱! 해결해요 / 한눈에 보기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L10"
+        ],
+        "note": "p.124~127"
+      },
+      {
+        "slotId": "THEME_2027_03_S11",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 놀이 및 게임 (어림 올림픽)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L11"
+        ],
+        "note": "p.128~129"
+      },
+      {
+        "slotId": "THEME_2027_03_M01",
+        "type": "MERGED",
+        "kind": "INTEGRATED",
+        "title": "[수학+도덕] 물 사용량 줄이기와 생명 탐구 질문 열기",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U05_L12",
+          "MOR_S2_U08_L01"
+        ],
+        "note": "수학 물 사용량 줄이기(p.130~131)와 도덕 생명 탐구 질문 활동을 통합해 1차시 절감 (원 2h → 1h)"
+      },
+      {
+        "slotId": "THEME_2027_03_S12",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[도덕] 다른 생명의 아픔에 어떻게 공감해야 할까요?",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MOR_S2_U08_L02"
+        ],
+        "note": "p.120~123"
+      },
+      {
+        "slotId": "THEME_2027_03_S13",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[도덕] 모두에게 공정한 방법은 무엇일까요?",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MOR_S2_U08_L03"
+        ],
+        "note": "p.124~127"
+      },
+      {
+        "slotId": "THEME_2027_03_S14",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[도덕] 생명을 지키고 돌보는 사람들의 마음은 어떨까요?",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MOR_S2_U08_L04"
+        ],
+        "note": "p.128~133"
+      },
+      {
+        "slotId": "THEME_2027_03_S15",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[수학] 단원 도입 (올해 있었던 일을 생각해 봐요)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L01"
+        ],
+        "note": "p.132~133"
+      },
+      {
+        "slotId": "THEME_2027_03_S16",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 그림그래프는 무엇일까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L02"
+        ],
+        "note": "p.134~135"
+      },
+      {
+        "slotId": "THEME_2027_03_S17",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 그림그래프로 어떻게 나타낼까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L03"
+        ],
+        "note": "p.136~138"
+      },
+      {
+        "slotId": "THEME_2027_03_S18",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 그림그래프를 어떻게 해석할까요",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L04"
+        ],
+        "note": "p.139~141"
+      },
+      {
+        "slotId": "THEME_2027_03_S19",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 어떻게 자료를 수집하여 그림그래프로 나타낼까요 (알뜰 시장)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L05"
+        ],
+        "note": "p.142~145"
+      },
+      {
+        "slotId": "THEME_2027_03_S20",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[수학] 뚝딱! 해결해요 / 학교 신문 기사 / 한눈에 보기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L06"
+        ],
+        "note": "p.146~149"
+      },
+      {
+        "slotId": "THEME_2027_03_M02",
+        "type": "MERGED",
+        "kind": "INTEGRATED",
+        "title": "[수학+국어] 환경 그림그래프 근거 설득 글쓰기·고쳐쓰기",
+        "hours": 4,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L07",
+          "KOR_S2_U06_L03"
+        ],
+        "note": "수학 환경 그림그래프 이야기 만들기(p.150~151)를 국어 의견 제시 글쓰기 근거로 통합해 2차시 절감 (원 6h → 4h)"
+      },
+      {
+        "slotId": "THEME_2027_03_M03",
+        "type": "MERGED",
+        "kind": "PRESENTATION",
+        "title": "[수학+국어] 생태·물 절약 캠페인 학급 게시판 전시",
+        "hours": 3,
+        "sourceLessonIds": [
+          "MATH_S2_U06_L08",
+          "KOR_S2_U06_L04"
+        ],
+        "note": "수학 그림그래프 학급 게시판 프로젝트와 국어 정리·실천 발표를 통합해 2차시 절감 (원 5h → 3h)"
+      },
+      {
+        "slotId": "THEME_2027_03_S21",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[국어] 생각 열기: 작품 감상과 의견 표현",
+        "hours": 2,
+        "sourceLessonIds": [
+          "KOR_S2_U06_L01"
+        ],
+        "note": "p.254~257"
+      },
+      {
+        "slotId": "THEME_2027_03_S22",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[국어] 재미나 감동을 느끼며 작품 감상하기",
+        "hours": 3,
+        "sourceLessonIds": [
+          "KOR_S2_U06_L02"
+        ],
+        "note": "p.258~267"
+      }
+    ]
   },
   {
     "id": "THEME_2027_04",
@@ -58,6 +714,279 @@
     ],
     "savedHours": 3,
     "sequenceMemo": "27~30주: [과학] 소리의 세기·높낮이·소음 줄이기 탐구 → 31~34주: [과학+음악] '가을바람' 개사 30초 손 씻기 홍보 노래(과학 3-2 p.104~105) 제작 및 우리 반 음악회 발표(중복 홍보·발표 3차시 감축)",
-    "color": "#7C3AED"
+    "color": "#7C3AED",
+    "semester": 2,
+    "driveFolderId": null,
+    "driveFolderUrl": null,
+    "sourceRecommendationId": "REC_S2_03",
+    "omittedLessonIds": [],
+    "integratedSchedule": [
+      {
+        "slotId": "THEME_2027_04_S01",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[과학] 단원 열기 (소리로 알아차린 집 안 풍경)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L01"
+        ],
+        "note": "p.62~65"
+      },
+      {
+        "slotId": "THEME_2027_04_S02",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 소리는 어떻게 날까? (소리굽쇠·고무줄 떨림)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L02"
+        ],
+        "note": "p.66~67"
+      },
+      {
+        "slotId": "THEME_2027_04_S03",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 큰 소리와 작은 소리는 어떻게 다를까? (글로켄슈필·소리 측정기)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L03"
+        ],
+        "note": "p.68~69"
+      },
+      {
+        "slotId": "THEME_2027_04_S04",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 높은 소리와 낮은 소리는 어떻게 다를까? (칼림바·우쿨렐레)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L04"
+        ],
+        "note": "p.70~71"
+      },
+      {
+        "slotId": "THEME_2027_04_S05",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 세기와 높낮이가 다른 소리를 내 보자!",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L05"
+        ],
+        "note": "p.72~73"
+      },
+      {
+        "slotId": "THEME_2027_04_S06",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 소리는 무엇을 통해 전달될까? (기체·액체·고체)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L06"
+        ],
+        "note": "p.74~77"
+      },
+      {
+        "slotId": "THEME_2027_04_S07",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 소음을 줄이려면 어떻게 해야 할까? (실천표)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L07"
+        ],
+        "note": "p.78~81"
+      },
+      {
+        "slotId": "THEME_2027_04_M01",
+        "type": "MERGED",
+        "kind": "INTEGRATED",
+        "title": "[과학+음악] 소리의 성질 효과음·타악기 리듬 창작",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L08",
+          "MUS_S2_U04_L06"
+        ],
+        "note": "과학 소리 효과 만들기(p.82~83)와 음악 쉼표·타악기 표현을 통합해 1차시 절감 (원 3h → 2h)"
+      },
+      {
+        "slotId": "THEME_2027_04_S08",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 단원 정리 및 스스로 확인하기",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U03_L09"
+        ],
+        "note": "p.84~87"
+      },
+      {
+        "slotId": "THEME_2027_04_S09",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[과학] 단원 열기 (마스크가 필요한 사람 찾기)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L01"
+        ],
+        "note": "p.88~91"
+      },
+      {
+        "slotId": "THEME_2027_04_S10",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 생활 속 감염병을 찾아라! (카드놀이)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L02"
+        ],
+        "note": "p.92~93"
+      },
+      {
+        "slotId": "THEME_2027_04_S11",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 감염병은 왜 위험할까? (토의)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L03"
+        ],
+        "note": "p.94~95"
+      },
+      {
+        "slotId": "THEME_2027_04_S12",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 감염병에는 어떻게 걸릴까? (형광 로션 실험)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L04"
+        ],
+        "note": "p.96~97"
+      },
+      {
+        "slotId": "THEME_2027_04_S13",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 감염병에 걸릴 수 있는 생활 습관 표현하기",
+        "hours": 1,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L05"
+        ],
+        "note": "p.98~99"
+      },
+      {
+        "slotId": "THEME_2027_04_S14",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 건강을 지키는 감염병 예방 수칙 (손 씻기 배지 실험·보고서)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L06"
+        ],
+        "note": "p.100~102"
+      },
+      {
+        "slotId": "THEME_2027_04_M02",
+        "type": "MERGED",
+        "kind": "PRESENTATION",
+        "title": "[과학+음악] 손 씻기 홍보 노래 개사·우리 반 음악회 발표",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L07",
+          "MUS_S2_U04_L09"
+        ],
+        "note": "과학 '가을바람' 개사 30초 손 씻기 홍보 노래(p.104~105)와 음악 우리 반 음악회를 통합해 2차시 절감 (원 4h → 2h)"
+      },
+      {
+        "slotId": "THEME_2027_04_S15",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[과학] 나는야 감염병 명탐정! 역학 조사관 (통계 그래프) 및 단원 정리",
+        "hours": 2,
+        "sourceLessonIds": [
+          "SCI_S2_U04_L08"
+        ],
+        "note": "p.106~109"
+      },
+      {
+        "slotId": "THEME_2027_04_S16",
+        "type": "SINGLE",
+        "kind": "INTRO",
+        "title": "[음악] 단원 도입 및 감상: 스케이터스 왈츠 (발퇴펠)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L01"
+        ],
+        "note": "p.68~69"
+      },
+      {
+        "slotId": "THEME_2027_04_S17",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[음악] 사랑의 노래 (김영아 작사·전준규 작곡, D.C.·Fine·수화 표현)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L02"
+        ],
+        "note": "p.70~71"
+      },
+      {
+        "slotId": "THEME_2027_04_S18",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[음악] 감상: 플라멩코와 향발무 (타령장단·캐스터네츠·향발 비교 및 춤)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L03"
+        ],
+        "note": "p.72~73"
+      },
+      {
+        "slotId": "THEME_2027_04_S19",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[음악] 눈꽃송이 (서덕출 작사·박재훈 작곡, 코다이 리듬 음절·3/4박자·핸드벨)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L04"
+        ],
+        "note": "p.74~75"
+      },
+      {
+        "slotId": "THEME_2027_04_S20",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[음악] 냇물이 꽁꽁 (전래동요·김숙경 작곡, 단모리장단·겨울 말 반주)",
+        "hours": 1,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L05"
+        ],
+        "note": "p.76~77"
+      },
+      {
+        "slotId": "THEME_2027_04_S21",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[음악] 발자랑 손자랑 (전라도 민요, 설날 풍습·자진모리 장단꼴 장구 연주)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L07"
+        ],
+        "note": "p.80~81"
+      },
+      {
+        "slotId": "THEME_2027_04_S22",
+        "type": "SINGLE",
+        "kind": "TEXTBOOK",
+        "title": "[음악] 친구와 헤어질 때 (김진영 작사·작곡, 리코더·음판 악기·편지 낭독)",
+        "hours": 2,
+        "sourceLessonIds": [
+          "MUS_S2_U04_L08"
+        ],
+        "note": "p.82~83"
+      }
+    ]
   }
 ]
