@@ -40,14 +40,20 @@ async function readAllDataFiles() {
     })
   );
   const payload = Object.fromEntries(entries);
+  const advModSig = (payload.advanced_modules || [])
+    .map((m) => `${m.id}:${(m.weeklyFlow || []).reduce((n, w) => n + (w.steps || []).length, 0)}`)
+    .join(',');
+  const advPresetSig = (payload.advanced_presets || [])
+    .map((p) => `${p.id}:${(p.modules || []).reduce((n, m) => n + (m.weeklyFlow || []).length, 0)}`)
+    .join(',');
   const versionInput = [
     (payload.units || []).map((u) => u.id).join(','),
     `e:${(payload.edges || []).length}`,
     `t:${(payload.themes || []).length}`,
     `r:${(payload.recommendations || []).length}`,
     `a:${(payload.content_atoms || []).length}`,
-    `m:${(payload.advanced_modules || []).length}`,
-    `p:${(payload.advanced_presets || []).length}`,
+    `m:${(payload.advanced_modules || []).length}:${advModSig}`,
+    `p:${(payload.advanced_presets || []).length}:${advPresetSig}`,
     `c:${(payload.concepts || []).length}`,
   ].join('|');
   payload.datasetVersion = crypto.createHash('sha1').update(versionInput).digest('hex').slice(0, 10);

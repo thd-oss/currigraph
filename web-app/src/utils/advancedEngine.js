@@ -269,6 +269,29 @@ export function cloneTemplateModules(templates = []) {
     ...tpl,
     atomIds: [...(tpl.atomIds || [])],
     customActivities: (tpl.customActivities || []).map((act) => ({ ...act })),
+    ...(Array.isArray(tpl.deliverables) ? { deliverables: [...tpl.deliverables] } : {}),
+    ...(Array.isArray(tpl.dailyRoutines)
+      ? { dailyRoutines: tpl.dailyRoutines.map((r) => ({ ...r })) }
+      : {}),
+    ...(Array.isArray(tpl.assessmentRubric)
+      ? {
+          assessmentRubric: tpl.assessmentRubric.map((item) => ({
+            ...item,
+            standardIds: [...(item.standardIds || [])],
+          })),
+        }
+      : {}),
+    ...(Array.isArray(tpl.weeklyFlow)
+      ? {
+          weeklyFlow: tpl.weeklyFlow.map((wk) => ({
+            ...wk,
+            steps: (wk.steps || []).map((st) => ({ ...st })),
+          })),
+        }
+      : {}),
+    ...(Array.isArray(tpl.completedStepIds)
+      ? { completedStepIds: [...tpl.completedStepIds] }
+      : {}),
     driveFolderId: tpl.driveFolderId || null,
     driveFolderUrl: tpl.driveFolderUrl || null,
   }));

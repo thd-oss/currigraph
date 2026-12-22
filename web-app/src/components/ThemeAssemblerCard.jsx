@@ -44,6 +44,11 @@ export default function ThemeAssemblerCard({
   onUnassignAtom,
 }) {
   const stats = computeModuleStats(mod, atomMap);
+  const flowSteps = (mod.weeklyFlow || []).flatMap((w) => w.steps || []);
+  const hasFlow = flowSteps.length > 0;
+  const flowDone = hasFlow
+    ? flowSteps.filter((s) => (mod.completedStepIds || []).includes(s.id)).length
+    : 0;
   const assignedAtoms = (mod.atomIds || []).map((id) => atomMap.get(id)).filter(Boolean);
   const subjectGroups = groupAtomsBySubject(assignedAtoms);
   const expandedKey =
@@ -107,7 +112,7 @@ export default function ThemeAssemblerCard({
             className="inline-flex items-center gap-1 px-2 py-1 text-[11px] font-medium text-slate-600 rounded-md hover:bg-[var(--bg-subtle)] hover:text-slate-900 cursor-pointer whitespace-nowrap"
           >
             <SlidersHorizontal className="w-3 h-3" />
-            세부 편집
+            {hasFlow ? '수업 흐름' : '세부 편집'}
           </button>
         </div>
       </div>
@@ -121,6 +126,11 @@ export default function ThemeAssemblerCard({
         <div className="text-[11px] text-slate-500 tabular-nums leading-relaxed">
           <span>내용 {stats.atomCount} · 기준 {stats.standardIds.length}</span>
           {stats.customHours > 0 && <span> · 활동 +{stats.customHours}차시</span>}
+          {hasFlow && (
+            <span className="text-teal-700 font-semibold">
+              {' '}· {mod.weeklyFlow.length}주 흐름({flowDone}/{flowSteps.length})
+            </span>
+          )}
           {mod.selCompetency && (
             <>
               <span> · </span>

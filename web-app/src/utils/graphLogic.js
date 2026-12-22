@@ -31,6 +31,7 @@ export const SUBJECT_DOT_COLOR = {
   미술: 'bg-yellow-500',
   체육: 'bg-lime-600',
   영어: 'bg-sky-500',
+  SEL: 'bg-teal-500',
 };
 
 export function isEdgeInConflict(edge, unitMap) {

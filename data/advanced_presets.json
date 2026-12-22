@@ -20,46 +20,303 @@
         "color": "#0D9488",
         "memo": "CASEL 자기인식·자기관리를 축으로 도덕 자아·감정·성실, 국어 독서·문장·시 감상·매체 예절, 수학 세 자리 수 덧셈·뺄셈과 시간 관리, 과학 안전 수칙, 사회 시간·연표, 음악 바른 자세 가창을 통합합니다.",
         "atomIds": [
+          "ATOM_MUS_01",
           "ATOM_MOR_01",
-          "ATOM_MOR_02",
-          "ATOM_MOR_03",
-          "ATOM_MOR_04",
           "ATOM_KOR_01",
-          "ATOM_KOR_02",
-          "ATOM_KOR_03",
-          "ATOM_KOR_05",
-          "ATOM_KOR_06",
           "ATOM_KOR_09",
           "ATOM_KOR_10",
-          "ATOM_MATH_01",
-          "ATOM_MATH_02",
-          "ATOM_MATH_03",
-          "ATOM_MATH_13",
-          "ATOM_MATH_14",
           "ATOM_SCI_01",
           "ATOM_SCI_02",
-          "ATOM_SOC_05",
-          "ATOM_SOC_06",
-          "ATOM_MUS_01",
+          "ATOM_MATH_01",
+          "ATOM_MOR_02",
+          "ATOM_KOR_03",
           "ATOM_MUS_03",
+          "ATOM_MATH_02",
+          "ATOM_MATH_03",
+          "ATOM_SOC_05",
+          "ATOM_MATH_13",
+          "ATOM_MATH_14",
+          "ATOM_MOR_03",
+          "ATOM_KOR_05",
+          "ATOM_KOR_06",
+          "ATOM_MOR_04",
+          "ATOM_SOC_06",
+          "ATOM_KOR_02",
           "ATOM_MUS_06"
         ],
         "customActivities": [
           {
             "id": "ACT_SEL01_01",
             "kind": "INTRO",
-            "title": "내 마음 감정 온도계 · 하루 시간 약속표 만들기",
+            "title": "내 마음 감정 온도계 · 우리 반 약속 열기",
             "hours": 1,
-            "note": "자기인식(감정 어휘)과 수학 시간 덧셈·뺄셈·도덕 성실 계획 통합"
+            "note": "아침 감정 신호등 만들기 및 4주 프로젝트 핵심 질문 공유"
           },
           {
             "id": "ACT_SEL01_02",
             "kind": "PRESENTATION",
-            "title": "나의 강점 연표 · 마음 책 소개 전시",
+            "title": "나의 강점 연표 · 마음 책 소개 전시회",
             "hours": 1,
-            "note": "사회 가족·나 연표와 국어 독서 소개·음악 가창 나눔"
+            "note": "교실 갤러리 워크(성장 연표·감각 시·책 소개 카드 전시) 및 서로 강점 쪽지 나눔"
           }
         ],
+        "deliverables": [
+          "내 마음 감정 온도계·안전 약속판 (1주)",
+          "나의 하루 시간 약속표 (3주)",
+          "나의 빛깔 성장 연표 & 마음 책 소개 전시 (4주)"
+        ],
+        "dailyRoutines": [
+          {
+            "timing": "아침 3분",
+            "title": "감정 온도계 체크인",
+            "detail": "등교 후 자신의 감정 색깔·단어를 선택하고, 2주차 자기 격려 좌우명 한 줄 읽기"
+          },
+          {
+            "timing": "하교 2분",
+            "title": "시간 약속표 점검",
+            "detail": "3~4주차 스스로 정한 하루 시간 약속 1가지를 정직하게 체크(○/△)하며 자기관리 습관화"
+          }
+        ],
+        "assessmentRubric": [
+          {
+            "area": "자기인식 · 감정 표현",
+            "standardIds": [
+              "[4도01-01]",
+              "[4국05-04]",
+              "[4음01-02]"
+            ],
+            "criteria": "자신의 강점과 감정을 구체적 어휘·감각적 시·악기 표현으로 드러내고 긍정적으로 수용하는가?"
+          },
+          {
+            "area": "자기관리 · 시간 활용",
+            "standardIds": [
+              "[4도01-03]",
+              "[4수03-13]",
+              "[4수03-14]",
+              "[4사02-01]"
+            ],
+            "criteria": "초·분·시 단위 계산을 바탕으로 실천 가능한 하루 계획을 세우고, 나의 주요 사건을 시간순 연표로 정리하는가?"
+          },
+          {
+            "area": "안전 · 정직한 소통",
+            "standardIds": [
+              "[4국06-03]",
+              "[4국02-05]",
+              "[4국04-03]"
+            ],
+            "criteria": "온라인·발표 자료 활용 시 출처를 밝히고, 상대를 배려하는 분명한 문장으로 소통하는가?"
+          }
+        ],
+        "weeklyFlow": [
+          {
+            "week": 1,
+            "phase": "열기",
+            "title": "안전한 출발과 고유한 나",
+            "focus": "서로의 이름을 익히고 고유한 나를 탐색하며, 국어 매체 윤리 직후 과학 디지털 안전을 연계해 위계 역전을 해소합니다.",
+            "steps": [
+              {
+                "id": "SEL_S01",
+                "order": 1,
+                "kind": "ACTIVITY",
+                "refId": "ACT_SEL01_01",
+                "selNote": "아침 감정 신호등 만들기, 4주 프로젝트 질문 공유"
+              },
+              {
+                "id": "SEL_S02",
+                "order": 2,
+                "kind": "ATOM",
+                "refId": "ATOM_MUS_01",
+                "selNote": "3/4박자 리듬 이름 놀이로 친구 이름·장점 기억하기"
+              },
+              {
+                "id": "SEL_S03",
+                "order": 3,
+                "kind": "ATOM",
+                "refId": "ATOM_MOR_01",
+                "selNote": "‘나의 가치 열매’ 탐색으로 강점과 고유한 빛깔 찾기"
+              },
+              {
+                "id": "SEL_S04",
+                "order": 4,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_01",
+                "selNote": "4주차 전시를 목표로 ‘내 마음을 닮은 책’ 고르고 예측 읽기 시작"
+              },
+              {
+                "id": "SEL_S05",
+                "order": 5,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_09",
+                "selNote": "학급 패들렛·댓글에서 상대를 배려하는 언어 약속 만들기"
+              },
+              {
+                "id": "SEL_S06",
+                "order": 6,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_10",
+                "selNote": "타인의 글·그림을 정직하게 인용하고 출처 표기 익히기"
+              },
+              {
+                "id": "SEL_S07",
+                "order": 7,
+                "kind": "ATOM",
+                "refId": "ATOM_SCI_01",
+                "selNote": "안전한 교실 탐구 복장·도구 사용·비상 대처 익히기"
+              },
+              {
+                "id": "SEL_S08",
+                "order": 8,
+                "kind": "ATOM",
+                "refId": "ATOM_SCI_02",
+                "selNote": "국어 매체 윤리 직후 연계 — 댓글 예절·저작권을 과학 디지털 탐구 수칙에 즉시 적용"
+              },
+              {
+                "id": "SEL_S09",
+                "order": 9,
+                "kind": "ATOM",
+                "refId": "ATOM_MATH_01",
+                "selNote": "우리 반 ‘칭찬·감사 구슬’ 누적 수 계산으로 받아올림 덧셈 익히기"
+              }
+            ]
+          },
+          {
+            "week": 2,
+            "phase": "탐구 ①",
+            "title": "감정 읽기와 마음 다독이기",
+            "focus": "일상 속 감정을 알아차리고 감각적 시와 노래·악기로 표현하며 자기 격려 전략을 익힙니다.",
+            "steps": [
+              {
+                "id": "SEL_S10",
+                "order": 10,
+                "kind": "ATOM",
+                "refId": "ATOM_MOR_02",
+                "selNote": "3단계 호흡·멈춤 연습 및 나만의 자기 격려 좌우명 만들기"
+              },
+              {
+                "id": "SEL_S11",
+                "order": 11,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_03",
+                "selNote": "기쁨·속상함·설렘 등 내 감정을 색·소리·촉감의 감각 시로 지어 낭송"
+              },
+              {
+                "id": "SEL_S12",
+                "order": 12,
+                "kind": "ATOM",
+                "refId": "ATOM_MUS_03",
+                "selNote": "「모두 다 꽃이야」 자존감 가창 + 감정 변화를 악기·물체 음색으로 표현"
+              },
+              {
+                "id": "SEL_S13",
+                "order": 13,
+                "kind": "ATOM",
+                "refId": "ATOM_MATH_02",
+                "selNote": "독서 쪽수 목표와 남은 쪽수 계산 등 실생활 받아내림 뺄셈 연습"
+              },
+              {
+                "id": "SEL_S14",
+                "order": 14,
+                "kind": "ATOM",
+                "refId": "ATOM_MATH_03",
+                "selNote": "학급 목표·독서량·준비물 수량을 어림하고 합리적으로 판단하기"
+              }
+            ]
+          },
+          {
+            "week": 3,
+            "phase": "탐구 ②",
+            "title": "내 시간의 주인 되기",
+            "focus": "도덕 시간 관리 × 수학 초 단위 계산 × 사회 시간 표현을 집중 융합해 하루 시간 약속을 세웁니다.",
+            "steps": [
+              {
+                "id": "SEL_S15",
+                "order": 15,
+                "kind": "ATOM",
+                "refId": "ATOM_SOC_05",
+                "selNote": "어제·오늘·내일 시간 표현 익히고 달력에 기억에 남는 감정·성장 순간 기록"
+              },
+              {
+                "id": "SEL_S16",
+                "order": 16,
+                "kind": "ATOM",
+                "refId": "ATOM_MATH_13",
+                "selNote": "1분=60초 관계 이해, 마음 진정 60초 호흡 타이머와 연결해 시·분·초 읽기"
+              },
+              {
+                "id": "SEL_S17",
+                "order": 17,
+                "kind": "ATOM",
+                "refId": "ATOM_MATH_14",
+                "selNote": "등교·독서·놀이·휴식 소요 시간을 직접 더하고 빼며 실제 하루 시간 계산"
+              },
+              {
+                "id": "SEL_S18",
+                "order": 18,
+                "kind": "ATOM",
+                "refId": "ATOM_MOR_03",
+                "selNote": "수학으로 계산한 여유 시간 기반 ‘나의 하루 시간 약속표’ 작성 및 1주 실천 시작"
+              },
+              {
+                "id": "SEL_S19",
+                "order": 19,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_05",
+                "selNote": "‘누가·어찌하다/어떠하다’ 짜임으로 나의 다짐·자기 격려 문장 분명하게 쓰기"
+              },
+              {
+                "id": "SEL_S20",
+                "order": 20,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_06",
+                "selNote": "1주차에 고른 ‘내 마음의 책’ 인상 깊은 구절을 알맞은 속도·억양으로 낭독 연습"
+              }
+            ]
+          },
+          {
+            "week": 4,
+            "phase": "정리·나눔",
+            "title": "나의 빛깔 성장 연표 & 마음 책 전시",
+            "focus": "1~3주의 기록을 성장 연표와 마음 책 소개로 완성해 나누며 첫 달을 마무리합니다.",
+            "steps": [
+              {
+                "id": "SEL_S21",
+                "order": 21,
+                "kind": "ATOM",
+                "refId": "ATOM_MOR_04",
+                "selNote": "이순신·김정호 사례와 3주차 ‘시간 약속표’ 실천 결과 성찰하기"
+              },
+              {
+                "id": "SEL_S22",
+                "order": 22,
+                "kind": "ATOM",
+                "refId": "ATOM_SOC_06",
+                "selNote": "태어나서 3학년까지 나의 성장·감정 장면을 조사해 ‘나의 빛깔 성장 연표’ 제작"
+              },
+              {
+                "id": "SEL_S23",
+                "order": 23,
+                "kind": "ATOM",
+                "refId": "ATOM_KOR_02",
+                "selNote": "1주차에 고르고 3주차에 낭독한 ‘내 마음의 책’을 카드·그림·낭독으로 소개 준비"
+              },
+              {
+                "id": "SEL_S24",
+                "order": 24,
+                "kind": "ATOM",
+                "refId": "ATOM_MUS_06",
+                "selNote": "가족 연표와 연결해 감사 노래 부르기 + 생활 속 안전 노래 나누기"
+              },
+              {
+                "id": "SEL_S25",
+                "order": 25,
+                "kind": "ACTIVITY",
+                "refId": "ACT_SEL01_02",
+                "selNote": "교실 갤러리 워크(연표·감각 시·책 소개 카드 전시), 서로 강점 쪽지 남기기"
+              }
+            ]
+          }
+        ],
+        "completedStepIds": [],
         "driveFolderId": null,
         "driveFolderUrl": null
       },
