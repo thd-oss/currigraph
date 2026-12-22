@@ -21,6 +21,18 @@ export const SUBJECT_BADGE_STYLE = {
   영어: 'bg-sky-50 text-sky-800 border-sky-200',
 };
 
+export const SUBJECT_DOT_COLOR = {
+  국어: 'bg-rose-500',
+  수학: 'bg-blue-500',
+  사회: 'bg-amber-500',
+  과학: 'bg-emerald-500',
+  도덕: 'bg-cyan-600',
+  음악: 'bg-orange-500',
+  미술: 'bg-yellow-500',
+  체육: 'bg-lime-600',
+  영어: 'bg-sky-500',
+};
+
 export function isEdgeInConflict(edge, unitMap) {
   if (edge.type !== 'REQUIRES') return false;
   const mode = edge.resolution?.mode;

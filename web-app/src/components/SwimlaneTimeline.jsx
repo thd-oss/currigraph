@@ -4,10 +4,10 @@ import {
   SUBJECTS,
   TOTAL_WEEKS,
   SEMESTER_RANGES,
-  SUBJECT_BADGE_STYLE,
   isEdgeInConflict,
   assignSubLanes,
 } from '../utils/graphLogic.js';
+import SubjectDot from './ui/SubjectDot.jsx';
 
 const SUBJECT_COL_W = 112;
 const LANE_PAD_Y = 12;
@@ -530,13 +530,11 @@ export default function SwimlaneTimeline({
                   className="sticky left-0 z-20 shrink-0 bg-white/95 border-r border-slate-200 px-3 py-2.5 flex flex-col justify-between"
                 >
                   <div className="flex items-center gap-1.5">
-                    <span
-                      className={`px-2 py-0.5 text-xs font-semibold rounded-md border ${
-                        SUBJECT_BADGE_STYLE[row.subject] || 'bg-slate-100 text-slate-700'
-                      }`}
-                    >
-                      {row.subject}
-                    </span>
+                    <SubjectDot
+                      subject={row.subject}
+                      dotSize="w-2 h-2"
+                      className="text-xs font-bold text-slate-900"
+                    />
                   </div>
                   <span className="text-[11px] text-slate-400 tabular-nums">
                     총 {row.totalHours}차시
@@ -583,16 +581,24 @@ export default function SwimlaneTimeline({
                           width: rect.width,
                           height: CARD_H,
                         }}
-                        className={`absolute z-10 rounded-lg border px-2 py-1.5 select-none transition-shadow flex flex-col justify-between ${
+                        className={`absolute z-10 rounded-lg border px-2 py-1.5 select-none transition-shadow flex flex-col justify-between overflow-hidden ${
+                          status?.hasConflict ? 'pl-2.5' : ''
+                        } ${
                           isDragging ? 'cursor-grabbing shadow-md z-30' : 'cursor-grab'
                         } ${
                           status?.hasConflict
-                            ? 'bg-red-50/95 border-red-300 hover:border-red-500'
+                            ? 'bg-white border-slate-200 hover:border-slate-300'
                             : isChecked
-                            ? 'bg-teal-50/95 border-teal-400'
-                            : 'bg-white border-slate-300 hover:border-blue-400'
+                            ? 'bg-teal-50/80 border-teal-400'
+                            : 'bg-white border-slate-200 hover:border-teal-400'
                         } ${isSelected ? 'ring-2 ring-blue-600 border-blue-600' : ''}`}
                       >
+                        {status?.hasConflict && (
+                          <span
+                            className="absolute left-0 top-0 bottom-0 w-[3px] bg-red-500 pointer-events-none"
+                            aria-hidden="true"
+                          />
+                        )}
                         <div className="flex items-start justify-between gap-1 min-w-0">
                           <div className="flex items-center gap-1 min-w-0">
                             <button
